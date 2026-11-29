@@ -44,7 +44,7 @@ def main():
         if len(v) < 4: errors.append(f"phrases.txt:{i}: phrase too short"); continue
         phrase_list.append({"text": v, "source": s})
     VAULT_IDS = {"fines", "delivery", "bank", "gov", "job", "invest", "family", "prize", "rent", "games", "drugs",
-                 "links", "otp", "spoof", "remote", "qr", "social"}
+                 "links", "otp", "spoof", "remote", "qr", "social", "voiceclone", "complaint", "visa"}
     top_rows, e = read("top.txt"); errors += e
     top = []
     for i, v, s in top_rows:
@@ -72,6 +72,13 @@ def main():
                 else: errors.append(f"vault.json: item {it.get('id')} needs id, cat (type/method) and en/ar/ur texts")
             if re.search("[\u064B\u064C\u064D]", json.dumps(vault, ensure_ascii=False)): errors.append("vault.json: Arabic text must not contain tanween")
         except Exception as ex: errors.append(f"vault.json: {ex}")
+    contacts = []
+    cpath = os.path.join(ROOT, "contacts.json")
+    if os.path.exists(cpath):
+        for c in json.load(open(cpath, encoding="utf-8"))["items"]:
+            if c.get("group") in ("bank", "telecom", "police", "gov", "help") and re.fullmatch(r"\+?\d{3,15}", str(c.get("dial", ""))) and c.get("en"):
+                contacts.append({k: c.get(k, "") for k in ("group", "en", "ar", "dial", "show", "site")})
+            else: errors.append(f"contacts.json: invalid entry {c.get('en')}")
     app = None
     apk = os.path.join(ROOT, "app", "shahid.apk")
     if os.path.exists(apk):
@@ -93,7 +100,7 @@ def main():
 
     pack_path = os.path.join(ROOT, "pack.json")
     old = json.load(open(pack_path, encoding="utf-8")) if os.path.exists(pack_path) else {"version": 0}
-    body = {"blocked_domains": blocked_domains, "phrases": phrase_list, "blocked_numbers": blocked_numbers, "top": top, "news": news, "bad_apps": bad_apps, "vault": vault, "app": app}
+    body = {"blocked_domains": blocked_domains, "phrases": phrase_list, "blocked_numbers": blocked_numbers, "top": top, "news": news, "bad_apps": bad_apps, "vault": vault, "app": app, "contacts": contacts}
     same = all(old.get(k) == v for k, v in body.items())
     if same and os.path.exists(pack_path + ".sig"):
         print("No changes; version stays", old.get("version")); return

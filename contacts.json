@@ -1,0 +1,246 @@
+{
+ "checked": "2026-11-28",
+ "note": "From each organisation's own website (via search). Verify before relying on them.",
+ "items": [
+  {
+   "group": "bank",
+   "en": "Emirates NBD",
+   "ar": "بنك الإمارات دبي الوطني",
+   "dial": "600540000",
+   "show": "600 54 0000",
+   "site": "emiratesnbd.com"
+  },
+  {
+   "group": "bank",
+   "en": "First Abu Dhabi Bank (FAB)",
+   "ar": "بنك أبوظبي الأول",
+   "dial": "600525500",
+   "show": "600 52 5500",
+   "site": "bankfab.com"
+  },
+  {
+   "group": "bank",
+   "en": "ADCB",
+   "ar": "بنك أبوظبي التجاري",
+   "dial": "600502030",
+   "show": "600 50 2030",
+   "site": "adcb.com"
+  },
+  {
+   "group": "bank",
+   "en": "Dubai Islamic Bank",
+   "ar": "بنك دبي الإسلامي",
+   "dial": "046092222",
+   "show": "04 609 2222",
+   "site": "dib.ae"
+  },
+  {
+   "group": "bank",
+   "en": "ADIB",
+   "ar": "مصرف أبوظبي الإسلامي",
+   "dial": "600543216",
+   "show": "600 543 216",
+   "site": "adib.ae"
+  },
+  {
+   "group": "bank",
+   "en": "Mashreq",
+   "ar": "بنك المشرق",
+   "dial": "044244444",
+   "show": "04 424 4444",
+   "site": "mashreq.com"
+  },
+  {
+   "group": "bank",
+   "en": "RAKBANK",
+   "ar": "بنك رأس الخيمة الوطني",
+   "dial": "600544049",
+   "show": "600 54 4049",
+   "site": "rakbank.ae"
+  },
+  {
+   "group": "bank",
+   "en": "Commercial Bank of Dubai (CBD)",
+   "ar": "بنك دبي التجاري",
+   "dial": "600575556",
+   "show": "600 575 556",
+   "site": "cbd.ae"
+  },
+  {
+   "group": "bank",
+   "en": "Emirates Islamic",
+   "ar": "الإمارات الإسلامي",
+   "dial": "600599995",
+   "show": "600 599995",
+   "site": "emiratesislamic.ae"
+  },
+  {
+   "group": "bank",
+   "en": "Ajman Bank",
+   "ar": "مصرف عجمان",
+   "dial": "80022",
+   "show": "800 22",
+   "site": "ajmanbank.ae"
+  },
+  {
+   "group": "bank",
+   "en": "HSBC UAE",
+   "ar": "إتش إس بي سي الإمارات",
+   "dial": "600554722",
+   "show": "600 55 4722",
+   "site": "hsbc.ae"
+  },
+  {
+   "group": "bank",
+   "en": "Citibank UAE",
+   "ar": "سيتي بنك الإمارات",
+   "dial": "+97143114000",
+   "show": "+971 4 311 4000",
+   "site": "citibank.ae"
+  },
+  {
+   "group": "bank",
+   "en": "Standard Chartered UAE",
+   "ar": "ستاندرد تشارترد الإمارات",
+   "dial": "600522288",
+   "show": "600 5222 88",
+   "site": "sc.com/ae"
+  },
+  {
+   "group": "telecom",
+   "en": "e& (Etisalat)",
+   "ar": "اتصالات من e&",
+   "dial": "101",
+   "show": "101 (800 101)",
+   "site": "etisalat.ae"
+  },
+  {
+   "group": "telecom",
+   "en": "du",
+   "ar": "دو",
+   "dial": "155",
+   "show": "155 (800 155)",
+   "site": "du.ae"
+  },
+  {
+   "group": "telecom",
+   "en": "Virgin Mobile UAE",
+   "ar": "فيرجن موبايل الإمارات",
+   "dial": "800165",
+   "show": "800 165",
+   "site": "virginmobile.ae"
+  },
+  {
+   "group": "police",
+   "en": "Dubai Police (non-emergency)",
+   "ar": "شرطة دبي (غير الطارئ)",
+   "dial": "901",
+   "show": "901",
+   "site": "dubaipolice.gov.ae"
+  },
+  {
+   "group": "police",
+   "en": "Abu Dhabi Police call centre",
+   "ar": "مركز اتصال شرطة أبوظبي",
+   "dial": "8003333",
+   "show": "800 3333",
+   "site": "adpolice.gov.ae"
+  },
+  {
+   "group": "police",
+   "en": "Aman service (Abu Dhabi Police)",
+   "ar": "خدمة أمان (شرطة أبوظبي)",
+   "dial": "8002626",
+   "show": "800 2626",
+   "site": "adpolice.gov.ae"
+  },
+  {
+   "group": "police",
+   "en": "Sharjah Police",
+   "ar": "شرطة الشارقة",
+   "dial": "901",
+   "show": "901",
+   "site": "shjpolice.gov.ae"
+  },
+  {
+   "group": "police",
+   "en": "Emergency (police, ambulance)",
+   "ar": "الطوارئ (الشرطة والإسعاف)",
+   "dial": "999",
+   "show": "999",
+   "site": ""
+  },
+  {
+   "group": "gov",
+   "en": "UAE PASS",
+   "ar": "الهوية الرقمية UAE PASS",
+   "dial": "600561111",
+   "show": "600 56 1111",
+   "site": "uaepass.ae"
+  },
+  {
+   "group": "gov",
+   "en": "ICP (Identity & Citizenship)",
+   "ar": "الهيئة الاتحادية للهوية والجنسية",
+   "dial": "600522222",
+   "show": "600 522222",
+   "site": "icp.gov.ae"
+  },
+  {
+   "group": "gov",
+   "en": "RTA",
+   "ar": "هيئة الطرق والمواصلات",
+   "dial": "8009090",
+   "show": "800 9090",
+   "site": "rta.ae"
+  },
+  {
+   "group": "gov",
+   "en": "Emirates Post",
+   "ar": "بريد الإمارات",
+   "dial": "600599999",
+   "show": "600 599999",
+   "site": "emiratespost.ae"
+  },
+  {
+   "group": "gov",
+   "en": "DEWA",
+   "ar": "هيئة كهرباء ومياه دبي",
+   "dial": "046019999",
+   "show": "04 601 9999",
+   "site": "dewa.gov.ae"
+  },
+  {
+   "group": "help",
+   "en": "Sanadak (banking & insurance ombudsman)",
+   "ar": "سندك (تسوية شكاوى البنوك والتأمين)",
+   "dial": "8007262325",
+   "show": "800 SANADAK (800 72 623 25)",
+   "site": "sanadak.gov.ae"
+  },
+  {
+   "group": "help",
+   "en": "Central Bank consumer protection",
+   "ar": "حماية المستهلك في المصرف المركزي",
+   "dial": "80022823",
+   "show": "800 CBUAE (22823)",
+   "site": "centralbank.ae"
+  },
+  {
+   "group": "help",
+   "en": "TDRA (telecom complaints)",
+   "ar": "هيئة تنظيم الاتصالات والحكومة الرقمية",
+   "dial": "80012",
+   "show": "800 12",
+   "site": "tdra.gov.ae"
+  },
+  {
+   "group": "help",
+   "en": "Ministry of Economy (consumer protection)",
+   "ar": "وزارة الاقتصاد (حماية المستهلك)",
+   "dial": "8001222",
+   "show": "800 1222",
+   "site": "moec.gov.ae"
+  }
+ ]
+}

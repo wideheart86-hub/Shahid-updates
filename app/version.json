@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "2.18.2",
-  "notes_en": "Test release: checks that new versions are announced with a notification.",
-  "notes_ar": "إصدار تجريبي: للتأكد من الإعلان عن الإصدارات الجديدة بإشعار.",
-  "notes_ur": "آزمائشی ریلیز: یہ جانچنے کے لیے کہ نئے ورژن نوٹیفکیشن کے ساتھ بتائے جاتے ہیں۔"
+  "versionCode": 34,
+  "versionName": "2.19.1",
+  "notes_en": "Banking-call guard for phone and WhatsApp calls, 'I've been scammed' helper, official numbers to call back, family safe word, QR checks, simple mode and family scam drills.",
+  "notes_ar": "حماية البنك أثناء المكالمات الهاتفية ومكالمات واتساب، ومساعد \"تعرضت للاحتيال\"، والأرقام الرسمية للاتصال، وكلمة الأمان العائلية، وفحص رموز QR، والوضع المبسط، وتمارين الاحتيال للعائلة.",
+  "notes_ur": "فون اور واٹس ایپ کالز کے دوران بینک کی حفاظت، \"میرے ساتھ دھوکہ ہوا\" مددگار، واپس کال کے لیے سرکاری نمبر، خاندانی حفاظتی لفظ، QR جانچ، آسان موڈ اور خاندانی دھوکے کی مشقیں۔"
 }

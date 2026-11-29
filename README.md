@@ -37,3 +37,8 @@ Every day `scripts/fetch_feeds.py` reads open security feeds (OpenPhish, URLhaus
 keeps every domain impersonating a GCC brand or service plus the freshest worldwide phishing domains (max 3,000) in
 `feeds.json`. Shared hosting platforms and the world's 10,000 most popular websites are never included, because
 SHAHID blocks whole domains. Your own `websites.txt` always stays in the update as well.
+
+## Official numbers ("Call them back safely")
+**contacts.json** — official customer-service numbers of UAE banks, telecoms, police and government, shown in the app
+so people can hang up on a fake caller and call the real organisation. Each number must come from the organisation's
+own website. Groups: bank, telecom, police, gov, help.
