@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "2.20.0",
-  "notes_en": "Smartwatch-friendly alerts: SHAHID's own vibration, banking-call warnings on your wrist, and a test alert for Huawei and Wear OS watches.",
-  "notes_ar": "تنبيهات مناسبة للساعات الذكية: اهتزاز خاص بشاهد، وتحذيرات البنك أثناء المكالمات على معصمك، وتنبيه تجريبي لساعات هواوي و Wear OS.",
-  "notes_ur": "اسمارٹ واچ کے موافق الرٹس: شاہد کی اپنی وائبریشن، کال کے دوران بینک کی وارننگ آپ کی کلائی پر، اور ہواوے و Wear OS گھڑیوں کے لیے آزمائشی الرٹ۔"
+  "versionCode": 37,
+  "versionName": "2.20.1",
+  "notes_en": "Banking-call guard works on more phones (including Huawei), with a check screen, 'My banking apps' and a demo warning.",
+  "notes_ar": "حماية البنك أثناء المكالمات تعمل على هواتف أكثر (ومنها هواوي)، مع شاشة فحص و\"تطبيقات البنوك لدي\" وتحذير تجريبي.",
+  "notes_ur": "کال کے دوران بینک کی حفاظت اب زیادہ فونز (بشمول ہواوے) پر کام کرتی ہے، چیک اسکرین، \"میری بینکنگ ایپس\" اور آزمائشی وارننگ کے ساتھ۔"
 }
