@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "2.19.1",
-  "notes_en": "Banking-call guard for phone and WhatsApp calls, 'I've been scammed' helper, official numbers to call back, family safe word, QR checks, simple mode and family scam drills.",
-  "notes_ar": "حماية البنك أثناء المكالمات الهاتفية ومكالمات واتساب، ومساعد \"تعرضت للاحتيال\"، والأرقام الرسمية للاتصال، وكلمة الأمان العائلية، وفحص رموز QR، والوضع المبسط، وتمارين الاحتيال للعائلة.",
-  "notes_ur": "فون اور واٹس ایپ کالز کے دوران بینک کی حفاظت، \"میرے ساتھ دھوکہ ہوا\" مددگار، واپس کال کے لیے سرکاری نمبر، خاندانی حفاظتی لفظ، QR جانچ، آسان موڈ اور خاندانی دھوکے کی مشقیں۔"
+  "versionCode": 35,
+  "versionName": "2.19.2",
+  "notes_en": "Shows how to copy text from a screenshot with your phone's text selection so SHAHID can check it.",
+  "notes_ar": "يوضح كيفية نسخ النص من لقطة الشاشة باستخدام تحديد النص في هاتفك ليفحصه شاهد.",
+  "notes_ur": "دکھاتا ہے کہ فون کے متن انتخاب سے اسکرین شاٹ کا متن کیسے کاپی کریں تاکہ شاہد اسے چیک کر سکے۔"
 }
