@@ -1,6 +1,6 @@
 {
-  "version": 23,
-  "updated": "2026-11-28",
+  "version": 24,
+  "updated": "2026-11-29",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -84,39 +84,95 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "btzyw.com",
+      "domain": "soravitgranville.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "policysupportverified.my",
+      "domain": "roblox.com.et",
       "source": "OpenPhish"
     },
     {
-      "domain": "mebelsam.net",
+      "domain": "rbx.tg",
       "source": "OpenPhish"
     },
     {
-      "domain": "pokemonbattlegrounds.online",
+      "domain": "typedream.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "pokemonbattlegrounds.com",
+      "domain": "roblox.com.sy",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.ss",
+      "domain": "frostmedicals.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "boom-bush-boo.com",
+      "domain": "u.gy",
       "source": "OpenPhish"
     },
     {
-      "domain": "business-support-partner.com",
+      "domain": "cerposi.cfd",
       "source": "OpenPhish"
     },
     {
-      "domain": "misticamolduras.com.br",
+      "domain": "sh0pify14.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "dbs-bank.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "nacadvisor.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "multysensegroup.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "craftum.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rbcode.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ricohtrac.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "certoup.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tecknovision.in",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tiktokael.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bumbudapurkita.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kfuyk.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "afshisabkitab.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "dashboardkraken.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hostedbyfps.com",
       "source": "OpenPhish"
     },
     {
@@ -128,35 +184,87 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "13363311.com",
+      "domain": "guestconnecthouse.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "pkfods.net",
+      "domain": "especialistajuridico.digital",
       "source": "OpenPhish"
     },
     {
-      "domain": "folio-registro.top",
+      "domain": "welshmore.co.za",
       "source": "OpenPhish"
     },
     {
-      "domain": "hostedbyfps.com",
+      "domain": "pacecrm.org",
       "source": "OpenPhish"
     },
     {
-      "domain": "iceiy.com",
+      "domain": "qrc.sh",
       "source": "OpenPhish"
     },
     {
-      "domain": "find-device-phone.live",
+      "domain": "u.to",
       "source": "OpenPhish"
     },
     {
-      "domain": "find-cloudb-us.help",
+      "domain": "pl-oferta38025.cfd",
       "source": "OpenPhish"
     },
     {
-      "domain": "applerecoverylogin.ink",
+      "domain": "eventzones.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "autoscoutverif.online",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "itaucotascontempladas.com.br",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tela.tools",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rasmes.at",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "toksigirdxiyeri.icu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "robiox.com.gr",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rdt.li",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tailoper.at",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "synergie.es",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.gs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bmg37.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.ee",
       "source": "OpenPhish"
     },
     {
@@ -164,239 +272,7 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "applerecoverylogin.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "lost-appleld-lnfo.live",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ww-lciuodcom.shop",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "aolade.cn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "findmyiforgot-fmi.cfd",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "folio-registrofmi.cfd",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "signin.broker",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "zzuqg.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "allenvale.com.au",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "etrack-mon-colis.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "oblox.com.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "webador.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "xggkn.best",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "albumpipe.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "teamro.homes",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "u.gy",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "att-bonus.com.mx",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.bo",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "gubet365.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "https-wwwv-roblox.co",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.sy",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "4-y.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "borderclick.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ly",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "lutheranunderground.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "securedoccenter.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "typedream.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kolbosi.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "centralempresas.pro",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wasmer.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "abrdns.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "imtokekn.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "playerportalhub.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "f0undersfirm.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "yzz.me",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "gt.tc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "icb.lat",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple9.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple11.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple12.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple16.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "a-apple7.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple4.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple6.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "b-apple11.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "a-apple6.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "a-apple4.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "b-apple5.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple15.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple14.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "a-apple5.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple13.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple17.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple18.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple7.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple20.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "a-apple9.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "na-apple19.xyz",
+      "domain": "jerseysus.online",
       "source": "OpenPhish"
     }
   ],
@@ -480,15 +356,6 @@
   ],
   "news": [
     {
-      "title": "الهند تنقذ عشرات الإندونيسيين والماليزيين من عصابة احتيال إلكتروني",
-      "url": "https://www.alkhaleej.ae/2026-11-27/اقتصاد/أسواق-عربية-وعالمية/الهند-تنقذ-عشرات-الإندونيسيين-والماليزيين-من-عصابة-احتيال-إلكتروني",
-      "image": "",
-      "source": "alkhaleej.ae",
-      "ts": 1795761120,
-      "lang": "ar",
-      "summary": "قالت الشرطة الهندية إنها أنقذت ‌العشرات من الماليزيين والإندونيسيين الذين تم احتجازهم ​بشكل ⁠غير قانوني وإجبارهم ‌على المشاركة ‌في عملية احتيال إلكتروني في إحدى ضواحي العاصمة نيودلهي. وأفادت شرطة نيود ..."
-    },
-    {
       "title": "احتيال بـ «فلاتر خبيثة».. تطبيقات لتجميل الصور تسرق بيانات مستخدميها",
       "url": "https://www.emaratalyoum.com/local-section/other/KFNSFBRI5ZJVPGHUNYG3ZWUPVI/",
       "image": "https://www.emaratalyoum.com/resizer/v2/FWTDA7T6S5BPVCI533RIYQISCI.jpg?auth=b3f69dd69971394158b8f272087826496fd92de82b66e748cc66b60ec85e76d0&width=800&height=450&focal=542%2C428",
@@ -496,15 +363,6 @@
       "ts": 1795694760,
       "lang": "ar",
       "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
-    },
-    {
-      "title": "\"فاتف\" تشيد بالطاولة المستديرة التي نظّمتها الرئاسة الإماراتية لـ\"مينافاتف\"",
-      "url": "https://www.wam.ae/ar/article/c3fm2zw-فاتف-تشيد-بالطاولة-المستديرة-التي-نظمتها-الرئاسة",
-      "image": "",
-      "source": "wam.ae",
-      "ts": 1795563240,
-      "lang": "ar",
-      "summary": "أكد سعادة جايلز تومسون، رئيس مجموعة العمل المالي «فاتف» أهمية سرعة الاستجابة لجرائم الاحتيال، وتوسيع نطاق التعاون ليشمل شركات التكنولوجيا والاتصالات إلى جانب القطاعات الخاضعة للرقابة، مشدداً على ضرورة ..."
     },
     {
       "title": "Abu Dhabi Police issue warning against fraudulent ads, online links on rental bikes and holiday bookings",
@@ -523,6 +381,24 @@
       "ts": 1795344900,
       "lang": "ar",
       "summary": "حذّرت شرطة أبوظبي أفراد المجتمع من الوقوع ضحية للإعلانات والروابط الإلكترونية الوهمية التي يروّج لها محتالون عبر مواقع التواصل الاجتماعي والمنصات الإلكترونية، بشأن تأجير وبيع الدراجات النارية وحجز الا ..."
+    },
+    {
+      "title": "شرطة أبوظبي تحذر من احتيال تأجير الدراجات والاستراحات",
+      "url": "https://www.albayan.ae/news/uae/1566933",
+      "image": "https://www.albayan.ae/assets/images/2026/11/22/5423518.jpeg",
+      "source": "albayan.ae",
+      "ts": 1795304820,
+      "lang": "ar",
+      "summary": "حذّرت شرطة أبوظبي الجمهور من إعلانات وروابط إلكترونية وهمية، تستهدف الراغبين في استئجار الدراجات النارية، وحجز الاستراحا ..."
+    },
+    {
+      "title": "شرطة دبي تطيح بعصابة إجرامية متخصصة في الاحتيال الاستثماري",
+      "url": "https://www.alkhaleej.ae/2026-11-14/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AF%D8%A8%D9%8A-%D8%AA%D8%B7%D9%8A%D8%AD-%D8%A8%D8%B9%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A%D8%A9-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A",
+      "image": "",
+      "source": "alkhaleej.ae",
+      "ts": 1794629640,
+      "lang": "ar",
+      "summary": "شرطة دبي تضبط عصابة احتيال استثماري تستدرج لفتح حسابات ثم تستغلها لتمرير الأموال وتحذر من تسليم البيانات وتدعو للإبلاغ الفوري تمكنت القيادة العامة لشرطة دبي، ممثلة بالإدارة العامة للتحريات والمباحث ال ..."
     }
   ],
   "bad_apps": [],
@@ -1172,15 +1048,371 @@
         "ex": "سپانسرڈ: اتحاد کی 20ویں سالگرہ، سب کے لیے مفت ٹکٹ، ابھی حاصل کریں!",
         "do": "صرف تصدیق شدہ سرکاری اکاؤنٹس فالو کریں۔ پیشکش سرکاری ویب سائٹ پر چیک کریں۔"
       }
+    },
+    {
+      "id": "voiceclone",
+      "cat": "method",
+      "icon": "🗣️",
+      "en": {
+        "t": "AI voice cloning and deepfake video calls",
+        "d": "Scammers copy a relative's or boss's voice from a short online video, or fake a video call, then ask for money urgently.",
+        "signs": [
+          "The voice sounds right but the request is unusual and urgent",
+          "They refuse to answer a personal question or the safe word",
+          "Video is short, blurry or keeps freezing"
+        ],
+        "ex": "Mum, it's me. I've been in an accident and the police want 5,000 AED now. Please don't tell Dad.",
+        "do": "Ask for your family safe word, hang up and call back on the saved number. Use SHAHID's \"Is it really them?\"."
+      },
+      "ar": {
+        "t": "استنساخ الصوت بالذكاء الاصطناعي ومكالمات الفيديو المزيفة",
+        "d": "يقلد المحتالون صوت قريب أو مدير من فيديو قصير على الإنترنت، أو يزيفون مكالمة فيديو، ثم يطلبون المال بشكل عاجل.",
+        "signs": [
+          "الصوت يبدو صحيحا لكن الطلب غريب وعاجل",
+          "يرفض الإجابة عن سؤال شخصي أو كلمة الأمان",
+          "الفيديو قصير أو غير واضح أو يتجمد"
+        ],
+        "ex": "أمي، هذا أنا. تعرضت لحادث والشرطة تريد 5000 درهم الآن. أرجوك لا تخبري أبي.",
+        "do": "اطلب كلمة الأمان العائلية، أغلق الخط واتصل بالرقم المحفوظ. استخدم \"هل هو فعلا هو؟\" في شاهد."
+      },
+      "ur": {
+        "t": "مصنوعی ذہانت سے آواز کی نقل اور جعلی ویڈیو کالز",
+        "d": "دھوکہ باز مختصر آن لائن ویڈیو سے رشتہ دار یا باس کی آواز نقل کرتے ہیں، یا جعلی ویڈیو کال کرتے ہیں، پھر فوری رقم مانگتے ہیں۔",
+        "signs": [
+          "آواز ٹھیک لگتی ہے مگر درخواست عجیب اور فوری ہے",
+          "ذاتی سوال یا حفاظتی لفظ کا جواب نہیں دیتے",
+          "ویڈیو مختصر، دھندلی یا بار بار رکتی ہے"
+        ],
+        "ex": "امی، میں ہوں۔ میرا حادثہ ہو گیا ہے اور پولیس ابھی 5000 درہم مانگ رہی ہے۔ ابو کو نہ بتائیں۔",
+        "do": "خاندانی حفاظتی لفظ پوچھیں، کال بند کر کے محفوظ نمبر پر واپس کال کریں۔ شاہد کا \"کیا واقعی وہی ہیں؟\" استعمال کریں۔"
+      }
+    },
+    {
+      "id": "complaint",
+      "cat": "method",
+      "icon": "📝",
+      "en": {
+        "t": "Fake complaint and refund websites",
+        "d": "When you search online to complain about a lost parcel or a bad purchase, fake \"consumer protection\" or \"refund\" sites appear and ask for your card details.",
+        "signs": [
+          "Found through a search ad, not the official site",
+          "Asks for card details or a fee to process a refund",
+          "Address is not a .gov.ae site"
+        ],
+        "ex": "Consumer Protection UAE: enter your card details to receive your 350 AED refund.",
+        "do": "Complain only through the Ministry of Economy (800 1222) or your bank. Type the official address yourself."
+      },
+      "ar": {
+        "t": "مواقع الشكاوى واسترداد الأموال المزيفة",
+        "d": "عند البحث على الإنترنت لتقديم شكوى عن طرد ضائع أو عملية شراء، تظهر مواقع \"حماية المستهلك\" أو \"الاسترداد\" المزيفة وتطلب بيانات بطاقتك.",
+        "signs": [
+          "وصلت إليه من إعلان في البحث وليس الموقع الرسمي",
+          "يطلب بيانات البطاقة أو رسوما لمعالجة الاسترداد",
+          "العنوان ليس موقعا حكوميا ينتهي بـ .gov.ae"
+        ],
+        "ex": "حماية المستهلك الإمارات: أدخل بيانات بطاقتك لاستلام مبلغ الاسترداد 350 درهم.",
+        "do": "قدم الشكوى فقط عبر وزارة الاقتصاد (800 1222) أو بنكك. اكتب العنوان الرسمي بنفسك."
+      },
+      "ur": {
+        "t": "جعلی شکایت اور رقم واپسی کی ویب سائٹس",
+        "d": "گم شدہ پارسل یا خریداری کی شکایت کے لیے آن لائن تلاش کریں تو جعلی \"صارف تحفظ\" یا \"رقم واپسی\" سائٹس آتی ہیں اور کارڈ تفصیل مانگتی ہیں۔",
+        "signs": [
+          "سرچ اشتہار سے ملی، سرکاری سائٹ سے نہیں",
+          "رقم واپسی کے لیے کارڈ تفصیل یا فیس مانگتی ہے",
+          "پتہ .gov.ae والی سرکاری سائٹ نہیں"
+        ],
+        "ex": "صارف تحفظ یو اے ای: 350 درہم کی واپسی کے لیے کارڈ تفصیل درج کریں۔",
+        "do": "شکایت صرف وزارت معیشت (800 1222) یا اپنے بینک سے کریں۔ سرکاری پتہ خود ٹائپ کریں۔"
+      }
+    },
+    {
+      "id": "visa",
+      "cat": "type",
+      "icon": "🛂",
+      "en": {
+        "t": "Fake visa and job-for-cash offers",
+        "d": "Social media ads promise a UAE visa or a job with a real company name if you pay a fee or send your passport and Emirates ID.",
+        "signs": [
+          "Payment before any interview or contract",
+          "Only WhatsApp contact, no official company email",
+          "Asks for copies of passport or Emirates ID early"
+        ],
+        "ex": "Hiring now at a famous Dubai company! Visa + job guaranteed. Pay 2,500 AED processing fee on WhatsApp.",
+        "do": "Real employers and ICP never sell visas through ads. Check jobs on the company's official site and never send ID copies to strangers."
+      },
+      "ar": {
+        "t": "عروض التأشيرات والوظائف المزيفة مقابل المال",
+        "d": "إعلانات على وسائل التواصل تعد بتأشيرة إماراتية أو وظيفة باسم شركة حقيقية مقابل رسوم أو إرسال جواز السفر والهوية.",
+        "signs": [
+          "الدفع قبل أي مقابلة أو عقد",
+          "التواصل عبر واتساب فقط دون بريد رسمي للشركة",
+          "طلب نسخ الجواز أو الهوية مبكرا"
+        ],
+        "ex": "توظيف فوري في شركة مشهورة في دبي! تأشيرة ووظيفة مضمونة. ادفع 2500 درهم رسوم معاملة عبر واتساب.",
+        "do": "أصحاب العمل الحقيقيون والهيئة الاتحادية للهوية لا يبيعون التأشيرات عبر الإعلانات. تحقق من الوظائف في الموقع الرسمي للشركة ولا ترسل نسخ هويتك للغرباء."
+      },
+      "ur": {
+        "t": "جعلی ویزا اور پیسوں کے بدلے نوکری کی پیشکش",
+        "d": "سوشل میڈیا اشتہارات اصل کمپنی کے نام سے یو اے ای ویزا یا نوکری کا وعدہ کرتے ہیں اگر آپ فیس دیں یا پاسپورٹ اور ایمریٹس آئی ڈی بھیجیں۔",
+        "signs": [
+          "انٹرویو یا معاہدے سے پہلے ادائیگی",
+          "صرف واٹس ایپ رابطہ، کمپنی کا سرکاری ای میل نہیں",
+          "جلدی پاسپورٹ یا ایمریٹس آئی ڈی کی کاپی مانگنا"
+        ],
+        "ex": "دبئی کی مشہور کمپنی میں فوری بھرتی! ویزا اور نوکری کی ضمانت۔ واٹس ایپ پر 2500 درہم پروسیسنگ فیس ادا کریں۔",
+        "do": "اصل آجر اور ICP اشتہارات سے ویزے نہیں بیچتے۔ کمپنی کی سرکاری سائٹ پر نوکری چیک کریں اور اجنبیوں کو شناختی کاپیاں نہ بھیجیں۔"
+      }
     }
   ],
   "app": {
-    "versionCode": 31,
-    "versionName": "2.18.2",
+    "versionCode": 34,
+    "versionName": "2.19.1",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "f132343eb9276e7b90b3adb2d4635dd0a05d91ae76279bf8a2c3e1857bad7707",
-    "notes_en": "Test release: checks that new versions are announced with a notification.",
-    "notes_ar": "إصدار تجريبي: للتأكد من الإعلان عن الإصدارات الجديدة بإشعار.",
-    "notes_ur": "آزمائشی ریلیز: یہ جانچنے کے لیے کہ نئے ورژن نوٹیفکیشن کے ساتھ بتائے جاتے ہیں۔"
-  }
+    "sha256": "f5f53eb9a7497dc24857d349649d39c8a652779a1d4c53d4ff86701635d6e1b9",
+    "notes_en": "Banking-call guard for phone and WhatsApp calls, 'I've been scammed' helper, official numbers to call back, family safe word, QR checks, simple mode and family scam drills.",
+    "notes_ar": "حماية البنك أثناء المكالمات الهاتفية ومكالمات واتساب، ومساعد \"تعرضت للاحتيال\"، والأرقام الرسمية للاتصال، وكلمة الأمان العائلية، وفحص رموز QR، والوضع المبسط، وتمارين الاحتيال للعائلة.",
+    "notes_ur": "فون اور واٹس ایپ کالز کے دوران بینک کی حفاظت، \"میرے ساتھ دھوکہ ہوا\" مددگار، واپس کال کے لیے سرکاری نمبر، خاندانی حفاظتی لفظ، QR جانچ، آسان موڈ اور خاندانی دھوکے کی مشقیں۔"
+  },
+  "contacts": [
+    {
+      "group": "bank",
+      "en": "Emirates NBD",
+      "ar": "بنك الإمارات دبي الوطني",
+      "dial": "600540000",
+      "show": "600 54 0000",
+      "site": "emiratesnbd.com"
+    },
+    {
+      "group": "bank",
+      "en": "First Abu Dhabi Bank (FAB)",
+      "ar": "بنك أبوظبي الأول",
+      "dial": "600525500",
+      "show": "600 52 5500",
+      "site": "bankfab.com"
+    },
+    {
+      "group": "bank",
+      "en": "ADCB",
+      "ar": "بنك أبوظبي التجاري",
+      "dial": "600502030",
+      "show": "600 50 2030",
+      "site": "adcb.com"
+    },
+    {
+      "group": "bank",
+      "en": "Dubai Islamic Bank",
+      "ar": "بنك دبي الإسلامي",
+      "dial": "046092222",
+      "show": "04 609 2222",
+      "site": "dib.ae"
+    },
+    {
+      "group": "bank",
+      "en": "ADIB",
+      "ar": "مصرف أبوظبي الإسلامي",
+      "dial": "600543216",
+      "show": "600 543 216",
+      "site": "adib.ae"
+    },
+    {
+      "group": "bank",
+      "en": "Mashreq",
+      "ar": "بنك المشرق",
+      "dial": "044244444",
+      "show": "04 424 4444",
+      "site": "mashreq.com"
+    },
+    {
+      "group": "bank",
+      "en": "RAKBANK",
+      "ar": "بنك رأس الخيمة الوطني",
+      "dial": "600544049",
+      "show": "600 54 4049",
+      "site": "rakbank.ae"
+    },
+    {
+      "group": "bank",
+      "en": "Commercial Bank of Dubai (CBD)",
+      "ar": "بنك دبي التجاري",
+      "dial": "600575556",
+      "show": "600 575 556",
+      "site": "cbd.ae"
+    },
+    {
+      "group": "bank",
+      "en": "Emirates Islamic",
+      "ar": "الإمارات الإسلامي",
+      "dial": "600599995",
+      "show": "600 599995",
+      "site": "emiratesislamic.ae"
+    },
+    {
+      "group": "bank",
+      "en": "Ajman Bank",
+      "ar": "مصرف عجمان",
+      "dial": "80022",
+      "show": "800 22",
+      "site": "ajmanbank.ae"
+    },
+    {
+      "group": "bank",
+      "en": "HSBC UAE",
+      "ar": "إتش إس بي سي الإمارات",
+      "dial": "600554722",
+      "show": "600 55 4722",
+      "site": "hsbc.ae"
+    },
+    {
+      "group": "bank",
+      "en": "Citibank UAE",
+      "ar": "سيتي بنك الإمارات",
+      "dial": "+97143114000",
+      "show": "+971 4 311 4000",
+      "site": "citibank.ae"
+    },
+    {
+      "group": "bank",
+      "en": "Standard Chartered UAE",
+      "ar": "ستاندرد تشارترد الإمارات",
+      "dial": "600522288",
+      "show": "600 5222 88",
+      "site": "sc.com/ae"
+    },
+    {
+      "group": "telecom",
+      "en": "e& (Etisalat)",
+      "ar": "اتصالات من e&",
+      "dial": "101",
+      "show": "101 (800 101)",
+      "site": "etisalat.ae"
+    },
+    {
+      "group": "telecom",
+      "en": "du",
+      "ar": "دو",
+      "dial": "155",
+      "show": "155 (800 155)",
+      "site": "du.ae"
+    },
+    {
+      "group": "telecom",
+      "en": "Virgin Mobile UAE",
+      "ar": "فيرجن موبايل الإمارات",
+      "dial": "800165",
+      "show": "800 165",
+      "site": "virginmobile.ae"
+    },
+    {
+      "group": "police",
+      "en": "Dubai Police (non-emergency)",
+      "ar": "شرطة دبي (غير الطارئ)",
+      "dial": "901",
+      "show": "901",
+      "site": "dubaipolice.gov.ae"
+    },
+    {
+      "group": "police",
+      "en": "Abu Dhabi Police call centre",
+      "ar": "مركز اتصال شرطة أبوظبي",
+      "dial": "8003333",
+      "show": "800 3333",
+      "site": "adpolice.gov.ae"
+    },
+    {
+      "group": "police",
+      "en": "Aman service (Abu Dhabi Police)",
+      "ar": "خدمة أمان (شرطة أبوظبي)",
+      "dial": "8002626",
+      "show": "800 2626",
+      "site": "adpolice.gov.ae"
+    },
+    {
+      "group": "police",
+      "en": "Sharjah Police",
+      "ar": "شرطة الشارقة",
+      "dial": "901",
+      "show": "901",
+      "site": "shjpolice.gov.ae"
+    },
+    {
+      "group": "police",
+      "en": "Emergency (police, ambulance)",
+      "ar": "الطوارئ (الشرطة والإسعاف)",
+      "dial": "999",
+      "show": "999",
+      "site": ""
+    },
+    {
+      "group": "gov",
+      "en": "UAE PASS",
+      "ar": "الهوية الرقمية UAE PASS",
+      "dial": "600561111",
+      "show": "600 56 1111",
+      "site": "uaepass.ae"
+    },
+    {
+      "group": "gov",
+      "en": "ICP (Identity & Citizenship)",
+      "ar": "الهيئة الاتحادية للهوية والجنسية",
+      "dial": "600522222",
+      "show": "600 522222",
+      "site": "icp.gov.ae"
+    },
+    {
+      "group": "gov",
+      "en": "RTA",
+      "ar": "هيئة الطرق والمواصلات",
+      "dial": "8009090",
+      "show": "800 9090",
+      "site": "rta.ae"
+    },
+    {
+      "group": "gov",
+      "en": "Emirates Post",
+      "ar": "بريد الإمارات",
+      "dial": "600599999",
+      "show": "600 599999",
+      "site": "emiratespost.ae"
+    },
+    {
+      "group": "gov",
+      "en": "DEWA",
+      "ar": "هيئة كهرباء ومياه دبي",
+      "dial": "046019999",
+      "show": "04 601 9999",
+      "site": "dewa.gov.ae"
+    },
+    {
+      "group": "help",
+      "en": "Sanadak (banking & insurance ombudsman)",
+      "ar": "سندك (تسوية شكاوى البنوك والتأمين)",
+      "dial": "8007262325",
+      "show": "800 SANADAK (800 72 623 25)",
+      "site": "sanadak.gov.ae"
+    },
+    {
+      "group": "help",
+      "en": "Central Bank consumer protection",
+      "ar": "حماية المستهلك في المصرف المركزي",
+      "dial": "80022823",
+      "show": "800 CBUAE (22823)",
+      "site": "centralbank.ae"
+    },
+    {
+      "group": "help",
+      "en": "TDRA (telecom complaints)",
+      "ar": "هيئة تنظيم الاتصالات والحكومة الرقمية",
+      "dial": "80012",
+      "show": "800 12",
+      "site": "tdra.gov.ae"
+    },
+    {
+      "group": "help",
+      "en": "Ministry of Economy (consumer protection)",
+      "ar": "وزارة الاقتصاد (حماية المستهلك)",
+      "dial": "8001222",
+      "show": "800 1222",
+      "site": "moec.gov.ae"
+    }
+  ]
 }
