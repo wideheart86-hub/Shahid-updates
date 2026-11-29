@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "updated": "2026-11-29",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -296,6 +296,15 @@
   ],
   "news": [
     {
+      "title": "الهند تنقذ عشرات الإندونيسيين والماليزيين من عصابة احتيال إلكتروني",
+      "url": "https://www.alkhaleej.ae/2026-11-27/اقتصاد/أسواق-عربية-وعالمية/الهند-تنقذ-عشرات-الإندونيسيين-والماليزيين-من-عصابة-احتيال-إلكتروني",
+      "image": "",
+      "source": "alkhaleej.ae",
+      "ts": 1795761120,
+      "lang": "ar",
+      "summary": "قالت الشرطة الهندية إنها أنقذت ‌العشرات من الماليزيين والإندونيسيين الذين تم احتجازهم ​بشكل ⁠غير قانوني وإجبارهم ‌على المشاركة ‌في عملية احتيال إلكتروني في إحدى ضواحي العاصمة نيودلهي. وأفادت شرطة نيود ..."
+    },
+    {
       "title": "احتيال بـ «فلاتر خبيثة».. تطبيقات لتجميل الصور تسرق بيانات مستخدميها",
       "url": "https://www.emaratalyoum.com/local-section/other/KFNSFBRI5ZJVPGHUNYG3ZWUPVI/",
       "image": "https://www.emaratalyoum.com/resizer/v2/FWTDA7T6S5BPVCI533RIYQISCI.jpg?auth=b3f69dd69971394158b8f272087826496fd92de82b66e748cc66b60ec85e76d0&width=800&height=450&focal=542%2C428",
@@ -303,6 +312,15 @@
       "ts": 1795694760,
       "lang": "ar",
       "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
+    },
+    {
+      "title": "Abu Dhabi Police issue warning against fraudulent ads, online links on rental bikes and holiday bookings",
+      "url": "https://www.gulftoday.ae/news/2026/11/22/abu-dhbai-police-issue-warning-against-fraudulent-ads-online-links-on-rental-bikes-and-holiday-bookings",
+      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/22/1128983.webp",
+      "source": "gulftoday.ae",
+      "ts": 1795349640,
+      "lang": "en",
+      "summary": "Abu Dhabi Police have warned the public against falling victim to fraudulent advertisements and online links promoted by scammers via social media and ..."
     },
     {
       "title": "شرطة أبوظبي تحذر من إعلانات وهمية لتأجير الدراجات وحجز الاستراحات والعزب",
@@ -321,24 +339,6 @@
       "ts": 1795304820,
       "lang": "ar",
       "summary": "حذّرت شرطة أبوظبي الجمهور من إعلانات وروابط إلكترونية وهمية، تستهدف الراغبين في استئجار الدراجات النارية، وحجز الاستراحا ..."
-    },
-    {
-      "title": "شرطة دبي تطيح بعصابة إجرامية متخصصة في الاحتيال الاستثماري",
-      "url": "https://www.alkhaleej.ae/2026-11-14/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AF%D8%A8%D9%8A-%D8%AA%D8%B7%D9%8A%D8%AD-%D8%A8%D8%B9%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A%D8%A9-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A",
-      "image": "",
-      "source": "alkhaleej.ae",
-      "ts": 1794629640,
-      "lang": "ar",
-      "summary": "شرطة دبي تضبط عصابة احتيال استثماري تستدرج لفتح حسابات ثم تستغلها لتمرير الأموال وتحذر من تسليم البيانات وتدعو للإبلاغ الفوري تمكنت القيادة العامة لشرطة دبي، ممثلة بالإدارة العامة للتحريات والمباحث ال ..."
-    },
-    {
-      "title": "شرطة دبي تطيح بعصابة إجرامية منظمة متخصصة في الاحتيال الاستثماري",
-      "url": "https://www.emaratalyoum.com/local-section/other/2026-11-14-1.2102739",
-      "image": "https://www.emaratalyoum.com/resizer/v2/NVIFJSQ2EZMHVD5UYFK2SHVCHI.jpg?auth=56a6c04fbf3856fd1cee7798bffc0cf912e7713485a5ab7c08499a35d55ea2a5&width=800&height=450&smart=true",
-      "source": "emaratalyoum.com",
-      "ts": 1794614940,
-      "lang": "ar",
-      "summary": "تمكنت القيادة العامة لشرطة دبي، ممثلة بالإدارة العامة للتحريات والمباحث الجنائية، من الإطاحة بعصابة إجرامية منظمة تخصصت في الاحتيال الاستثماري، من خلال استدراج أشخاص وإغرائهم بمقابل مادي لفتح حسابات ب ..."
     }
   ],
   "bad_apps": [],
@@ -1105,13 +1105,13 @@
     }
   ],
   "app": {
-    "versionCode": 35,
-    "versionName": "2.19.2",
+    "versionCode": 36,
+    "versionName": "2.20.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "e0e70d4065de25676796e0daec67725d12df7d77b5687004f9eb288642ddf1c9",
-    "notes_en": "Shows how to copy text from a screenshot with your phone's text selection so SHAHID can check it.",
-    "notes_ar": "يوضح كيفية نسخ النص من لقطة الشاشة باستخدام تحديد النص في هاتفك ليفحصه شاهد.",
-    "notes_ur": "دکھاتا ہے کہ فون کے متن انتخاب سے اسکرین شاٹ کا متن کیسے کاپی کریں تاکہ شاہد اسے چیک کر سکے۔"
+    "sha256": "2e63b41fbd46ea9fa9f9a57055ef25515af788ca2eaafe7a865220c71165fc0d",
+    "notes_en": "Smartwatch-friendly alerts: SHAHID's own vibration, banking-call warnings on your wrist, and a test alert for Huawei and Wear OS watches.",
+    "notes_ar": "تنبيهات مناسبة للساعات الذكية: اهتزاز خاص بشاهد، وتحذيرات البنك أثناء المكالمات على معصمك، وتنبيه تجريبي لساعات هواوي و Wear OS.",
+    "notes_ur": "اسمارٹ واچ کے موافق الرٹس: شاہد کی اپنی وائبریشن، کال کے دوران بینک کی وارننگ آپ کی کلائی پر، اور ہواوے و Wear OS گھڑیوں کے لیے آزمائشی الرٹ۔"
   },
   "contacts": [
     {
