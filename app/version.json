@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "2.20.3",
-  "notes_en": "Smaller and better protected app.",
-  "notes_ar": "تطبيق أصغر حجما وأفضل حماية.",
-  "notes_ur": "چھوٹی اور بہتر محفوظ ایپ۔"
+  "versionCode": 40,
+  "versionName": "2.20.4",
+  "notes_en": "Banking-call guard now watches the whole call on Huawei and other phones.",
+  "notes_ar": "حماية البنك أثناء المكالمات تراقب الآن المكالمة كاملة على هواوي والهواتف الأخرى.",
+  "notes_ur": "کال کے دوران بینک کی حفاظت اب ہواوے اور دوسرے فونز پر پوری کال کی نگرانی کرتی ہے۔"
 }
