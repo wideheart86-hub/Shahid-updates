@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "updated": "2026-11-30",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -1105,13 +1105,13 @@
     }
   ],
   "app": {
-    "versionCode": 43,
-    "versionName": "2.20.7",
+    "versionCode": 44,
+    "versionName": "2.20.8",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "4fbd631df1db1b4bd0f0f8536491fe6b07535ac6d4af575556bf8fbe5b85baae",
-    "notes_en": "New test on the banking-call guard screen: check whether SHAHID can see your bank app, without making a call.",
-    "notes_ar": "اختبار جديد في شاشة حماية البنك أثناء المكالمات: تحقق إن كان شاهد يرى تطبيق البنك، دون الحاجة لمكالمة.",
-    "notes_ur": "کال کے دوران بینک کی حفاظت کی اسکرین پر نیا ٹیسٹ: کال کیے بغیر دیکھیں کہ کیا شاہد آپ کی بینک ایپ دیکھ سکتا ہے۔"
+    "sha256": "9bb4c4efe780fc7473a3fa3c5c54ee3876afd7ca138841a18d6ca816fb78a60c",
+    "notes_en": "Banking-call guard stays active for the whole call, even on phones that pause apps in the background.",
+    "notes_ar": "حماية البنك أثناء المكالمات تبقى فعالة طوال المكالمة، حتى على الهواتف التي توقف التطبيقات في الخلفية.",
+    "notes_ur": "کال کے دوران بینک کی حفاظت پوری کال میں فعال رہتی ہے، ان فونز پر بھی جو پس منظر میں ایپس روک دیتے ہیں۔"
   },
   "contacts": [
     {
