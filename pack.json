@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "updated": "2026-11-30",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -296,15 +296,6 @@
   ],
   "news": [
     {
-      "title": "الهند تنقذ عشرات الإندونيسيين والماليزيين من عصابة احتيال إلكتروني",
-      "url": "https://www.alkhaleej.ae/2026-11-27/اقتصاد/أسواق-عربية-وعالمية/الهند-تنقذ-عشرات-الإندونيسيين-والماليزيين-من-عصابة-احتيال-إلكتروني",
-      "image": "",
-      "source": "alkhaleej.ae",
-      "ts": 1795761120,
-      "lang": "ar",
-      "summary": "قالت الشرطة الهندية إنها أنقذت ‌العشرات من الماليزيين والإندونيسيين الذين تم احتجازهم ​بشكل ⁠غير قانوني وإجبارهم ‌على المشاركة ‌في عملية احتيال إلكتروني في إحدى ضواحي العاصمة نيودلهي. وأفادت شرطة نيود ..."
-    },
-    {
       "title": "احتيال بـ «فلاتر خبيثة».. تطبيقات لتجميل الصور تسرق بيانات مستخدميها",
       "url": "https://www.emaratalyoum.com/local-section/other/KFNSFBRI5ZJVPGHUNYG3ZWUPVI/",
       "image": "https://www.emaratalyoum.com/resizer/v2/FWTDA7T6S5BPVCI533RIYQISCI.jpg?auth=b3f69dd69971394158b8f272087826496fd92de82b66e748cc66b60ec85e76d0&width=800&height=450&focal=542%2C428",
@@ -339,6 +330,15 @@
       "ts": 1795304820,
       "lang": "ar",
       "summary": "حذّرت شرطة أبوظبي الجمهور من إعلانات وروابط إلكترونية وهمية، تستهدف الراغبين في استئجار الدراجات النارية، وحجز الاستراحا ..."
+    },
+    {
+      "title": "شرطة دبي تطيح بعصابة إجرامية متخصصة في الاحتيال الاستثماري",
+      "url": "https://www.alkhaleej.ae/2026-11-14/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AF%D8%A8%D9%8A-%D8%AA%D8%B7%D9%8A%D8%AD-%D8%A8%D8%B9%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A%D8%A9-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A",
+      "image": "",
+      "source": "alkhaleej.ae",
+      "ts": 1794629640,
+      "lang": "ar",
+      "summary": "شرطة دبي تضبط عصابة احتيال استثماري تستدرج لفتح حسابات ثم تستغلها لتمرير الأموال وتحذر من تسليم البيانات وتدعو للإبلاغ الفوري تمكنت القيادة العامة لشرطة دبي، ممثلة بالإدارة العامة للتحريات والمباحث ال ..."
     }
   ],
   "bad_apps": [],
@@ -1105,13 +1105,13 @@
     }
   ],
   "app": {
-    "versionCode": 44,
-    "versionName": "2.20.8",
+    "versionCode": 45,
+    "versionName": "2.20.9",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "9bb4c4efe780fc7473a3fa3c5c54ee3876afd7ca138841a18d6ca816fb78a60c",
-    "notes_en": "Banking-call guard stays active for the whole call, even on phones that pause apps in the background.",
-    "notes_ar": "حماية البنك أثناء المكالمات تبقى فعالة طوال المكالمة، حتى على الهواتف التي توقف التطبيقات في الخلفية.",
-    "notes_ur": "کال کے دوران بینک کی حفاظت پوری کال میں فعال رہتی ہے، ان فونز پر بھی جو پس منظر میں ایپس روک دیتے ہیں۔"
+    "sha256": "166a594e555b389cd887c996aaca9ec76fa524ea65a0d6604be6958ce5ebf636",
+    "notes_en": "Banking-call guard check shows if your phone paused SHAHID during a call, with a button to fix it. The call notice now also advises you to hang up if asked to open your bank app.",
+    "notes_ar": "شاشة فحص حماية البنك تبين إن أوقف هاتفك شاهد أثناء مكالمة، مع زر لإصلاح ذلك. وإشعار المكالمة ينصحك الآن بإنهاء المكالمة إذا طلب منك فتح تطبيق البنك.",
+    "notes_ur": "بینک کی حفاظت کی جانچ اسکرین دکھاتی ہے کہ کیا آپ کے فون نے کال کے دوران شاہد کو روکا، اور اسے ٹھیک کرنے کا بٹن بھی۔ کال کا نوٹس اب یہ بھی کہتا ہے کہ اگر بینک ایپ کھولنے کو کہا جائے تو کال بند کر دیں۔"
   },
   "contacts": [
     {
