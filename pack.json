@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "updated": "2026-11-30",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -1105,13 +1105,13 @@
     }
   ],
   "app": {
-    "versionCode": 45,
-    "versionName": "2.20.9",
+    "versionCode": 46,
+    "versionName": "2.20.10",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "166a594e555b389cd887c996aaca9ec76fa524ea65a0d6604be6958ce5ebf636",
-    "notes_en": "Banking-call guard check shows if your phone paused SHAHID during a call, with a button to fix it. The call notice now also advises you to hang up if asked to open your bank app.",
-    "notes_ar": "شاشة فحص حماية البنك تبين إن أوقف هاتفك شاهد أثناء مكالمة، مع زر لإصلاح ذلك. وإشعار المكالمة ينصحك الآن بإنهاء المكالمة إذا طلب منك فتح تطبيق البنك.",
-    "notes_ur": "بینک کی حفاظت کی جانچ اسکرین دکھاتی ہے کہ کیا آپ کے فون نے کال کے دوران شاہد کو روکا، اور اسے ٹھیک کرنے کا بٹن بھی۔ کال کا نوٹس اب یہ بھی کہتا ہے کہ اگر بینک ایپ کھولنے کو کہا جائے تو کال بند کر دیں۔"
+    "sha256": "632e58e562796a1063461874fc9657f799361a19defd4c0e9ce7664165b97b1b",
+    "notes_en": "The banking-call warning now opens as its own screen on top of your bank app, so bank apps can't hide it.",
+    "notes_ar": "تحذير البنك أثناء المكالمات يفتح الآن كشاشة مستقلة فوق تطبيق البنك، فلا تستطيع تطبيقات البنوك إخفاءه.",
+    "notes_ur": "کال کے دوران بینک کا انتباہ اب آپ کی بینک ایپ کے اوپر الگ اسکرین کے طور پر کھلتا ہے، اس لیے بینک ایپس اسے چھپا نہیں سکتیں۔"
   },
   "contacts": [
     {
