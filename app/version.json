@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "2.20.10",
-  "notes_en": "The banking-call warning now opens as its own screen on top of your bank app, so bank apps can't hide it.",
-  "notes_ar": "تحذير البنك أثناء المكالمات يفتح الآن كشاشة مستقلة فوق تطبيق البنك، فلا تستطيع تطبيقات البنوك إخفاءه.",
-  "notes_ur": "کال کے دوران بینک کا انتباہ اب آپ کی بینک ایپ کے اوپر الگ اسکرین کے طور پر کھلتا ہے، اس لیے بینک ایپس اسے چھپا نہیں سکتیں۔"
+  "versionCode": 47,
+  "versionName": "2.20.11",
+  "notes_en": "Clearer steps on the banking-call guard screen for letting SHAHID run during calls on Huawei phones.",
+  "notes_ar": "خطوات أوضح في شاشة حماية البنك لتشغيل شاهد أثناء المكالمات على هواتف هواوي.",
+  "notes_ur": "ہواوے فونز پر کالز کے دوران شاہد کو چلنے دینے کے لیے بینک کی حفاظت کی اسکرین پر واضح اقدامات۔"
 }
