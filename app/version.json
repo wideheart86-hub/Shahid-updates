@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "2.20.7",
-  "notes_en": "New test on the banking-call guard screen: check whether SHAHID can see your bank app, without making a call.",
-  "notes_ar": "اختبار جديد في شاشة حماية البنك أثناء المكالمات: تحقق إن كان شاهد يرى تطبيق البنك، دون الحاجة لمكالمة.",
-  "notes_ur": "کال کے دوران بینک کی حفاظت کی اسکرین پر نیا ٹیسٹ: کال کیے بغیر دیکھیں کہ کیا شاہد آپ کی بینک ایپ دیکھ سکتا ہے۔"
+  "versionCode": 44,
+  "versionName": "2.20.8",
+  "notes_en": "Banking-call guard stays active for the whole call, even on phones that pause apps in the background.",
+  "notes_ar": "حماية البنك أثناء المكالمات تبقى فعالة طوال المكالمة، حتى على الهواتف التي توقف التطبيقات في الخلفية.",
+  "notes_ur": "کال کے دوران بینک کی حفاظت پوری کال میں فعال رہتی ہے، ان فونز پر بھی جو پس منظر میں ایپس روک دیتے ہیں۔"
 }
