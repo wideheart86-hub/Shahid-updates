@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "2.20.8",
-  "notes_en": "Banking-call guard stays active for the whole call, even on phones that pause apps in the background.",
-  "notes_ar": "حماية البنك أثناء المكالمات تبقى فعالة طوال المكالمة، حتى على الهواتف التي توقف التطبيقات في الخلفية.",
-  "notes_ur": "کال کے دوران بینک کی حفاظت پوری کال میں فعال رہتی ہے، ان فونز پر بھی جو پس منظر میں ایپس روک دیتے ہیں۔"
+  "versionCode": 45,
+  "versionName": "2.20.9",
+  "notes_en": "Banking-call guard check shows if your phone paused SHAHID during a call, with a button to fix it. The call notice now also advises you to hang up if asked to open your bank app.",
+  "notes_ar": "شاشة فحص حماية البنك تبين إن أوقف هاتفك شاهد أثناء مكالمة، مع زر لإصلاح ذلك. وإشعار المكالمة ينصحك الآن بإنهاء المكالمة إذا طلب منك فتح تطبيق البنك.",
+  "notes_ur": "بینک کی حفاظت کی جانچ اسکرین دکھاتی ہے کہ کیا آپ کے فون نے کال کے دوران شاہد کو روکا، اور اسے ٹھیک کرنے کا بٹن بھی۔ کال کا نوٹس اب یہ بھی کہتا ہے کہ اگر بینک ایپ کھولنے کو کہا جائے تو کال بند کر دیں۔"
 }
