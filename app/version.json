@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "2.20.1",
-  "notes_en": "Banking-call guard works on more phones (including Huawei), with a check screen, 'My banking apps' and a demo warning.",
-  "notes_ar": "حماية البنك أثناء المكالمات تعمل على هواتف أكثر (ومنها هواوي)، مع شاشة فحص و\"تطبيقات البنوك لدي\" وتحذير تجريبي.",
-  "notes_ur": "کال کے دوران بینک کی حفاظت اب زیادہ فونز (بشمول ہواوے) پر کام کرتی ہے، چیک اسکرین، \"میری بینکنگ ایپس\" اور آزمائشی وارننگ کے ساتھ۔"
+  "versionCode": 38,
+  "versionName": "2.20.2",
+  "notes_en": "Update checks always get the newest version, and SHAHID tells you when you're up to date.",
+  "notes_ar": "فحص التحديثات يحصل دائما على أحدث إصدار، ويخبرك شاهد عندما يكون لديك أحدث إصدار.",
+  "notes_ur": "اپ ڈیٹ کی جانچ ہمیشہ تازہ ترین ورژن حاصل کرتی ہے، اور شاہد بتاتا ہے جب آپ کے پاس تازہ ترین ورژن ہو۔"
 }
