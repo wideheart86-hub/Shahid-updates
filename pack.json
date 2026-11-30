@@ -1,5 +1,5 @@
 {
-  "version": 38,
+  "version": 39,
   "updated": "2026-11-30",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -84,23 +84,31 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "roblox.com.kz",
+      "domain": "authenticationpaypal.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "businesspartnerpage.com",
+      "domain": "auth.properties",
       "source": "OpenPhish"
     },
     {
-      "domain": "supportadminlive.com",
+      "domain": "financialalertsystem.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "business-hub-agency.com",
+      "domain": "josecountertops.ca",
       "source": "OpenPhish"
     },
     {
-      "domain": "especialistajuridico.digital",
+      "domain": "wallpaperartisan.co.id",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.am",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "chronogm.com",
       "source": "OpenPhish"
     },
     {
@@ -108,87 +116,87 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "365securestation.com",
+      "domain": "mypostdelivery.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.pt",
+      "domain": "garena.skin",
       "source": "OpenPhish"
     },
     {
-      "domain": "miambalasaret.sbs",
+      "domain": "sharemyhtml.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "strutsupportsystems.com",
+      "domain": "hostcreators.sk",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.rw",
+      "domain": "roblox.ly",
       "source": "OpenPhish"
     },
     {
-      "domain": "framer.website",
+      "domain": "127ky.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "0365kk.com",
+      "domain": "roblox.com.sy",
       "source": "OpenPhish"
     },
     {
-      "domain": "shop343070.ch",
+      "domain": "ldapple-help.live",
       "source": "OpenPhish"
     },
     {
-      "domain": "bet-365-world.com",
+      "domain": "viewsdocus.sbs",
       "source": "OpenPhish"
     },
     {
-      "domain": "outliant.com",
+      "domain": "roblox.mw",
       "source": "OpenPhish"
     },
     {
-      "domain": "addllo.com",
+      "domain": "starriftgm.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "freepage.cc",
+      "domain": "lighthouse.storage",
       "source": "OpenPhish"
     },
     {
-      "domain": "acur.me",
+      "domain": "business-support-partner.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "psoevinaros.com",
+      "domain": "blue-software.pl",
       "source": "OpenPhish"
     },
     {
-      "domain": "portalonlinepj.digital",
+      "domain": "clientaffairs.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.et",
+      "domain": "courrierar24.co",
       "source": "OpenPhish"
     },
     {
-      "domain": "u.gy",
+      "domain": "web.id",
       "source": "OpenPhish"
     },
     {
-      "domain": "52ritao.cn",
+      "domain": "linyilanhua.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "renter-profile49872381.sbs",
+      "domain": "sendfiend.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "whats-me.app",
+      "domain": "metamaskcryptocards.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "greendentistryonline.com",
+      "domain": "bowriver-tender.com",
       "source": "OpenPhish"
     },
     {
@@ -196,23 +204,35 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "rbx.tg",
+      "domain": "cpanel.site",
       "source": "OpenPhish"
     },
     {
-      "domain": "ccwu.cc",
+      "domain": "il-direttore.eu",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.ss",
+      "domain": "onbit.pro",
       "source": "OpenPhish"
     },
     {
-      "domain": "bolt.host",
+      "domain": "loginservice.cloud",
       "source": "OpenPhish"
     },
     {
-      "domain": "oferta2568902.top",
+      "domain": "teaqqe.homes",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.kz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "suhuyuan.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "image-upscaling.net",
       "source": "OpenPhish"
     }
   ],
@@ -1105,13 +1125,13 @@
     }
   ],
   "app": {
-    "versionCode": 46,
-    "versionName": "2.20.10",
+    "versionCode": 47,
+    "versionName": "2.20.11",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "632e58e562796a1063461874fc9657f799361a19defd4c0e9ce7664165b97b1b",
-    "notes_en": "The banking-call warning now opens as its own screen on top of your bank app, so bank apps can't hide it.",
-    "notes_ar": "تحذير البنك أثناء المكالمات يفتح الآن كشاشة مستقلة فوق تطبيق البنك، فلا تستطيع تطبيقات البنوك إخفاءه.",
-    "notes_ur": "کال کے دوران بینک کا انتباہ اب آپ کی بینک ایپ کے اوپر الگ اسکرین کے طور پر کھلتا ہے، اس لیے بینک ایپس اسے چھپا نہیں سکتیں۔"
+    "sha256": "cfa4c8bd409c9f64c307dec8361312114c57dec37fb54427a1d37f3d86940be3",
+    "notes_en": "Clearer steps on the banking-call guard screen for letting SHAHID run during calls on Huawei phones.",
+    "notes_ar": "خطوات أوضح في شاشة حماية البنك لتشغيل شاهد أثناء المكالمات على هواتف هواوي.",
+    "notes_ur": "ہواوے فونز پر کالز کے دوران شاہد کو چلنے دینے کے لیے بینک کی حفاظت کی اسکرین پر واضح اقدامات۔"
   },
   "contacts": [
     {
