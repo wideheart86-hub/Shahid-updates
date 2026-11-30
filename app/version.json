@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "2.20.4",
-  "notes_en": "Banking-call guard now watches the whole call on Huawei and other phones.",
-  "notes_ar": "حماية البنك أثناء المكالمات تراقب الآن المكالمة كاملة على هواوي والهواتف الأخرى.",
-  "notes_ur": "کال کے دوران بینک کی حفاظت اب ہواوے اور دوسرے فونز پر پوری کال کی نگرانی کرتی ہے۔"
+  "versionCode": 41,
+  "versionName": "2.20.5",
+  "notes_en": "Banking-call guard catches bank apps opened during a call on Huawei phones.",
+  "notes_ar": "حماية البنك أثناء المكالمات تكتشف تطبيقات البنوك المفتوحة أثناء المكالمة على هواتف هواوي.",
+  "notes_ur": "کال کے دوران بینک کی حفاظت اب ہواوے فونز پر کال کے دوران کھلی بینک ایپس پکڑتی ہے۔"
 }
