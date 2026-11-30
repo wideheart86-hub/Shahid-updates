@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "2.20.5",
-  "notes_en": "Banking-call guard catches bank apps opened during a call on Huawei phones.",
-  "notes_ar": "حماية البنك أثناء المكالمات تكتشف تطبيقات البنوك المفتوحة أثناء المكالمة على هواتف هواوي.",
-  "notes_ur": "کال کے دوران بینک کی حفاظت اب ہواوے فونز پر کال کے دوران کھلی بینک ایپس پکڑتی ہے۔"
+  "versionCode": 42,
+  "versionName": "2.20.6",
+  "notes_en": "Banking-call guard now also checks when your bank apps were last used, so it can warn on phones that don't report app switches during a call.",
+  "notes_ar": "حماية البنك أثناء المكالمات تتحقق الآن كذلك من آخر استخدام لتطبيقات البنوك، لتنبّهك حتى على الهواتف التي لا تُبلغ عن التنقّل بين التطبيقات أثناء المكالمة.",
+  "notes_ur": "کال کے دوران بینک کی حفاظت اب یہ بھی دیکھتی ہے کہ آپ کی بینک ایپس آخری بار کب استعمال ہوئیں، تاکہ ان فونز پر بھی خبردار کرے جو کال کے دوران ایپ بدلنے کی اطلاع نہیں دیتے۔"
 }
