@@ -71,7 +71,7 @@ def main():
         if sha and not re.fullmatch(r"[0-9a-f]{64}", sha): errors.append(f"bank_apps.txt:{i}: certificate must be a SHA-256 (64 hex characters)"); continue
         bank_apps.append({"package": pkg, "sha256": sha, "source": s})
     # Licensed firms and regulators' warnings (regulators.json is refreshed daily by fetch_regulators.py)
-    licensed, firm_warnings = [], []
+    licensed, firm_warnings, firm_impersonated = [], [], []
     rpath = os.path.join(ROOT, "regulators.json")
     regs = json.load(open(rpath, encoding="utf-8")) if os.path.exists(rpath) else {}
     def ok_url(u): return not u or u.startswith("https://")
@@ -80,7 +80,9 @@ def main():
             licensed.append({k: str(x.get(k, ""))[:120] for k in ("name", "reg", "type", "status", "ref", "site", "url")})
     for x in regs.get("warnings", []):
         if 2 <= len(x.get("name", "")) <= 120 and ok_url(x.get("url", "")):
-            firm_warnings.append({k: str(x.get(k, ""))[:160] for k in ("name", "reg", "category", "date", "url")})
+            # Genuine firms whose name scammers misuse go in their own list (older apps ignore it, so they never show it as a warning)
+            (firm_impersonated if x.get("kind") == "impersonated" else firm_warnings).append(
+                {k: str(x.get(k, ""))[:160] for k in ("name", "reg", "category", "date", "url")})
     # Companies licensed by the Capital Market Authority (former SCA): exported by hand monthly (import_cma_export.py)
     cpath = os.path.join(ROOT, "cma_licensed.json")
     if os.path.exists(cpath):
@@ -140,7 +142,7 @@ def main():
 
     pack_path = os.path.join(ROOT, "pack.json")
     old = json.load(open(pack_path, encoding="utf-8")) if os.path.exists(pack_path) else {"version": 0}
-    body = {"blocked_domains": blocked_domains, "phrases": phrase_list, "blocked_numbers": blocked_numbers, "top": top, "news": news, "bad_apps": bad_apps, "bank_apps": bank_apps, "licensed": licensed, "firm_warnings": firm_warnings, "vault": vault, "app": app, "contacts": contacts}
+    body = {"blocked_domains": blocked_domains, "phrases": phrase_list, "blocked_numbers": blocked_numbers, "top": top, "news": news, "bad_apps": bad_apps, "bank_apps": bank_apps, "licensed": licensed, "firm_warnings": firm_warnings, "firm_impersonated": firm_impersonated, "vault": vault, "app": app, "contacts": contacts}
     same = all(old.get(k) == v for k, v in body.items())
     if same and os.path.exists(pack_path + ".sig"):
         print("No changes; version stays", old.get("version")); return

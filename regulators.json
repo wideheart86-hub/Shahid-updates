@@ -790,6 +790,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2024-10-04",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-for-life-pro"
   },
   {
@@ -797,6 +798,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2024-09-20",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-new-financial-technology-ltd"
   },
   {
@@ -804,6 +806,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2024-06-24",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-fraudulent-website-sterwa-holdings"
   },
   {
@@ -811,6 +814,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2024-06-05",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-over-misleading-claims-made-by-manra-capital-an-unlicensed-firm"
   },
   {
@@ -818,6 +822,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2024-02-02",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-sarwaholdings"
   },
   {
@@ -825,6 +830,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2024-02-02",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-icebergcapitals"
   },
   {
@@ -832,6 +838,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2023-05-24",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/fsra-issues-alert-concerning-misleading-claims-made-by-clover-climate-fund"
   },
   {
@@ -839,6 +846,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2023-02-20",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-false-and-misleading-claims-on-website-mit-invest"
   },
   {
@@ -846,6 +854,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2022-09-05",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-adgm-dsn-net"
   },
   {
@@ -853,6 +862,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2022-04-13",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-para-holdings"
   },
   {
@@ -860,6 +870,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2022-03-03",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-ibell-markets"
   },
   {
@@ -867,6 +878,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2021-02-28",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-websites-almena-and-adfb"
   },
   {
@@ -874,6 +886,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2021-02-28",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-websites-almena-and-adfb"
   },
   {
@@ -881,6 +894,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2020-11-01",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-tradetheatre"
   },
   {
@@ -888,6 +902,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2019-08-18",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-on-misrepresentation-of-mmig"
   },
   {
@@ -895,6 +910,7 @@
    "reg": "ADGM",
    "category": "Investment Scam",
    "date": "2019-05-14",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-2nd-alert-on-fraudulent--investment-scam-and-website"
   },
   {
@@ -902,6 +918,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2018-11-29",
+   "kind": "warning",
    "url": "https://assets.adgm.com/download/assets/20181129-adgm-fsra-issues-alert-concerning-fraudulent-claims-and-website-by-xcoq-pro-limited-eng.pdf/9278b9c07a6e11ef9b1df2f4f5c94bff"
   },
   {
@@ -909,6 +926,7 @@
    "reg": "ADGM",
    "category": "Investment Scam",
    "date": "2018-11-15",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-by-al-mutahidha-investment-company-pjsc"
   },
   {
@@ -916,6 +934,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2016-09-14",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-scam-alert-about-rotchild--gulf-investment-bank"
   },
   {
@@ -923,6 +942,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2025-03-05",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-freedom-fx-broker"
   },
   {
@@ -930,6 +950,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2025-03-05",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-fb-financial-brokers-est"
   },
   {
@@ -937,6 +958,7 @@
    "reg": "ADGM",
    "category": "Loan Scam",
    "date": "2025-03-19",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-instant-loan-inc"
   },
   {
@@ -944,6 +966,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2025-03-19",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-global-investors-fx"
   },
   {
@@ -951,6 +974,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2025-04-09",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-trade-world-fx"
   },
   {
@@ -958,6 +982,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2025-09-24",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-oscar-markets-limited"
   },
   {
@@ -965,20 +990,15 @@
    "reg": "ADGM",
    "category": "Investment Scam",
    "date": "2025-12-04",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-fraudulent-scheme-mirage-by-mag-investment-llc"
-  },
-  {
-   "name": "SGV Advisory FZ LLC or Strategic Global Ventures",
-   "reg": "ADGM",
-   "category": "Clarification",
-   "date": "2026-01-06",
-   "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-misleading-claims-sgv-advisory-fz-llc-or-strategic-global-ventures"
   },
   {
    "name": "MKT Investing",
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2026-02-02",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-misleading-claims-made-by-mkt-investing"
   },
   {
@@ -986,6 +1006,7 @@
    "reg": "ADGM",
    "category": "Investment Scam",
    "date": "2026-04-06",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/regulatory-alert-meer-group"
   },
   {
@@ -993,6 +1014,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2026-04-14",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/regulatory-alert-maskex"
   },
   {
@@ -1000,6 +1022,7 @@
    "reg": "ADGM",
    "category": "Investment Scam",
    "date": "2026-04-28",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-exinityxe"
   },
   {
@@ -1007,6 +1030,7 @@
    "reg": "ADGM",
    "category": "Investment Scam",
    "date": "2026-05-05",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-fraudulent-website-tungsten-me.com-and-tgst-me.com"
   },
   {
@@ -1014,6 +1038,7 @@
    "reg": "ADGM",
    "category": "Clarification",
    "date": "2026-06-05",
+   "kind": "impersonated",
    "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-notice-regarding-unauthorised-domains-misusing-sarwas-name"
   },
   {
@@ -1021,6 +1046,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2026-07-08",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/regulatory-alert-veyron-markets"
   },
   {
@@ -1028,6 +1054,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2026-08-10",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-by-vibrafund-fzllc"
   },
   {
@@ -1035,6 +1062,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm & Investment Scam",
    "date": "2026-09-30",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/fsra-alerts-public-to-suspected-fraudulent-scheme-by-e-community"
   },
   {
@@ -1042,6 +1070,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2026-10-08",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/fsra-alerts-public-to-false-and-misleading-claims-made-by-takeo-investments"
   },
   {
@@ -1049,6 +1078,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm & Investment Scam",
    "date": "2026-11-05",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/fsra-alerts-the-public-of-suspected-fraudulent-scheme-by-airo-capitals"
   },
   {
@@ -1056,6 +1086,7 @@
    "reg": "ADGM",
    "category": "Unlicensed Firm",
    "date": "2026-11-20",
+   "kind": "warning",
    "url": "https://www.adgm.com/media/announcements/fsra-alerts-the-public-to-false-and-misleading-claims-made-by-nour-partners"
   }
  ],

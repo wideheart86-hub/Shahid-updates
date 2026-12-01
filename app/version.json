@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "2.23.1",
-  "notes_en": "Company check: 342 companies licensed by the Capital Market Authority added, \"Did you mean…?\" for typing slips, and a clear note that \"not found\" does not mean safe.",
-  "notes_ar": "فحص الشركات: أضيفت 342 شركة مرخصة من هيئة سوق رأس المال، واقتراح \"هل تقصد…؟\" عند الخطأ في الكتابة، وتنبيه واضح أن \"غير موجودة\" لا تعني أنها آمنة.",
-  "notes_ur": "کمپنی چیک: کیپیٹل مارکیٹ اتھارٹی سے لائسنس یافتہ 342 کمپنیاں شامل، ٹائپنگ کی غلطی پر \"کیا آپ کا مطلب ہے…؟\"، اور واضح نوٹ کہ \"نہیں ملی\" کا مطلب محفوظ نہیں۔"
+  "versionCode": 52,
+  "versionName": "2.23.2",
+  "notes_en": "Company check: type part of a name (\"Emirates\") or a short name (\"ENBD\", \"FAB\"); coins like SOL are explained; firms whose name scammers misuse are no longer shown as scams.",
+  "notes_ar": "فحص الشركات: اكتب جزءا من الاسم (\"Emirates\") أو اسما مختصرا (\"ENBD\" و\"FAB\")؛ وتوضيح العملات الرقمية مثل SOL؛ والشركات التي ينتحل المحتالون اسمها لم تعد تظهر كاحتيال.",
+  "notes_ur": "کمپنی چیک: نام کا حصہ (\"Emirates\") یا مختصر نام (\"ENBD\"، \"FAB\") لکھیں؛ SOL جیسے کوائنز کی وضاحت؛ اور جن کمپنیوں کا نام دھوکے باز استعمال کرتے ہیں وہ اب فراڈ کے طور پر نہیں دکھائی جاتیں۔"
 }

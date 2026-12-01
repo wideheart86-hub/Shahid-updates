@@ -63,7 +63,15 @@ def adgm():
             try: date = time.strftime("%Y-%m-%d", time.strptime(clean(it.get("Date")), "%d %b %Y"))
             except Exception: date = ""
             link = it.get("ActionLink") or ""
-            out.append({"name": name, "reg": "ADGM", "category": clean(it.get("Category")) or "Regulatory alert", "date": date,
+            category = clean(it.get("Category"))
+            about = (clean(it.get("Title")) + " " + link).lower()
+            # A "Clarification" is not a warning against the firm named: it may be the victim of fake websites using its
+            # name (shown as "scammers are pretending to be..."), or a notice that it stopped operating (left out).
+            kind = "warning"
+            if not category or "clarification" in category.lower():
+                if re.search(r"misus|impersonat|unauthori[sz]ed[- ]domain|fake[- ](website|domain|account)|clone", about): kind = "impersonated"
+                else: continue
+            out.append({"name": name, "reg": "ADGM", "category": category or "Regulatory alert", "date": date, "kind": kind,
                         "url": ("https://www.adgm.com" + link) if link.startswith("/") else link})
     if len(out) < 5: raise RuntimeError("ADGM alerts not found")
     return out
