@@ -1,5 +1,5 @@
 {
-  "version": 44,
+  "version": 45,
   "updated": "2026-12-01",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -4549,13 +4549,6 @@
       "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-fraudulent-scheme-mirage-by-mag-investment-llc"
     },
     {
-      "name": "SGV Advisory FZ LLC or Strategic Global Ventures",
-      "reg": "ADGM",
-      "category": "Clarification",
-      "date": "2026-01-06",
-      "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-misleading-claims-sgv-advisory-fz-llc-or-strategic-global-ventures"
-    },
-    {
       "name": "MKT Investing",
       "reg": "ADGM",
       "category": "Unlicensed Firm",
@@ -4589,13 +4582,6 @@
       "category": "Investment Scam",
       "date": "2026-05-05",
       "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-fraudulent-website-tungsten-me.com-and-tgst-me.com"
-    },
-    {
-      "name": "Sarwa",
-      "reg": "ADGM",
-      "category": "Clarification",
-      "date": "2026-06-05",
-      "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-notice-regarding-unauthorised-domains-misusing-sarwas-name"
     },
     {
       "name": "Veyron Markets Ltd",
@@ -4687,6 +4673,15 @@
       "category": "Fake financial regulator",
       "date": "",
       "url": "https://www.khaleejtimes.com/business/uae-warns-investors-fake-body-financial-regulator"
+    }
+  ],
+  "firm_impersonated": [
+    {
+      "name": "Sarwa",
+      "reg": "ADGM",
+      "category": "Clarification",
+      "date": "2026-06-05",
+      "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-notice-regarding-unauthorised-domains-misusing-sarwas-name"
     }
   ],
   "vault": [
@@ -5493,13 +5488,13 @@
     }
   ],
   "app": {
-    "versionCode": 51,
-    "versionName": "2.23.1",
+    "versionCode": 52,
+    "versionName": "2.23.2",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "d71b9f6de80d5868091d3f84c78b2bd964f99e13464e9093c5329eba3c0d9240",
-    "notes_en": "Company check: 342 companies licensed by the Capital Market Authority added, \"Did you mean…?\" for typing slips, and a clear note that \"not found\" does not mean safe.",
-    "notes_ar": "فحص الشركات: أضيفت 342 شركة مرخصة من هيئة سوق رأس المال، واقتراح \"هل تقصد…؟\" عند الخطأ في الكتابة، وتنبيه واضح أن \"غير موجودة\" لا تعني أنها آمنة.",
-    "notes_ur": "کمپنی چیک: کیپیٹل مارکیٹ اتھارٹی سے لائسنس یافتہ 342 کمپنیاں شامل، ٹائپنگ کی غلطی پر \"کیا آپ کا مطلب ہے…؟\"، اور واضح نوٹ کہ \"نہیں ملی\" کا مطلب محفوظ نہیں۔"
+    "sha256": "5b313a295426891cb25b51a823d9399b2d149df50de7dba76e52e0dc08cacde1",
+    "notes_en": "Company check: type part of a name (\"Emirates\") or a short name (\"ENBD\", \"FAB\"); coins like SOL are explained; firms whose name scammers misuse are no longer shown as scams.",
+    "notes_ar": "فحص الشركات: اكتب جزءا من الاسم (\"Emirates\") أو اسما مختصرا (\"ENBD\" و\"FAB\")؛ وتوضيح العملات الرقمية مثل SOL؛ والشركات التي ينتحل المحتالون اسمها لم تعد تظهر كاحتيال.",
+    "notes_ur": "کمپنی چیک: نام کا حصہ (\"Emirates\") یا مختصر نام (\"ENBD\"، \"FAB\") لکھیں؛ SOL جیسے کوائنز کی وضاحت؛ اور جن کمپنیوں کا نام دھوکے باز استعمال کرتے ہیں وہ اب فراڈ کے طور پر نہیں دکھائی جاتیں۔"
   },
   "contacts": [
     {
