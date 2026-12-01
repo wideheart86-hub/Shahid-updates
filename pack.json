@@ -1,5 +1,5 @@
 {
-  "version": 43,
+  "version": 44,
   "updated": "2026-12-01",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -1285,6 +1285,3084 @@
       "ref": "VL/23/06/001",
       "site": "laserdigital.com",
       "url": "https://www.vara.ae/en/licenses-and-register/public-register/laser-digital-middle-east-fze/"
+    },
+    {
+      "name": "4T GLOBAL MARKETS FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001315, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001315",
+      "site": "4tglobal.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "9XMARKETS INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001657, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001657",
+      "site": "9xmarkets.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "A P C FINANCE CONSULTANTS LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001161, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001161",
+      "site": "apc-dubai.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ABSOLUTE RETURN INVESTMENT ADVISERS (ARIA) LIMITED (DUBAI BRANCH)",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000152, since 2016 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000152",
+      "site": "ariaprivateclients.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Abu Dhabi Clear LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001209, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001209",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Abu Dhabi Commercial Bank",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000041, since 2010 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000041",
+      "site": "adcb.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Abu Dhabi Depository LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000260, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000260",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ABU DHABI ISLAMIC BANK",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000007, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000007",
+      "site": "adib.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Abu Dhabi Securities Exchange",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000063, since 2001 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000063",
+      "site": "adx.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ACCUINDEX MENA FINANCIAL SERVICES L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001755, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001755",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ACTIVTRADES FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001956, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001956",
+      "site": "activtrades.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Acuma LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000138, since 2012 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000138",
+      "site": "acuma.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AD Awqaf Investments - L.L.C - O.P.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001239, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001239",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ADCB Securities",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000089, since 2005 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000089",
+      "site": "adcbsecurities.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ADIB Securities",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000091, since 2005 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000091",
+      "site": "adibsecurities.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ADS SECURITIES - L.L.C - S.P.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000786, since 2021 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000786",
+      "site": "adss.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AETRAM FINSERV LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001108, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001108",
+      "site": "yet to be constucted",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AETRAM TRADES FZCO",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000107, since 2006 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000107",
+      "site": "aetramtrades.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AIONION FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001874, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001874",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AIX Financial Consultation LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000237, since 2022 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000237",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AJMAN BANK P.J.S.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000054, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000054",
+      "site": "ajmanbank.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AL AHLIA BAHRAIN",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000881, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000881",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AL ANSARI FINANCIAL BROKERAGE L.L.C.",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000086, since 2005 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000086",
+      "site": "afsonline.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Al Arabi Investment Group LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002076, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002076",
+      "site": "ab-invest.net",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Al Dar Shares and Bonds",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000087, since 2005 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000087",
+      "site": "aldarshares.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AL HILAL BANK",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000057, since 2019 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000057",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Al Mal Capital PSC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000065, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000065",
+      "site": "almalcapital.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AL Ramz Capital",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000169, since 2001 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000169",
+      "site": "alramz.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Al Ramz Corporation Investment and Development P.J.S.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000159, since 2016 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000159",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Al Sahel Shares Cente",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000083, since 2004 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000083",
+      "site": "alsahelshare.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Al Wathbah Capital L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000075, since 2001 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000075",
+      "site": "alwathbah.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Al-Brooge Securities",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000092, since 2005 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000092",
+      "site": "brooge.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ALFA FINANCIAL LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000810, since 2021 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000810",
+      "site": "alfafinancials.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ALFRED IM FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001457, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001457",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ALKARNAK FINANCIAL ADVISERS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002001, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002001",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ALKHAZNA CAPITAL L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000080, since 2001 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000080",
+      "site": "alkhaznacapital.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Allied Investment Partners PJ S C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000133, since 2015 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000133",
+      "site": "aipuae.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ALPER ADMINISTRATION OF FUNDS - L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001532, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001532",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Alpin Capital Financial Services LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002010, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002010",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ALTUS IML FOR FINANCIAL CONSULTATION & FINANCIAL ANALYSIS CO. L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001277, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001277",
+      "site": "altusinvestment.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AMANA MENA PROMOTIONAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001097, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001097",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Amwal Brokerage",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000103, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000103",
+      "site": "alamwal.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Anax Capital Financial Markets L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001118, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001118",
+      "site": "anaxcapital.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ANGEL SKY FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001836, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001836",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "APEX FUND SERVICES LTD - ABU DHABI",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000033, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000033",
+      "site": "apexfundservices.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "APOLONIA CAPITAL FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001330, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001330",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ARAB BANK FOR INVESTMENT& FOREIGN TRADE",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000055, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000055",
+      "site": "almasraf.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ARAB GLOBAL VIRTUAL ASSETS SERVICES – L.L.C - S.P.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001628, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001628",
+      "site": "arabglobal.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ARABIAN FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002046, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002046",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ARAKAR INVESTMENT MANAGEMENT L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001178, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001178",
+      "site": "arakar.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Arqaam capital Limited",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000478, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000478",
+      "site": "arqaamcapital.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Arqaam Securities LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000023, since 2006 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000023",
+      "site": "arqaamcapital.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ARROW FINANCIALS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001440, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001440",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Ascent Fund services LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001910, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001910",
+      "site": "theascent-group.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ATFX MENA FINANCIAL SERVICES LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000953, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000953",
+      "site": "atfxmena.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ATRIANCE FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001505, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001505",
+      "site": "atriance.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AURENEX FINANCIAL SERVICE L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001722, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001722",
+      "site": "aurenex.net",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AUS GLOBAL FINANCIAL SERVICES LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001246, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001246",
+      "site": "ausglobal.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "AXIORY MENA FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001746, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001746",
+      "site": "axiorymena.me",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "B D SWISS MENA FINANCIAL ADVISORS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000941, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000941",
+      "site": "lp4.bdswiss.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BAAZEX FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001753, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001753",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Bank of Sharjah",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000251, since 2022 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000251",
+      "site": "bankofsharjah.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BANQUE MISR",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000756, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000756",
+      "site": "banquemisr.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BARJEEL GEOJIT FINANCIAL SERVICES LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000105, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000105",
+      "site": "barjeel.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BBCORP INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001216, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001216",
+      "site": "under construction",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BCC Invest",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001664, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001664",
+      "site": "bcc-invest.kz",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Beemarkets Introduction to Financial Services L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001541, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001541",
+      "site": "beemarkets.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BHAARAT SKY FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001998, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001998",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BHM Capital Financial Services P.S.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000101, since 2006 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000101",
+      "site": "bhmuae.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BIT CULTURE INTRODUCTION FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001151, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001151",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Bitdelta Securities Financial Services L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002056, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002056",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BLUEBERRY FINANCIAL CONSULTATION L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001636, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001636",
+      "site": "blueberryfinancial.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BRISKGAINS ADMINISTRATIVE SERVICES OF INVESTMENT FUND L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001459, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001459",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BTC DANA FINANCIAL SERVICES L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001971, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001971",
+      "site": "btcdana.io",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BTS FXPRO SECURITIES & FINANCIAL PRODUCTS PROMOTION L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001908, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001908",
+      "site": "btsfxpro.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "BURSAPLUS FINANCIAL L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001743, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001743",
+      "site": "bursa-plus.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Bybit Virtual Asset Platform Operator",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001580, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001580",
+      "site": "bybit.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "C G GLOBAL FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001454, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001454",
+      "site": "cgfx.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "CAPINTRO SECURITIES & FINANCIAL PRODUCTS PROMOTION L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001368, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001368",
+      "site": "capintropartners.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "CAPITAL COM MENA SECURITIES TRADING L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000937, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000937",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "CAPITAL EDGE FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001848, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001848",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "CAPITAL VAULT VIRTUAL SERVICES - L.L.C. - S.P.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001891, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001891",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "CBD Financial Services",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000093, since 2005 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000093",
+      "site": "cbd.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Century Financial Consultancy LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000038, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000038",
+      "site": "century.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "CFI FINANCIAL MARKETS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000894, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000894",
+      "site": "cfifinancial.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "CHOCOLATE FINANCE FOR MANAGING INVESTMENTS OF INVESTMENT FUNDS - L.L.C - S.P.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001474, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001474",
+      "site": "chocolatefinance.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "CITIBANK N.A.",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000060, since 2010 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000060",
+      "site": "citibank.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "CM GLOBAL FINANCIAL L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001991, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001991",
+      "site": "cmtrading.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "CMS FINANCIAL LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000805, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000805",
+      "site": "cmsfinancial.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "COMMERCIAL BANK OF DUBAI",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000046, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000046",
+      "site": "cbd.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Continental Financial Services LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000193, since 2015 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000193",
+      "site": "cfsgroup.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Converse Bank CJSC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001669, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001669",
+      "site": "conversebank.am",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "CPT MENA FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001163, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001163",
+      "site": "cptmarkets.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Credit Financial Invest for Financial Brokerage",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002114, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002114",
+      "site": "cfi.trade",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Cube Invest CJSC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001748, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001748",
+      "site": "+374 11 800810",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "CXM Securities LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001331, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001331",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "D X G Financial Advisory and Introducing Brokers LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001362, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001362",
+      "site": "under construction",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "DAMAN INVESTMENTS P.S.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000037, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000037",
+      "site": "daman.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "DAMAN MARKETS FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001473, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001473",
+      "site": "damanmarkets.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "DAMAN SECURITIES LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000085, since 2005 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000085",
+      "site": "damansecurities.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Dax Capital Financial services Introduction L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001364, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001364",
+      "site": "daxcapitalmarketing.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "DBFS COMMODITIES DMCC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000218, since 2006 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000218",
+      "site": "dbfs.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "DBINVEST FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001253, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001253",
+      "site": "dbinvesting.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "DEFINITECOM FINANCIAL BROKERAGE SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001785, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001785",
+      "site": "definite.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Deriv Capital Contracts & Currencies L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000999, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000999",
+      "site": "deriv.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Deutsche Securities and Services",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000059, since 2010 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000059",
+      "site": "db.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "DHAM REIT Management LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001543, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001543",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "DIRECT TT FOR FINANCIAL CONSULTING L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000775, since 2022 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000775",
+      "site": "dttuae.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Dominion Financial Services L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001928, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001928",
+      "site": "dominionmarkets.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Dubai Central Securities Depository",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000010, since 2010 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000010",
+      "site": "dubaicsd.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Dubai Clear LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000179, since 2020 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000179",
+      "site": "dubaiclear.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Dubai Commodities Clearing Corporation DMCC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000004, since 2020 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000004",
+      "site": "dccc.co.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Dubai Financial Market (PJSC)",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000064, since 2000 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000064",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Dubai Gold and Commodities Exchange",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001219, since 2005 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001219",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Dubai Gold and Commodity Exchange",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002057, since 2005 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002057",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "DUBAI ISLAMIC BANK",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000042, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000042",
+      "site": "dib.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Eastern Trust LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000808, since 2021 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000808",
+      "site": "easterntrustllc.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "EC MARKETS SECURITIES & FINANCIAL PROMOTION L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001382, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001382",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "EFG Hermes UAE",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000084, since 2004 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000084",
+      "site": "efghermes.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "EFG Hermes International Securities Brokerage",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002185, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002185",
+      "site": "efgholding.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "EIGHTCAP GLOBAL FINANCIAL MARKETS MENA L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001780, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001780",
+      "site": "eightcap.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Electronic Stock Brokerage Company",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000094, since 2009 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000094",
+      "site": "e-stock.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ELEVATE FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001466, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001466",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ELISH FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001782, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001782",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "emirates coin investment",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001022, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001022",
+      "site": "emcoin.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "EMIRATES INVESTMENT BANK",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000048, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000048",
+      "site": "eibank.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "EMIRATES ISLAMIC BANK",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000049, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000049",
+      "site": "emiratesislamicbank.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "EMIRATES NBD BANK PJSC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000121, since 2017 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000121",
+      "site": "emiratesnbd.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "EMIRATES NBD CAPITAL LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000035, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000035",
+      "site": "emiratesnbd.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Emirates NBD Securities L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000073, since 2010 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000073",
+      "site": "emiratesnbdsecurities.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "EMPIRE MARKETS FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001503, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001503",
+      "site": "fxem.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Equiti Securities Currencies Brokers LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000791, since 2022 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000791",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ETIHAD CAPITAL P.J.S.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000068, since 2017 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000068",
+      "site": "etihadcapital.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Eureeca Securities LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001094, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001094",
+      "site": "eureeca.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "EXINITY GLOBAL FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001214, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001214",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "EXNESS MENA FINANCIAL BROKERS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001100, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001100",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "FAB Securities",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000072, since 2001 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000072",
+      "site": "securitiesfab.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "FASTONE GLOBAL MARKETS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001615, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001615",
+      "site": "fastone.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "FH capital PJS",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000070, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000070",
+      "site": "fhcapital.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Finalto Financial Services MENA LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001661, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001661",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "FINANCE HOUSE - PSC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000050, since 2010 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000050",
+      "site": "fh.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Finance House Securities",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000088, since 2005 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000088",
+      "site": "fhs.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "FINDAVIS FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001560, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001560",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Finvasia Capital Introduction To Financial Services L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001146, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001146",
+      "site": "finvasia.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "First Abu Dhabi Asset Management - L.L.C- S.P.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001865, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001865",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "FIRST ABU DHABI BANK",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000044, since 2010 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000044",
+      "site": "bankfab.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Fitch Ratings Ltd",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000235, since 2021 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000235",
+      "site": "fitchratings.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Forefront Capital Financial Advisors L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000008, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000008",
+      "site": "4front.capital",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "FORTUNE WEALTH ADVISORS L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001858, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001858",
+      "site": "fortunewealth.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "FP MARKETS MENA SECURITIES L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001751, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001751",
+      "site": "fpmarkets.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "FP TRADING SECURITIES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002040, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002040",
+      "site": "fptrading.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "FRANKLIN TEMPLETON FOR MANAGING INVESTMENTS OF INVESTMENT FUNDS M E - L.L.C - S.P.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001634, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001634",
+      "site": "franklintempleton.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "FUNDAMENT CAPITAL INVESTMENT MANAGEMENT L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000969, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000969",
+      "site": "fundamentcapital.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "GEM INTRODUCING FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001264, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001264",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "GII INVESTMENT MANAGEMENT - SOLE PROPRIETORSHIP PJSC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000238, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000238",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "GIV TRADE FINANCIAL SERVICES L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001747, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001747",
+      "site": "givtrade.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Global Financial Securities",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000965, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000965",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "GMBB Global Financial Services L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001926, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001926",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "GODO INTRODUCTION FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001120, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001120",
+      "site": "godo.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "GODO SECURITIES L.L.C.",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002037, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002037",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "GOLDMINE INTRODUCTION SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000823, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000823",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "GREENSTONE EQUITY PARTNERS FINANCIAL PRODUCTS PROMOTION L.L.C.",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000158, since 2019 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000158",
+      "site": "gsequity.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "GROWTH CAPITAL CONNECT FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001498, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001498",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "GTCFX Securities Brokers LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001204, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001204",
+      "site": "gtcfx.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "GULF EQUITY CAPITAL INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001046, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001046",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Gulf Islamic Investments L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000151, since 2016 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000151",
+      "site": "giiadvisory.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "GWM Financial Planning Limited",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000145, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000145",
+      "site": "gurdianwealthmanagement.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Habib Bank AG Zurich",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000181, since 2019 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000181",
+      "site": "habibbank.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Habib Bank Limited - UAE",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000575, since 2022 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000575",
+      "site": "hbl.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "HANTEC CAPITAL FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001544, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001544",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Hattword financial consultancies LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001512, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001512",
+      "site": "hattword.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "HEDGE AND SACHS FINANCIAL CONSULTATIONS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000914, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000914",
+      "site": "hedgeandsachs.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "HF MENA FINANCIAL PROMOTION SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001730, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001730",
+      "site": "hfm-mena.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "HONOR FINANCIAL CONSULTANCY L.L.C.",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001568, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001568",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "HOXTON FINANCIAL CONSULTANTS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000036, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000036",
+      "site": "hoxtonfinancial.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "HSBC Bank Middle East Limited",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000061, since 2010 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000061",
+      "site": "hsbc.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "HSBC Investment Funds (Luxembourg) S.A - Dubai Branch",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001625, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001625",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "HSBC Middle East Securities",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000104, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000104",
+      "site": "na",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "HYCM FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001759, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001759",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "IBNX Financial Services L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002078, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002078",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "IC TRADING SECURITIES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002049, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002049",
+      "site": "ictrading.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ICEBERG PORTFOLIO MANAGEMENT L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001588, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001588",
+      "site": "ib-pm.net",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ICM Mena Securities and Financial Products Promotion L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001556, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001556",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "INDIGO FINANCIAL ANALYSIS & CONSULTANCY LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000188, since 2015 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000188",
+      "site": "indigosca.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "INFINITY WEALTH FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002002, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002002",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "INFINOX FINANCIAL CONSULTANTS L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001749, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001749",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "INGOT FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001311, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001311",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "International Securities L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000082, since 2004 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000082",
+      "site": "intlsecurities.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "IUX MENA FINANCIAL CONSULTATION L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001929, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001929",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Jabal Asset Management",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001526, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001526",
+      "site": "jabal.om",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "JMI BROKERS INTRODUCING FINANCIAL SERVICES - L.L.C - S.P.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001742, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001742",
+      "site": "jmibrokers.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "JSC Teniz Capital Investment Banking",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002165, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002165",
+      "site": "tenizcap.kz",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "KAMA CAPITAL SECURITIES BROKER L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001051, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001051",
+      "site": "kamacapital.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Karmal Brokerage",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001978, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001978",
+      "site": "isx-karmal.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "KIRA FINANCIAL BROKERS LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001255, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001255",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "KOTAK MAHINDRA (INTERNATIONAL) LIMITED",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001268, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001268",
+      "site": "kotak.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "KUDO FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001870, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001870",
+      "site": "kudotrade.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "L M G FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001994, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001994",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Landmark Capital CJSC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002214, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002214",
+      "site": "landmarkcapital.am",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Laval Securities BV",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000933, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000933",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "LEGACY PRIVATE ADVISORY L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001924, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001924",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "LEGACY PROFS FINANCIAL ADVISORS LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001155, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001155",
+      "site": "legacycapitalfa.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "LIRUNEX FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001614, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001614",
+      "site": "lirunex.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Lunate Capital LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000214, since 2019 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000214",
+      "site": "lunate.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "LUX ACTUARIES FINANCIAL CONSULTING L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001516, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001516",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Mada Capital Investment Management",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000019, since 2020 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000019",
+      "site": "madacapitalfs.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MAREX CAPITAL (AD) LIMITED",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000020, since 2021 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000020",
+      "site": "marex.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MARKET MAKER ADVISORS FINANCIAL ADVISORS LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000150, since 2016 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000150",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MARKETBEAT INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001952, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001952",
+      "site": "marketbeatmarketing.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Mashreq Securities",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000079, since 2001 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000079",
+      "site": "masherqsecurities.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MASHREQBANK PSC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000120, since 2006 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000120",
+      "site": "mashreqbank.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MB MARKETS FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001256, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001256",
+      "site": "mexbridge.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MENA CAPITAL FINANCIAL MARKETS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001723, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001723",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Mena Corp Financial Services",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000097, since 2006 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000097",
+      "site": "menacorpfinance.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MERCATO BROKERS FINANCIAL SERVICES L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001826, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001826",
+      "site": "mercatobrokers.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "METAWORLD ADVISORY L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001427, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001427",
+      "site": "metaworldcbc.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Meta-X Markets",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001686, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001686",
+      "site": "mxm.am",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MEX GLOBAL FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000816, since 2022 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000816",
+      "site": "mex.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MFA FUND MANAGEMENT L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001446, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001446",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MH Markets Financial Services LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001072, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001072",
+      "site": "mhmarketsfs.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MITRADE FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001668, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001668",
+      "site": "mitrade.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Mondial Dubai LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000137, since 2012 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000137",
+      "site": "mondialdubai.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MONETA GLOBAL FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001698, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001698",
+      "site": "monetamarkets.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "MONEYPLANT FX FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002005, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002005",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Morgan Stanley & Co International Plc",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002065, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002065",
+      "site": "morganstanley.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NAQDI SECURITIES CURRENCIES BROKERS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000917, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000917",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NATIONAL BANK OF FUJAIRAH",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000052, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000052",
+      "site": "nbf.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NATIONAL BANK OF RAS AL-KHAIMAH",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000051, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000051",
+      "site": "rakbank.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NATIONAL BANK OF UMM AL QAIWAIN",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000302, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000302",
+      "site": "nbq.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NATIONAL BONDS CORPORATION SOLE PROPRIETORSHIP P.S.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000034, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000034",
+      "site": "nationalbonds.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NATIONAL RESOURCES FOR FINANCIAL CONSULTING L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000161, since 2015 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000161",
+      "site": "nr-investments.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NAVIRA FINANCIAL MARKET L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001783, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001783",
+      "site": "naviramarkets.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NCM FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000803, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000803",
+      "site": "ncmfinancials.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NEBA Private Clients Financial Advisors LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000148, since 2016 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000148",
+      "site": "nebaprivateclients.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Neex Securities LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001589, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001589",
+      "site": "neexae.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Neomarkets Mena For Financial Consultation & Financial Analysis",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001376, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001376",
+      "site": " neomarkets.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NEOVISION INVESTMENT FUND MANAGEMENT - L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001224, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001224",
+      "site": "neovision-wealth.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NEXTGEN CAPITAL ADVISORS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001672, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001672",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Nexus Financial Advisers LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000005, since 2019 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000005",
+      "site": "nexusfinancialadvisers.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Nobles Capital Advisors and Introducing Brokers LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001361, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001361",
+      "site": "nobles capital",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NOOR CAPITAL PJSC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000147, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000147",
+      "site": "noorcapital.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "NORD PRIME FINANCIAL SERVICES L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001724, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001724",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "OCEANE GLOBAL FOR MARKET MAKING - L.L.C-S.P.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001834, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001834",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "OEXN INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001618, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001618",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "OPO FINANCIAL L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001786, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001786",
+      "site": "opo.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Orient Financial Brokers LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000717, since 2021 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000717",
+      "site": "orientfinance.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "OW MARKETS FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001829, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001829",
+      "site": "ow.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "PEPPERSTONE FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001424, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001424",
+      "site": "pepperstone.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "PHILLIP FUTURES DMCC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000114, since 2006 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000114",
+      "site": "phillipdmcc.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Pioneers Waseet Securities",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000090, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000090",
+      "site": "pioneersuae.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Plus500Gulf Securities L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001317, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001317",
+      "site": "plus500.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "PRIMA GLOBAL FINANCIALS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001884, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001884",
+      "site": "prima-capital.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "PRIME X CAPITAL FINANCIAL PRODUCTS PROMOTION L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001872, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001872",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "PU Prime Financial Services LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001633, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001633",
+      "site": "puprime.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Q MARKET MAKER LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000272, since 2020 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000272",
+      "site": "qmm.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "RA PRIME CAPITAL FINANCIALS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001886, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001886",
+      "site": "raprime.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Rabee Securities PJSC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001976, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001976",
+      "site": "rs.iq",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "REGAL FALCON INVESTMENT MANAGEMENT",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001638, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001638",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "RIYADEX FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001868, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001868",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ROBOMARKETS FINANCIAL BROKERAGE L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001170, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001170",
+      "site": "na",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ROYAL CAPITAL - P.S.C - O.P.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000039, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000039",
+      "site": "royalcapital.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Royal Citadel Introduction To Financial Services LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001585, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001585",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Ruya Community Islamic Bank LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001594, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001594",
+      "site": "ruyabank.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "S R F X FINANCIAL CONSULTATION L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001898, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001898",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Safari Asia Limited",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001833, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001833",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SANABIL INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001194, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001194",
+      "site": "sanabilcapital.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SCOPE MARKETS PRIME FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001499, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001499",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SEVENYX FINANCIAL ADVISORY AND INTRODUCING SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001513, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001513",
+      "site": "sevenyx.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SFC Financial Services L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001697, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001697",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SHARJAH ISLAMIC BANK",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000303, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000303",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Sharjah Islamic Securities LLC SP",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000098, since 2006 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000098",
+      "site": "sifs.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SHUAA CAPITAL PSC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000156, since 2014 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000156",
+      "site": "shuaa.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SICO Invest L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000027, since 2002 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000027",
+      "site": "sicouae.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SILWANA BROKERAGE IN COMMODITIES LISTED IN LOCAL MARKETS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000581, since 2021 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000581",
+      "site": "under construction",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Sirius Capital Close Joint Stock Company",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002097, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002097",
+      "site": "siriuscapital.am",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SKY BRIDGE INTRODUCTION FINANCIAL SERVICES LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001492, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001492",
+      "site": "skybridgeadvisory.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Sky Links Capital L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001372, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001372",
+      "site": "skylinkscapitalllc.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Skybound Wealth Management Limited",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000195, since 2014 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000195",
+      "site": "skyboundwealth.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SKYRISS FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001579, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001579",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Smart Securities Financial Services L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001921, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001921",
+      "site": "smartsec.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Smart Wings Introduction Services L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000799, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000799",
+      "site": "smartwings.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SOLAND FINANCE CONSULTANCY L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001244, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001244",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Spectra Global Financial Markets LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001210, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001210",
+      "site": "under the construction",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SQIF Capital Joint-Stock Company",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001539, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001539",
+      "site": "sqif.kz",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Standard Chartered Bank",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000062, since 2011 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000062",
+      "site": "standardchartered.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "STARTRADER GLOBAL Financial Consultation & Financial Analysis",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001206, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001206",
+      "site": "startrader.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "STERLING FINANCIAL SERVICES LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000804, since 2021 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000804",
+      "site": "sfbme.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "STHIRIX FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001298, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001298",
+      "site": "sthirix.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "STONEFORT SECURITIES LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001280, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001280",
+      "site": "stonefort.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "STONEX FINANCIAL LTD - DUBAI BRANCH",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001000, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001000",
+      "site": "gaincapital.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "SUKOON WORKPLACE SAVINGS SOLUTIONS FUND ADMINISTRATOR L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002009, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002009",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "TATHMEER CROWDFUNDING LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001352, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001352",
+      "site": "tathmeer.io",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "TATTVAM CAPITAL SECURITIES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000998, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000998",
+      "site": "tattvammarkets.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Taurex Financial Services LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001245, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001245",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Taurex Financial Services LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001251, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001251",
+      "site": "taurexmena.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "The Saudi National Bank",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000176, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000176",
+      "site": "https",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Thndr Financial Ltd.",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001789, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001789",
+      "site": "thndr.app",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Titan Wealth Financial Consultation and Financial Analysis LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000143, since 2013 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000143",
+      "site": "titanwealth.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "TRADE EVERY DAY FINANCIAL ADVISORS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001407, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001407",
+      "site": "under construction",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "TRADEHILLS FINANCIAL CONSULTANCY SERVICES LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001436, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001436",
+      "site": "trade-hills.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "TRADELINE SECURITIES W.L.L",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000880, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000880",
+      "site": "tradelinesecurities.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "TRADEQUOMARKETS FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001647, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001647",
+      "site": "tradequo.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Traders Hub Capital Markets",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000766, since 2022 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000766",
+      "site": "tradershub.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "TRADEVIEW FINANCIAL ADVISORS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000757, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000757",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "TRADEWILL FINANCIAL SERVICES L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001972, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001972",
+      "site": "tradewill.io",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Traze Securities L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001117, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001117",
+      "site": "traze.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "TRUST CAPITAL INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001673, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001673",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Turaco Fund Administration - L.L.C - S.P.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001731, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001731",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Ubhar Capital SAOC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002204, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002204",
+      "site": "u-capital.net",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "UBL Bank",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000058, since 2018 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000058",
+      "site": "ubldirect.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "UBS AG London Branch",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002206, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002206",
+      "site": "ubs.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "UEXO GLOBAL MARKETS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001857, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001857",
+      "site": "uexo.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "United Financial Investments",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002101, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002101",
+      "site": "ufico.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "UPFOREX FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001642, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001642",
+      "site": "upforexfinancialservices.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "VAHA MENA FINANCIAL SERVICES L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001597, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001597",
+      "site": "arfx.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "VANTAGE GLOBAL FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001715, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001715",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "VANTAGE MARKETS FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000666, since 2005 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000666",
+      "site": "vantagemarkets.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "VARD FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001467, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001467",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "VCG Securities Financial Consultation LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001685, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001685",
+      "site": "vcgsecurities.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "VICTORY LINE INTRODUCTION FINANCIAL SERVICES LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001444, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001444",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "Vitta Financial Analysis And Consultancy LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000012, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000012",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "VPFX FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001037, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001037",
+      "site": "vpfxmena.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "VT Markets (PTY) Ltd-Dubai Branch",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001215, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001215",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "VTINDEX FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001951, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001951",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "W H G CAPITAL INVESTMENT MANAGEMENT L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001001, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001001",
+      "site": "whg-cap.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "WAFRA GULF F X CURRENCIES BROKERS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001172, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001172",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "WAHA INVESTMENT P.J.S.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000066, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000066",
+      "site": "wahacapital.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "WAYSTONE ME MANAGING INVESTMENTS OF INVESTMENT FUNDS L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001390, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001390",
+      "site": "waystone.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "WEALTH PROSPERITY FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001307, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001307",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "WHITE CRESCENT CALL CENTER L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001970, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001970",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "WHITE STONE FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001502, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001502",
+      "site": "wsfs.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "WIO SECURITIES LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000719, since 2023 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000719",
+      "site": "wioinvest.io",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "WISUNO MENA FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001761, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001761",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "World Investments P.S.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000099, since 2006 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000099",
+      "site": "worldinvestments.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "X Cube LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000752, since 2021 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000752",
+      "site": "xcube.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "X GLOBAL FINANCIAL SERVICES LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0002014, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0002014",
+      "site": "xglobalmarkets.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "XCHIEF FINANCIAL SERVICES L.L.C S.O.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001937, since 2026 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001937",
+      "site": "xchief.ae",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "XM FINANCIAL PRODUCTS PROMOTION L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001487, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001487",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "XS COM FINANCIAL CONSULTATION L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001567, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001567",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "XTB FINANCIAL SERVICES L.L.C",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001283, since 2024 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001283",
+      "site": "xtb.com",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ZAND BANK P.J.S.C.",
+      "reg": "CMA",
+      "type": "CMA licence CP-0000297, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0000297",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
+    },
+    {
+      "name": "ZitaPlus Financial Services LLC",
+      "reg": "CMA",
+      "type": "CMA licence CP-0001653, since 2025 (CMA list of 2026-12-01)",
+      "status": "Active",
+      "ref": "CP-0001653",
+      "site": "",
+      "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx"
     }
   ],
   "firm_warnings": [
@@ -2415,13 +5493,13 @@
     }
   ],
   "app": {
-    "versionCode": 50,
-    "versionName": "2.23.0",
+    "versionCode": 51,
+    "versionName": "2.23.1",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "8a758eb36f624d40392d3076c84b298733ebe1e9fd3feaf0608f0d56856222d1",
-    "notes_en": "New: \"Is this company licensed?\" Check an investment or crypto company against UAE regulators' lists before you invest.",
-    "notes_ar": "جديد: \"هل هذه الشركة مرخصة؟\" تحقق من شركة استثمار أو عملات رقمية في قوائم الجهات الرقابية في الإمارات قبل أن تستثمر.",
-    "notes_ur": "نیا: \"کیا یہ کمپنی لائسنس یافتہ ہے؟\" سرمایہ کاری سے پہلے کسی سرمایہ کاری یا کرپٹو کمپنی کو متحدہ عرب امارات کے ریگولیٹرز کی فہرستوں میں چیک کریں۔"
+    "sha256": "d71b9f6de80d5868091d3f84c78b2bd964f99e13464e9093c5329eba3c0d9240",
+    "notes_en": "Company check: 342 companies licensed by the Capital Market Authority added, \"Did you mean…?\" for typing slips, and a clear note that \"not found\" does not mean safe.",
+    "notes_ar": "فحص الشركات: أضيفت 342 شركة مرخصة من هيئة سوق رأس المال، واقتراح \"هل تقصد…؟\" عند الخطأ في الكتابة، وتنبيه واضح أن \"غير موجودة\" لا تعني أنها آمنة.",
+    "notes_ur": "کمپنی چیک: کیپیٹل مارکیٹ اتھارٹی سے لائسنس یافتہ 342 کمپنیاں شامل، ٹائپنگ کی غلطی پر \"کیا آپ کا مطلب ہے…؟\"، اور واضح نوٹ کہ \"نہیں ملی\" کا مطلب محفوظ نہیں۔"
   },
   "contacts": [
     {
