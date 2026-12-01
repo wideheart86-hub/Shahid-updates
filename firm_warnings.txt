@@ -1,0 +1,11 @@
+# SHAHID firm warnings added by MH Team (regulators' warnings that cannot be downloaded automatically).
+# ADGM and VARA lists are fetched daily into regulators.json; add other regulators' warnings here. One per line:
+#   Company or website name | regulator | category | https link to the official warning (or news report of it)
+# Only add firms named in an official regulator warning.
+Dernintec | DFSA | Falsely claimed DFSA regulation (clone register website) | https://www.dfsa.ae/alerts/clarification-regulatory-status-dernintec-and-delmoosv
+Delmoosv | DFSA | Falsely claimed DFSA regulation (clone register website) | https://www.dfsa.ae/alerts/clarification-regulatory-status-dernintec-and-delmoosv
+Kalasantro | DFSA | Falsely claimed DFSA regulation | https://dfsa.ae/alerts/clarification-regulatory-status-kalasantro
+Enxutto | DFSA | Falsely claimed DFSA regulation | https://dfsa.ae/alerts/clarification-regulatory-status-enxutto-and-scam-alert
+dubai-certifications-finance.net | DFSA | Fake copy of the DFSA public register | https://www.dfsa.ae/alerts/clarification-regulatory-status-dernintec-and-delmoosv
+Better Experience | CMA (SCA) | Unlicensed entity | https://www.khaleejtimes.com/uae/uae-sca-warns-investors-unlicensed-better-experience
+Gulf Higher Authority for Financial Conduct | CMA (SCA) | Fake financial regulator | https://www.khaleejtimes.com/business/uae-warns-investors-fake-body-financial-regulator

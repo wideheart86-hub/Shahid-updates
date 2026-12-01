@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "2.22.0",
-  "notes_en": "New: warning if a code arrives during a call from an unknown number, full-screen warning when a scam number calls, fake bank and spy-app check, and Telegram task-job scam detection.",
-  "notes_ar": "جديد: تحذير إذا وصل رمز أثناء مكالمة من رقم غير معروف، وتحذير بملء الشاشة عندما يتصل رقم احتيال، وفحص تطبيقات البنوك المزيفة وتطبيقات التجسس، وكشف احتيال وظائف المهام على تيليجرام.",
-  "notes_ur": "نیا: نامعلوم نمبر کی کال کے دوران کوڈ آنے پر انتباہ، فراڈ نمبر کی کال پر پوری اسکرین کا انتباہ، جعلی بینک اور جاسوس ایپس کی جانچ، اور ٹیلیگرام ٹاسک جاب فراڈ کی پہچان۔"
+  "versionCode": 50,
+  "versionName": "2.23.0",
+  "notes_en": "New: \"Is this company licensed?\" Check an investment or crypto company against UAE regulators' lists before you invest.",
+  "notes_ar": "جديد: \"هل هذه الشركة مرخصة؟\" تحقق من شركة استثمار أو عملات رقمية في قوائم الجهات الرقابية في الإمارات قبل أن تستثمر.",
+  "notes_ur": "نیا: \"کیا یہ کمپنی لائسنس یافتہ ہے؟\" سرمایہ کاری سے پہلے کسی سرمایہ کاری یا کرپٹو کمپنی کو متحدہ عرب امارات کے ریگولیٹرز کی فہرستوں میں چیک کریں۔"
 }

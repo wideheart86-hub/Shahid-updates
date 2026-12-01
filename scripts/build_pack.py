@@ -70,6 +70,27 @@ def main():
         if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z0-9_]+)+", pkg): errors.append(f"bank_apps.txt:{i}: not an Android package name: {pkg}"); continue
         if sha and not re.fullmatch(r"[0-9a-f]{64}", sha): errors.append(f"bank_apps.txt:{i}: certificate must be a SHA-256 (64 hex characters)"); continue
         bank_apps.append({"package": pkg, "sha256": sha, "source": s})
+    # Licensed firms and regulators' warnings (regulators.json is refreshed daily by fetch_regulators.py)
+    licensed, firm_warnings = [], []
+    rpath = os.path.join(ROOT, "regulators.json")
+    regs = json.load(open(rpath, encoding="utf-8")) if os.path.exists(rpath) else {}
+    def ok_url(u): return not u or u.startswith("https://")
+    for x in regs.get("licensed", []):
+        if 2 <= len(x.get("name", "")) <= 120 and ok_url(x.get("url", "")):
+            licensed.append({k: str(x.get(k, ""))[:120] for k in ("name", "reg", "type", "status", "ref", "site", "url")})
+    for x in regs.get("warnings", []):
+        if 2 <= len(x.get("name", "")) <= 120 and ok_url(x.get("url", "")):
+            firm_warnings.append({k: str(x.get(k, ""))[:160] for k in ("name", "reg", "category", "date", "url")})
+    wpath = os.path.join(ROOT, "firm_warnings.txt")
+    if os.path.exists(wpath):
+        for i, raw in enumerate(open(wpath, encoding="utf-8"), 1):
+            line = raw.strip()
+            if not line or line.startswith("#"): continue
+            parts = [p.strip() for p in line.split("|")]
+            if len(parts) < 3 or not (2 <= len(parts[0]) <= 120): errors.append(f"firm_warnings.txt:{i}: use  name | regulator | category | https link"); continue
+            url = parts[3] if len(parts) > 3 else ""
+            if not ok_url(url): errors.append(f"firm_warnings.txt:{i}: link must start with https://"); continue
+            firm_warnings.append({"name": parts[0], "reg": parts[1], "category": parts[2], "date": "", "url": url})
     vault = []
     vpath = os.path.join(ROOT, "vault.json")
     if os.path.exists(vpath):
@@ -108,7 +129,7 @@ def main():
 
     pack_path = os.path.join(ROOT, "pack.json")
     old = json.load(open(pack_path, encoding="utf-8")) if os.path.exists(pack_path) else {"version": 0}
-    body = {"blocked_domains": blocked_domains, "phrases": phrase_list, "blocked_numbers": blocked_numbers, "top": top, "news": news, "bad_apps": bad_apps, "bank_apps": bank_apps, "vault": vault, "app": app, "contacts": contacts}
+    body = {"blocked_domains": blocked_domains, "phrases": phrase_list, "blocked_numbers": blocked_numbers, "top": top, "news": news, "bad_apps": bad_apps, "bank_apps": bank_apps, "licensed": licensed, "firm_warnings": firm_warnings, "vault": vault, "app": app, "contacts": contacts}
     same = all(old.get(k) == v for k, v in body.items())
     if same and os.path.exists(pack_path + ".sig"):
         print("No changes; version stays", old.get("version")); return
