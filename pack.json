@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "updated": "2026-12-01",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -84,19 +84,7 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "mongi.com.tw",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rkbagrointl.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rbx.tg",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ly",
+      "domain": "roblox.com.sy",
       "source": "OpenPhish"
     },
     {
@@ -104,107 +92,111 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "qbitship.com",
+      "domain": "cashapp-secures.io",
       "source": "OpenPhish"
     },
     {
-      "domain": "dtoneycpa.com",
+      "domain": "nologyinteractive.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "weeblysite.com",
+      "domain": "vendedorcarteiraolx.online",
       "source": "OpenPhish"
     },
     {
-      "domain": "imttokenn.cc",
+      "domain": "aruba-assistenza.bar",
       "source": "OpenPhish"
     },
     {
-      "domain": "g5.lu",
+      "domain": "business-support-partner.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.rw",
+      "domain": "quintavernoxium.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "bolt.host",
+      "domain": "new-tenant573489534.sbs",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.sy",
+      "domain": "trlnwl.ink",
       "source": "OpenPhish"
     },
     {
-      "domain": "if2bpo.com",
+      "domain": "lakecityrmc.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "19506jjb.com",
+      "domain": "supportsite.help",
       "source": "OpenPhish"
     },
     {
-      "domain": "30665.com",
+      "domain": "asllgemeinen99.site",
       "source": "OpenPhish"
     },
     {
-      "domain": "senes.at",
+      "domain": "craftum.io",
       "source": "OpenPhish"
     },
     {
-      "domain": "healthyhockeymom.com",
+      "domain": "interni-it.cz",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.bo",
+      "domain": "upfling.site",
       "source": "OpenPhish"
     },
     {
-      "domain": "agencyconnectnetwork.com",
+      "domain": "roblox.ly",
       "source": "OpenPhish"
     },
     {
-      "domain": "wasmer.app",
+      "domain": "roblox.com.pt",
       "source": "OpenPhish"
     },
     {
-      "domain": "oblox.com.et",
+      "domain": "orvexsp.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "anotherlife.net.au",
+      "domain": "dravupem.top",
       "source": "OpenPhish"
     },
     {
-      "domain": "tr.ee",
+      "domain": "10563369.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "yinkming.top",
+      "domain": "beqst.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "myfidelitysite.com",
+      "domain": "devs.surf",
       "source": "OpenPhish"
     },
     {
-      "domain": "secure-act-esl.cfd",
+      "domain": "brt-spedizioni.info",
       "source": "OpenPhish"
     },
     {
-      "domain": "https--www--roblox.com",
+      "domain": "eventzones.de",
       "source": "OpenPhish"
     },
     {
-      "domain": "nbpinmed.com",
+      "domain": "convex.cloud",
       "source": "OpenPhish"
     },
     {
-      "domain": "yilmazlarinox.com",
+      "domain": "cjyhpndctee.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "scbi8.top",
+      "domain": "lygrunfeng.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "dc-locksmithservice.com",
       "source": "OpenPhish"
     },
     {
@@ -212,107 +204,71 @@
       "source": "OpenPhish"
     },
     {
+      "domain": "gt.tc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "portfolio-statement.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "userfinancial-report.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "news-kuailianvpn.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "harilnsdalerodeo.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "m365-uni-jena.de",
+      "source": "OpenPhish"
+    },
+    {
       "domain": "roblox.com.et",
       "source": "OpenPhish"
     },
     {
-      "domain": "snapchat.academy",
+      "domain": "shopeexplore.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "darreiruye.channel",
+      "domain": "maxifi.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "whatsppgop.com",
+      "domain": "yishenghai.cn",
       "source": "OpenPhish"
     },
     {
-      "domain": "certoup.sbs",
+      "domain": "o356.ee",
       "source": "OpenPhish"
     },
     {
-      "domain": "27543365756.com",
+      "domain": "drbill.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "u.gy",
+      "domain": "imtekn.im",
       "source": "OpenPhish"
     },
     {
-      "domain": "0365kk.com",
+      "domain": "linkstamps.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "metaagencypartner.com",
+      "domain": "roblox.com.ss",
       "source": "OpenPhish"
     },
     {
-      "domain": "cpanel.site",
+      "domain": "029365amylzz.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "spf75.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "supportadminlive.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whistlingtree3.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "solunastar.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "lnstagramsupport.center",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "zzzzhub.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "caimiyu.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "abakotest.com.ar",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "renouvellement-gestion-video.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kig0.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "financiamientoempresarialweb.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "clientejuridicoapp.digital",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ahxcy.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hkzpx.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rbcode.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "fullstep.app",
+      "domain": "web.id",
       "source": "OpenPhish"
     }
   ],
@@ -5488,13 +5444,13 @@
     }
   ],
   "app": {
-    "versionCode": 52,
-    "versionName": "2.23.2",
+    "versionCode": 53,
+    "versionName": "2.24.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "5b313a295426891cb25b51a823d9399b2d149df50de7dba76e52e0dc08cacde1",
-    "notes_en": "Company check: type part of a name (\"Emirates\") or a short name (\"ENBD\", \"FAB\"); coins like SOL are explained; firms whose name scammers misuse are no longer shown as scams.",
-    "notes_ar": "فحص الشركات: اكتب جزءا من الاسم (\"Emirates\") أو اسما مختصرا (\"ENBD\" و\"FAB\")؛ وتوضيح العملات الرقمية مثل SOL؛ والشركات التي ينتحل المحتالون اسمها لم تعد تظهر كاحتيال.",
-    "notes_ur": "کمپنی چیک: نام کا حصہ (\"Emirates\") یا مختصر نام (\"ENBD\"، \"FAB\") لکھیں؛ SOL جیسے کوائنز کی وضاحت؛ اور جن کمپنیوں کا نام دھوکے باز استعمال کرتے ہیں وہ اب فراڈ کے طور پر نہیں دکھائی جاتیں۔"
+    "sha256": "b23725398b8c190cb7ff2ffb7aaa766317249b506876a3e981867ea6d94aff8e",
+    "notes_en": "New: \"Check an offer\" for job offers and buying or selling online, and \"Prepare my police report\" in \"I've been scammed\".",
+    "notes_ar": "جديد: \"افحص عرضا\" لعروض العمل والبيع والشراء عبر الإنترنت، و\"جهز بلاغي للشرطة\" في \"تعرضت للاحتيال\".",
+    "notes_ur": "نیا: نوکری کی پیشکش اور آن لائن خرید و فروخت کے لیے \"پیشکش چیک کریں\"، اور \"میرے ساتھ دھوکہ ہوا\" میں \"پولیس رپورٹ تیار کریں\"۔"
   },
   "contacts": [
     {
