@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "updated": "2026-12-01",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -364,6 +364,54 @@
     {
       "text": "your package could not be delivered emirates post",
       "source": "Resecurity report: Emirates Post smishing"
+    },
+    {
+      "text": "combination task",
+      "source": "Task-job scam: deposit stage"
+    },
+    {
+      "text": "prepaid task",
+      "source": "Task-job scam: deposit stage"
+    },
+    {
+      "text": "amazon part time job",
+      "source": "Task-job scam lure"
+    },
+    {
+      "text": "rate products and earn",
+      "source": "Task-job scam lure"
+    },
+    {
+      "text": "مهمة مجمعة",
+      "source": "Task-job scam: deposit stage (AR)"
+    },
+    {
+      "text": "مهمة مدفوعة مسبقا",
+      "source": "Task-job scam: deposit stage (AR)"
+    },
+    {
+      "text": "عمل جزئي مع امازون",
+      "source": "Task-job scam lure (AR)"
+    },
+    {
+      "text": "ایمیزون پارٹ ٹائم",
+      "source": "Task-job scam lure (UR)"
+    },
+    {
+      "text": "like tiktok videos and earn",
+      "source": "Task-job scam lure"
+    },
+    {
+      "text": "rate hotels and earn",
+      "source": "Task-job scam lure"
+    },
+    {
+      "text": "google maps review job",
+      "source": "Task-job scam lure"
+    },
+    {
+      "text": "اربح من مهام تيك توك",
+      "source": "Task-job scam lure (AR)"
     }
   ],
   "blocked_numbers": [
@@ -390,11 +438,20 @@
       "source": "Dubai Police warning: fake UAE PASS / ICP / \"Dubai Crisis Management\""
     },
     {
-      "id": "job",
-      "source": "Fake task-based jobs on WhatsApp and Telegram"
+      "id": "taskjob",
+      "source": "Fake \"task\" jobs in Telegram groups (Amazon, TikTok, hotel reviews), reported by SHAHID users (Dec 2026)"
     }
   ],
   "news": [
+    {
+      "title": "UAE doctor warns against social media scams targeting cancer patients",
+      "url": "https://www.gulftoday.ae/news/2026/11/30/uae-doctor-warns-against-social-media-scams-targeting-cancer-patients",
+      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/30/1130827.webp",
+      "source": "gulftoday.ae",
+      "ts": 1796047980,
+      "lang": "en",
+      "summary": "Professor Humaid Bin Harmal Al Shamsi, Head of Oncology Division at Emirates Medical Association and Professor of Oncology at Gulf Medical University, ..."
+    },
     {
       "title": "احتيال بـ «فلاتر خبيثة».. تطبيقات لتجميل الصور تسرق بيانات مستخدميها",
       "url": "https://www.emaratalyoum.com/local-section/other/KFNSFBRI5ZJVPGHUNYG3ZWUPVI/",
@@ -403,15 +460,6 @@
       "ts": 1795694760,
       "lang": "ar",
       "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
-    },
-    {
-      "title": "Winter scam: Abu Dhabi Police warn of fake bike, campsite rental offers",
-      "url": "https://www.khaleejtimes.com/uae/winter-scam-abu-dhabi-police-warn-fake-bike-campsite-rental-offers",
-      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-22/jzkb0lek/phone.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=48,0,516,344",
-      "source": "khaleejtimes.com",
-      "ts": 1795353300,
-      "lang": "en",
-      "summary": "Scammers are taking advantage of the growing demand for outdoor activities by posting fake advertisements on social media and other online platforms, Police said ..."
     },
     {
       "title": "Abu Dhabi Police issue warning against fraudulent ads, online links on rental bikes and holiday bookings",
@@ -442,6 +490,18 @@
     }
   ],
   "bad_apps": [],
+  "bank_apps": [
+    {
+      "package": "com.adib.mobile",
+      "sha256": "",
+      "source": "ADIB official app (seen on a SHAHID tester's phone, Nov 2026)"
+    },
+    {
+      "package": "app.tabby.client",
+      "sha256": "",
+      "source": "Tabby official app (seen on a SHAHID tester's phone, Nov 2026)"
+    }
+  ],
   "vault": [
     {
       "id": "fines",
@@ -631,6 +691,47 @@
         ],
         "ex": "گھر بیٹھے روزانہ 500 درہم کمائیں! صرف یوٹیوب ویڈیوز لائک کریں۔ واٹس ایپ پر HR سے رابطہ کریں۔",
         "do": "اصل آجر کبھی پیسے نہیں مانگتے۔ دوسروں کے لیے رقم منتقل نہ کریں: آپ جرم کا حصہ بن سکتے ہیں۔"
+      }
+    },
+    {
+      "id": "taskjob",
+      "cat": "type",
+      "icon": "📲",
+      "en": {
+        "t": "\"Task\" jobs on Telegram (Amazon, TikTok, hotel reviews)",
+        "d": "A Telegram or WhatsApp group offers part-time \"tasks\" for Amazon, TikTok, YouTube, Google Maps or hotel booking sites: like, rate or review, and send a screenshot of each task. Small payments come first. Then a \"combination\" or \"prepaid\" task needs a deposit to continue or to withdraw your earnings. The deposits keep growing and the money never comes back.",
+        "signs": [
+          "Easy money for simple tasks, using big names like Amazon, TikTok, YouTube, Google Maps or Booking.com",
+          "You send screenshots or \"reports\" of each task to a mentor or receptionist",
+          "A deposit is needed to unlock tasks or withdraw (combination or prepaid task, VIP level)",
+          "Other members post big wins, but they are fake accounts or bots"
+        ],
+        "ex": "Part-time job: earn 300-800 AED a day liking TikTok videos and rating hotels. Join our Telegram group. Task 18 is a combination task: deposit 1500 AED to continue and withdraw your commission.",
+        "do": "Never deposit money to get paid: a real job never asks you to pay. Leave the group, block the contacts and report them. If you already paid, call your bank now and report it to the police (eCrime or Aman)."
+      },
+      "ar": {
+        "t": "وظائف \"المهام\" على تيليجرام (أمازون، تيك توك، تقييم الفنادق)",
+        "d": "مجموعة على تيليجرام أو واتساب تعرض \"مهام\" بدوام جزئي لصالح أمازون أو تيك توك أو يوتيوب أو خرائط جوجل أو مواقع حجز الفنادق: إعجاب أو تقييم أو مراجعة، وإرسال لقطة شاشة لكل مهمة. تصلك مبالغ صغيرة في البداية. ثم تحتاج مهمة \"مجمعة\" أو \"مدفوعة مسبقا\" إلى إيداع للمتابعة أو لسحب أرباحك. تكبر الإيداعات ولا يعود المال أبدا.",
+        "signs": [
+          "مال سهل مقابل مهام بسيطة، باستخدام أسماء كبيرة مثل أمازون أو تيك توك أو يوتيوب أو خرائط جوجل أو بوكينج",
+          "ترسل لقطات شاشة أو \"تقارير\" عن كل مهمة إلى مشرف أو موظف استقبال",
+          "يطلب منك إيداع لفتح المهام أو للسحب (مهمة مجمعة أو مدفوعة مسبقا أو مستوى VIP)",
+          "أعضاء آخرون ينشرون أرباحا كبيرة، لكنهم حسابات وهمية أو بوتات"
+        ],
+        "ex": "عمل جزئي: اربح من 300 إلى 800 درهم يوميا بالإعجاب بفيديوهات تيك توك وتقييم الفنادق. انضم إلى مجموعة تيليجرام. المهمة 18 مهمة مجمعة: أودع 1500 درهم للمتابعة وسحب عمولتك.",
+        "do": "لا تودع مالا لتحصل على أجرك: الوظيفة الحقيقية لا تطلب منك الدفع أبدا. اخرج من المجموعة واحظر جهات الاتصال وأبلغ عنها. إذا دفعت بالفعل، اتصل ببنكك الآن وأبلغ الشرطة (الجرائم الإلكترونية أو أمان)."
+      },
+      "ur": {
+        "t": "ٹیلیگرام پر \"ٹاسک\" جابز (ایمیزون، ٹک ٹاک، ہوٹل ریویوز)",
+        "d": "ٹیلیگرام یا واٹس ایپ گروپ ایمیزون، ٹک ٹاک، یوٹیوب، گوگل میپس یا ہوٹل بکنگ سائٹس کے لیے پارٹ ٹائم \"ٹاسک\" پیش کرتا ہے: لائک، ریٹ یا ریویو کریں اور ہر ٹاسک کا اسکرین شاٹ بھیجیں۔ شروع میں چھوٹی ادائیگیاں ملتی ہیں۔ پھر \"کمبی نیشن\" یا \"پری پیڈ\" ٹاسک میں آگے بڑھنے یا کمائی نکالنے کے لیے رقم جمع کرانی پڑتی ہے۔ جمع رقم بڑھتی جاتی ہے اور پیسہ کبھی واپس نہیں آتا۔",
+        "signs": [
+          "آسان ٹاسکس پر آسان پیسہ، ایمیزون، ٹک ٹاک، یوٹیوب، گوگل میپس یا بکنگ جیسے بڑے ناموں کے ساتھ",
+          "ہر ٹاسک کے اسکرین شاٹ یا \"رپورٹ\" کسی مینٹور یا ریسیپشنسٹ کو بھیجنا",
+          "ٹاسک کھولنے یا رقم نکالنے کے لیے رقم جمع کرانا (کمبی نیشن یا پری پیڈ ٹاسک، VIP لیول)",
+          "دوسرے ممبرز بڑی کمائی دکھاتے ہیں، لیکن وہ جعلی اکاؤنٹس یا بوٹس ہیں"
+        ],
+        "ex": "پارٹ ٹائم جاب: ٹک ٹاک ویڈیوز لائک کر کے اور ہوٹلوں کی ریٹنگ دے کر روزانہ 300 سے 800 درہم کمائیں۔ ہمارے ٹیلیگرام گروپ میں شامل ہوں۔ ٹاسک 18 کمبی نیشن ٹاسک ہے: آگے بڑھنے اور کمیشن نکالنے کے لیے 1500 درہم جمع کرائیں۔",
+        "do": "پیسے لینے کے لیے کبھی رقم جمع نہ کرائیں: اصل نوکری کبھی ادائیگی نہیں مانگتی۔ گروپ چھوڑ دیں، رابطے بلاک کریں اور رپورٹ کریں۔ اگر آپ ادائیگی کر چکے ہیں تو ابھی اپنے بینک کو کال کریں اور پولیس کو رپورٹ کریں (ای کرائم یا امان)۔"
       }
     },
     {
@@ -1205,13 +1306,13 @@
     }
   ],
   "app": {
-    "versionCode": 48,
-    "versionName": "2.21.0",
+    "versionCode": 49,
+    "versionName": "2.22.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "ee108d5cad99a644d56d5a0052a0229b5a465bc040fc239b4493f2f7ab200339",
-    "notes_en": "Live version: test and diagnostic screens removed, and no call log is kept on your phone. Banking-call protection works as before.",
-    "notes_ar": "النسخة النهائية: أزيلت شاشات الاختبار والتشخيص، ولا يحفظ أي سجل للمكالمات على هاتفك. حماية البنك أثناء المكالمات تعمل كما هي.",
-    "notes_ur": "حتمی ورژن: ٹیسٹ اور تشخیصی اسکرینیں ہٹا دی گئیں، اور آپ کے فون پر کالز کا کوئی ریکارڈ نہیں رکھا جاتا۔ کال کے دوران بینک کی حفاظت پہلے کی طرح کام کرتی ہے۔"
+    "sha256": "3d0dc477cdc2fe6fe34dc6dabd42e0ede9e7d41e605cc2f1197ca9d244ebc47b",
+    "notes_en": "New: warning if a code arrives during a call from an unknown number, full-screen warning when a scam number calls, fake bank and spy-app check, and Telegram task-job scam detection.",
+    "notes_ar": "جديد: تحذير إذا وصل رمز أثناء مكالمة من رقم غير معروف، وتحذير بملء الشاشة عندما يتصل رقم احتيال، وفحص تطبيقات البنوك المزيفة وتطبيقات التجسس، وكشف احتيال وظائف المهام على تيليجرام.",
+    "notes_ur": "نیا: نامعلوم نمبر کی کال کے دوران کوڈ آنے پر انتباہ، فراڈ نمبر کی کال پر پوری اسکرین کا انتباہ، جعلی بینک اور جاسوس ایپس کی جانچ، اور ٹیلیگرام ٹاسک جاب فراڈ کی پہچان۔"
   },
   "contacts": [
     {
