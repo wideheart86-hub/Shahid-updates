@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "updated": "2026-12-01",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -500,6 +500,1115 @@
       "package": "app.tabby.client",
       "sha256": "",
       "source": "Tabby official app (seen on a SHAHID tester's phone, Nov 2026)"
+    }
+  ],
+  "licensed": [
+    {
+      "name": "Davensi AM FZCO",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/11/002",
+      "site": "davensi.ae",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/davensi-am-fzco-1/"
+    },
+    {
+      "name": "Stake RWA FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/11/001",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/"
+    },
+    {
+      "name": "OSL MENA FZE (OSL)",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/10/001",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/osl-mena-fze-osl/"
+    },
+    {
+      "name": "Bybit Fintech FZE (Bybit)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/10/003",
+      "site": "bybit.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/bybit-fintech-fze-bybit/"
+    },
+    {
+      "name": "Payward FZCO",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/10/002",
+      "site": "kraken.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/payward-fzco/"
+    },
+    {
+      "name": "Rain MENA FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/10/001",
+      "site": "rain.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/rain-mena-fze/"
+    },
+    {
+      "name": "WB Fintech Development FZE (WhiteBIT)",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/09/001",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/wb-fintech-development-fze-whitebit/"
+    },
+    {
+      "name": "CFIX VA Broker and Dealer Services LLC S.O.C",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/09/007",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/cfix-va-broker-and-dealer-services-llc-soc/"
+    },
+    {
+      "name": "BTGT MENA FZE",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/09/006",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/btgt-mena-fze/"
+    },
+    {
+      "name": "WEXID Exchange FZE",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/09/005",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/wexid-exchange-fze/"
+    },
+    {
+      "name": "IG Digital FZE",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/09/001",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/ig-digital-fze/"
+    },
+    {
+      "name": "CLDN Broker Dealer FZE",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/09/004",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/cldn-broker-dealer-fze/"
+    },
+    {
+      "name": "LUNARARK FZCO",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/09/002",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/lunarark-fzco/"
+    },
+    {
+      "name": "Standard Chartered Bank",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/08/003",
+      "site": "sc.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/standard-chartered-bank/"
+    },
+    {
+      "name": "DIMENT VA EXCHANGE SERVICES FZCO (DVA)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/08/002",
+      "site": "dvaex.io",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/diment-va-exchange-services-fzco-dva/"
+    },
+    {
+      "name": "ARP Digital FZCO",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/07/03",
+      "site": "arpdigital.io",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/arp-digital-fzco/"
+    },
+    {
+      "name": "Flowdesk Omega FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/08/001",
+      "site": "flowdesk.co",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/flowdesk-omega-fze/"
+    },
+    {
+      "name": "Cregis Custody FZE",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/08/002",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/cregis-custody-fze/"
+    },
+    {
+      "name": "WUBU FZCO",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/08/001",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/wubu-fzco/"
+    },
+    {
+      "name": "METRA VIRTUAL ASSETS EXCHANGE L.L.C",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/07/002",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/metra-virtual-assets-exchange-llc/"
+    },
+    {
+      "name": "Web3Exchange DMCC",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/07/001",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/web3exchange-dmcc/"
+    },
+    {
+      "name": "Flipster FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/07/002",
+      "site": "flipster.io",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/flipster-fze/"
+    },
+    {
+      "name": "Triple A Technologies FZCO (\"Triple A\")",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/06/004",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/triple-a-technologies-fzco-triple-a/"
+    },
+    {
+      "name": "ARBEAT Group FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/07/001",
+      "site": "arbeat.io",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/arbeat-group-fze/"
+    },
+    {
+      "name": "Tribe Tokenisation FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/06/002",
+      "site": "mytribe.ae",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/tribe-tokenisation-fze/"
+    },
+    {
+      "name": "Lexim Trading DMCC (Lexim)",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/06/003",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/lexim-trading-dmcc-lexim-1/"
+    },
+    {
+      "name": "Revolut Digital Assets FZE",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/06/002",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/revolut-digital-assets-fze/"
+    },
+    {
+      "name": "YHEGO Virtual Assets Exchange Service L.L.C (Yhego Technology Investment L.L.C)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/06/001",
+      "site": "yhego.ae",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/yhego-virtual-assets-exchange-service-llc-yhego-technology-"
+    },
+    {
+      "name": "Atlas AI Labs FZE",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/05/003",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/atlas-ai-labs-fze/"
+    },
+    {
+      "name": "First Answer Custody FZE",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/05/004",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/first-answer-custody-fze/"
+    },
+    {
+      "name": "CoinCorner Virtual Assets Broker & Dealer Services L.L.C.",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/05/001",
+      "site": "coincorner.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/coincorner-virtual-assets-broker-dealer-services-llc/"
+    },
+    {
+      "name": "First Crypto Exchange L.L.C (First Crypto)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/04/004",
+      "site": "fce.global",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/first-crypto-exchange-llc-first-crypto/"
+    },
+    {
+      "name": "Liquidity Fintech FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/04/003",
+      "site": "liquiditytech.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/liquidity-fintech-fze/"
+    },
+    {
+      "name": "Daman Virtual Asset Brokerage LLC",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/04/001",
+      "site": "damanvirtual.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/daman-virtual-asset-brokerage-llc/"
+    },
+    {
+      "name": "Amber Premium FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/03/003",
+      "site": "ambr.io",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/amber-premium-fze/"
+    },
+    {
+      "name": "RIV Technologies FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/03/002",
+      "site": "riv-technologies.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/riv-technologies-fze/"
+    },
+    {
+      "name": "XBase Virtual Assets Broker & Dealer Services LLC",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/17/03/001",
+      "site": "xbdgroup.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/xbase-virtual-assets-broker-dealer-services-llc/"
+    },
+    {
+      "name": "Animoca Brands Middle East Advisory FZCO",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/02/001",
+      "site": "animocabrands.me",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/animoca-brands-middle-east-advisory-fzco/"
+    },
+    {
+      "name": "Nova Digital FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/01/001",
+      "site": "novadigital.xyz",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/nova-digital-fze/"
+    },
+    {
+      "name": "Shipfinex FZCO",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/01/002",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/shipfinex-fzco/"
+    },
+    {
+      "name": "MuseTech VA FZCO",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Withdrawn",
+      "ref": "IPA/25/12/006",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/musetech-va-fzco/"
+    },
+    {
+      "name": "LCT Global FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/12/001",
+      "site": "lct.tech",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/lct-global-fze/"
+    },
+    {
+      "name": "ZEPLY GLOBAL ME FZCO",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/25/12/003",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/zeply-global-me-fzco/"
+    },
+    {
+      "name": "Nawy Shares FZCO (SmartCrowd)",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/25/12/004",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/nawy-shares-fzco-smartcrowd/"
+    },
+    {
+      "name": "Automata FZE (Vancelian)",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/25/12/001",
+      "site": "vancelian.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/automata-fze-vancelian/"
+    },
+    {
+      "name": "Mc Coin Virtual Assets LLC",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/25/10/004",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/mc-coin-virtual-assets-llc/"
+    },
+    {
+      "name": "Ceffu Custody FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/10/001",
+      "site": "ceffu.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/ceffu-custody-fze/"
+    },
+    {
+      "name": "Selini Capital FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/10/002",
+      "site": "selinicapital.ae",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/selini-capital-fze/"
+    },
+    {
+      "name": "BitGo MENA FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/09/001",
+      "site": "bitgo.ae",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/bitgo-mena-fze/"
+    },
+    {
+      "name": "Prypco FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/05/001",
+      "site": "mint.prypco.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/prypco-fze/"
+    },
+    {
+      "name": "Ctrl Alt Solutions DMCC",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/05/002",
+      "site": "ctrl-alt.co",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/ctrl-alt-solutions-dmcc/"
+    },
+    {
+      "name": "Midchains FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/04/008",
+      "site": "midchains.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/midchains-fze/"
+    },
+    {
+      "name": "Gate Technology FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/04/007",
+      "site": "gate.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/gate-technology-fze/"
+    },
+    {
+      "name": "Bitpanda Custody MENA FZCO",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/04/006",
+      "site": "bitpanda.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/bitpanda-custody-mena-fzco/"
+    },
+    {
+      "name": "BitGo Custody MENA FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/04/003",
+      "site": "bitgo.ae",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/bitgo-custody-mena-fze/"
+    },
+    {
+      "name": "Atremo Digital FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/04/005",
+      "site": "atremo.digital",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/atremo-digital-fze/"
+    },
+    {
+      "name": "MKX Virtual Assets Broker & Dealer Services L.L.C.",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/04/001",
+      "site": "mkx.ae",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/mkx-virtual-assets-broker-dealer-services-llc/"
+    },
+    {
+      "name": "DKK Digital FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/04/002",
+      "site": "dkkdigital.io",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/dkk-digital-fze/"
+    },
+    {
+      "name": "Hashkey MENA FZE (HashKey)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/03/002",
+      "site": "global.hashkey.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/hashkey-mena-fze-hashkey/"
+    },
+    {
+      "name": "Gap 3 Partners FZCO",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/04/004",
+      "site": "g3p.io",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/gap-3-partners-fzco/"
+    },
+    {
+      "name": "Bitpanda Broker MENA FZCO",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/03/001",
+      "site": "bitpanda.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/bitpanda-broker-mena-fzco/"
+    },
+    {
+      "name": "Mantra Finance FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/25/02/001",
+      "site": "mantrachain.io",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/mantra-finance-fze/"
+    },
+    {
+      "name": "Tokinvest DMCC",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/2024/12/004",
+      "site": "tokinvest.capital",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/tokinvest-dmcc/"
+    },
+    {
+      "name": "OFZA Fintech Virtual Asset Exchange Services LLC",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/24/12/002",
+      "site": "ofza.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/ofza-fintech-virtual-asset-exchange-services-llc/"
+    },
+    {
+      "name": "Zand Bank P.J.S.C.",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/2024/12/001",
+      "site": "zand.ae",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/zand-bank-pjsc/"
+    },
+    {
+      "name": "BitOasis Technologies FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/2024/11/001",
+      "site": "bitoasis.net",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/bitoasis-technologies-fze/"
+    },
+    {
+      "name": "Deribit FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/12/002",
+      "site": "deribit.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/deribit-fze/"
+    },
+    {
+      "name": "OKX Middle East Fintech FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/12/003",
+      "site": "okx.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/okx-middle-east-fintech-fze/"
+    },
+    {
+      "name": "Aquanow ME FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/24/01/001",
+      "site": "aquanow.io",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/aquanow-me-fze/"
+    },
+    {
+      "name": "Varni Labs FZE (Roma)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/10/001",
+      "site": "roma.global",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/varni-labs-fze-roma/"
+    },
+    {
+      "name": "MBIO FZE (MB.IO)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/24/06/001",
+      "site": "mb.io",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/mbio-fze-mbio/"
+    },
+    {
+      "name": "HT Markets MENA FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/08/003",
+      "site": "hextrust.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/ht-markets-mena-fze/"
+    },
+    {
+      "name": "WPME Technology LLC (WadzPay)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Pending",
+      "ref": "VL/24/04/004",
+      "site": "wadzpay.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/wpme-technology-llc-wadzpay/"
+    },
+    {
+      "name": "W P M E Technology L.L.C. (WadzPay)",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Withdrawn",
+      "ref": "VL/24/04/004",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/w-p-m-e-technology-llc-wadzpay/"
+    },
+    {
+      "name": "Binance FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/24/04/001",
+      "site": "binance.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/binance-fze/"
+    },
+    {
+      "name": "Foris DAX Middle East FZE (Crypto.com)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/10/003",
+      "site": "crypto.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/foris-dax-middle-east-fze-cryptocom/"
+    },
+    {
+      "name": "Web 3 Innovations FZE (AYA)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/12/001",
+      "site": "aya.foundation",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/web-3-innovations-fze-aya/"
+    },
+    {
+      "name": "Fasset FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/07/002",
+      "site": "fasset.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/fasset-fze/"
+    },
+    {
+      "name": "CoinMENA FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/09/001",
+      "site": "coinmena.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/coinmena-fze/"
+    },
+    {
+      "name": "Nine Blocks Capital Management FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/09/003",
+      "site": "nineblockscapital.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/nine-blocks-capital-management-fze/"
+    },
+    {
+      "name": "GC Exchange FZE (GCEX)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/09/002",
+      "site": "gc.exchange",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/gc-exchange-fze-gcex/"
+    },
+    {
+      "name": "Hex Trust MENA FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/08/002",
+      "site": "hextrust.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/hex-trust-mena-fze/"
+    },
+    {
+      "name": "Trek Labs Ltd FZE (Backpack)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/07/001",
+      "site": "backpack.exchange",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/trek-labs-ltd-fze-backpack/"
+    },
+    {
+      "name": "Morpheus Software Technology FZE (FUZE)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/10/002",
+      "site": "fuze.ae",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/morpheus-software-technology-fze-fuze/"
+    },
+    {
+      "name": "Scintilla Network FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/07/003",
+      "site": "scintillanetwork.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/scintilla-network-fze/"
+    },
+    {
+      "name": "Komainu MEA FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/08/001",
+      "site": "komainu.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/komainu-mea-fze/"
+    },
+    {
+      "name": "Laser Digital Middle East FZE",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/23/06/001",
+      "site": "laserdigital.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/laser-digital-middle-east-fze/"
+    }
+  ],
+  "firm_warnings": [
+    {
+      "name": "For Life Pro",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2024-10-04",
+      "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-for-life-pro"
+    },
+    {
+      "name": "New Financial Technology Ltd",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2024-09-20",
+      "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-new-financial-technology-ltd"
+    },
+    {
+      "name": "Sterwa Holdings",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2024-06-24",
+      "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-fraudulent-website-sterwa-holdings"
+    },
+    {
+      "name": "Manra Capital",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2024-06-05",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-over-misleading-claims-made-by-manra-capital-an-unlicensed-firm"
+    },
+    {
+      "name": "Sarwa Holdings",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2024-02-02",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-sarwaholdings"
+    },
+    {
+      "name": "Iceberg Capitals",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2024-02-02",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-icebergcapitals"
+    },
+    {
+      "name": "Clover Climate Fund",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2023-05-24",
+      "url": "https://www.adgm.com/media/announcements/fsra-issues-alert-concerning-misleading-claims-made-by-clover-climate-fund"
+    },
+    {
+      "name": "MIT (UAE) Holdings",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2023-02-20",
+      "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-false-and-misleading-claims-on-website-mit-invest"
+    },
+    {
+      "name": "www.adgm-dsn.net",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2022-09-05",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-adgm-dsn-net"
+    },
+    {
+      "name": "Para Holdings",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2022-04-13",
+      "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-para-holdings"
+    },
+    {
+      "name": "Ibell Markets",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2022-03-03",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-ibell-markets"
+    },
+    {
+      "name": "Abu Dhabi Financial Brokers",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2021-02-28",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-websites-almena-and-adfb"
+    },
+    {
+      "name": "Almena Financial Brokers",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2021-02-28",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-websites-almena-and-adfb"
+    },
+    {
+      "name": "Tradetheatre Middle East Ltd",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2020-11-01",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-tradetheatre"
+    },
+    {
+      "name": "Market Maker International Group",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2019-08-18",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-on-misrepresentation-of-mmig"
+    },
+    {
+      "name": "Abu Dhabi Investment Group",
+      "reg": "ADGM",
+      "category": "Investment Scam",
+      "date": "2019-05-14",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-2nd-alert-on-fraudulent--investment-scam-and-website"
+    },
+    {
+      "name": "XCOQ Pro Limited",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2018-11-29",
+      "url": "https://assets.adgm.com/download/assets/20181129-adgm-fsra-issues-alert-concerning-fraudulent-claims-and-website-by-xcoq-pro-limited-eng.pdf/9278b9c07a6e11ef9b1"
+    },
+    {
+      "name": "Al Mutahidha Investment Company PJSC",
+      "reg": "ADGM",
+      "category": "Investment Scam",
+      "date": "2018-11-15",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-by-al-mutahidha-investment-company-pjsc"
+    },
+    {
+      "name": "Rothschild Gulf Investment Bank",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2016-09-14",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-scam-alert-about-rotchild--gulf-investment-bank"
+    },
+    {
+      "name": "Freedom FX Broker",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2025-03-05",
+      "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-freedom-fx-broker"
+    },
+    {
+      "name": "FB Financial Brokers",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2025-03-05",
+      "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-fb-financial-brokers-est"
+    },
+    {
+      "name": "Instant Loan Inc",
+      "reg": "ADGM",
+      "category": "Loan Scam",
+      "date": "2025-03-19",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-instant-loan-inc"
+    },
+    {
+      "name": "Global Investors FX",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2025-03-19",
+      "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-global-investors-fx"
+    },
+    {
+      "name": "Trade World FX",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2025-04-09",
+      "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-trade-world-fx"
+    },
+    {
+      "name": "Oscar Markets Limited",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2025-09-24",
+      "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-made-by-oscar-markets-limited"
+    },
+    {
+      "name": "Mirage by Mag Investment LLC",
+      "reg": "ADGM",
+      "category": "Investment Scam",
+      "date": "2025-12-04",
+      "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-fraudulent-scheme-mirage-by-mag-investment-llc"
+    },
+    {
+      "name": "SGV Advisory FZ LLC or Strategic Global Ventures",
+      "reg": "ADGM",
+      "category": "Clarification",
+      "date": "2026-01-06",
+      "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-misleading-claims-sgv-advisory-fz-llc-or-strategic-global-ventures"
+    },
+    {
+      "name": "MKT Investing",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2026-02-02",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-misleading-claims-made-by-mkt-investing"
+    },
+    {
+      "name": "Meer Group",
+      "reg": "ADGM",
+      "category": "Investment Scam",
+      "date": "2026-04-06",
+      "url": "https://www.adgm.com/media/announcements/regulatory-alert-meer-group"
+    },
+    {
+      "name": "MaskEx",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2026-04-14",
+      "url": "https://www.adgm.com/media/announcements/regulatory-alert-maskex"
+    },
+    {
+      "name": "Exinityxe & Exinityx",
+      "reg": "ADGM",
+      "category": "Investment Scam",
+      "date": "2026-04-28",
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-issues-alert-concerning-fraudulent-website-exinityxe"
+    },
+    {
+      "name": "Tungsten-me, Tgst-me, my-tungstens.com, App-tunsgten.com, and Tungsten-app.com",
+      "reg": "ADGM",
+      "category": "Investment Scam",
+      "date": "2026-05-05",
+      "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-alert-concerning-fraudulent-website-tungsten-me.com-and-tgst-me.com"
+    },
+    {
+      "name": "Sarwa",
+      "reg": "ADGM",
+      "category": "Clarification",
+      "date": "2026-06-05",
+      "url": "https://www.adgm.com/media/announcements/adgms-fsra-issues-notice-regarding-unauthorised-domains-misusing-sarwas-name"
+    },
+    {
+      "name": "Veyron Markets Ltd",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2026-07-08",
+      "url": "https://www.adgm.com/media/announcements/regulatory-alert-veyron-markets"
+    },
+    {
+      "name": "Vibrafund FZLLC",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2026-08-10",
+      "url": "https://www.adgm.com/media/announcements/adgm-issues-alert-concerning-misleading-claims-by-vibrafund-fzllc"
+    },
+    {
+      "name": "E-Community",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm & Investment Scam",
+      "date": "2026-09-30",
+      "url": "https://www.adgm.com/media/announcements/fsra-alerts-public-to-suspected-fraudulent-scheme-by-e-community"
+    },
+    {
+      "name": "Takeo Investments",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2026-10-08",
+      "url": "https://www.adgm.com/media/announcements/fsra-alerts-public-to-false-and-misleading-claims-made-by-takeo-investments"
+    },
+    {
+      "name": "Airo Capitals",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm & Investment Scam",
+      "date": "2026-11-05",
+      "url": "https://www.adgm.com/media/announcements/fsra-alerts-the-public-of-suspected-fraudulent-scheme-by-airo-capitals"
+    },
+    {
+      "name": "Nour Partners",
+      "reg": "ADGM",
+      "category": "Unlicensed Firm",
+      "date": "2026-11-20",
+      "url": "https://www.adgm.com/media/announcements/fsra-alerts-the-public-to-false-and-misleading-claims-made-by-nour-partners"
+    },
+    {
+      "name": "Dernintec",
+      "reg": "DFSA",
+      "category": "Falsely claimed DFSA regulation (clone register website)",
+      "date": "",
+      "url": "https://www.dfsa.ae/alerts/clarification-regulatory-status-dernintec-and-delmoosv"
+    },
+    {
+      "name": "Delmoosv",
+      "reg": "DFSA",
+      "category": "Falsely claimed DFSA regulation (clone register website)",
+      "date": "",
+      "url": "https://www.dfsa.ae/alerts/clarification-regulatory-status-dernintec-and-delmoosv"
+    },
+    {
+      "name": "Kalasantro",
+      "reg": "DFSA",
+      "category": "Falsely claimed DFSA regulation",
+      "date": "",
+      "url": "https://dfsa.ae/alerts/clarification-regulatory-status-kalasantro"
+    },
+    {
+      "name": "Enxutto",
+      "reg": "DFSA",
+      "category": "Falsely claimed DFSA regulation",
+      "date": "",
+      "url": "https://dfsa.ae/alerts/clarification-regulatory-status-enxutto-and-scam-alert"
+    },
+    {
+      "name": "dubai-certifications-finance.net",
+      "reg": "DFSA",
+      "category": "Fake copy of the DFSA public register",
+      "date": "",
+      "url": "https://www.dfsa.ae/alerts/clarification-regulatory-status-dernintec-and-delmoosv"
+    },
+    {
+      "name": "Better Experience",
+      "reg": "CMA (SCA)",
+      "category": "Unlicensed entity",
+      "date": "",
+      "url": "https://www.khaleejtimes.com/uae/uae-sca-warns-investors-unlicensed-better-experience"
+    },
+    {
+      "name": "Gulf Higher Authority for Financial Conduct",
+      "reg": "CMA (SCA)",
+      "category": "Fake financial regulator",
+      "date": "",
+      "url": "https://www.khaleejtimes.com/business/uae-warns-investors-fake-body-financial-regulator"
     }
   ],
   "vault": [
@@ -1306,13 +2415,13 @@
     }
   ],
   "app": {
-    "versionCode": 49,
-    "versionName": "2.22.0",
+    "versionCode": 50,
+    "versionName": "2.23.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "3d0dc477cdc2fe6fe34dc6dabd42e0ede9e7d41e605cc2f1197ca9d244ebc47b",
-    "notes_en": "New: warning if a code arrives during a call from an unknown number, full-screen warning when a scam number calls, fake bank and spy-app check, and Telegram task-job scam detection.",
-    "notes_ar": "جديد: تحذير إذا وصل رمز أثناء مكالمة من رقم غير معروف، وتحذير بملء الشاشة عندما يتصل رقم احتيال، وفحص تطبيقات البنوك المزيفة وتطبيقات التجسس، وكشف احتيال وظائف المهام على تيليجرام.",
-    "notes_ur": "نیا: نامعلوم نمبر کی کال کے دوران کوڈ آنے پر انتباہ، فراڈ نمبر کی کال پر پوری اسکرین کا انتباہ، جعلی بینک اور جاسوس ایپس کی جانچ، اور ٹیلیگرام ٹاسک جاب فراڈ کی پہچان۔"
+    "sha256": "8a758eb36f624d40392d3076c84b298733ebe1e9fd3feaf0608f0d56856222d1",
+    "notes_en": "New: \"Is this company licensed?\" Check an investment or crypto company against UAE regulators' lists before you invest.",
+    "notes_ar": "جديد: \"هل هذه الشركة مرخصة؟\" تحقق من شركة استثمار أو عملات رقمية في قوائم الجهات الرقابية في الإمارات قبل أن تستثمر.",
+    "notes_ur": "نیا: \"کیا یہ کمپنی لائسنس یافتہ ہے؟\" سرمایہ کاری سے پہلے کسی سرمایہ کاری یا کرپٹو کمپنی کو متحدہ عرب امارات کے ریگولیٹرز کی فہرستوں میں چیک کریں۔"
   },
   "contacts": [
     {
