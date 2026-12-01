@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "updated": "2026-12-01",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -5444,13 +5444,13 @@
     }
   ],
   "app": {
-    "versionCode": 53,
-    "versionName": "2.24.0",
+    "versionCode": 54,
+    "versionName": "2.25.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "b23725398b8c190cb7ff2ffb7aaa766317249b506876a3e981867ea6d94aff8e",
-    "notes_en": "New: \"Check an offer\" for job offers and buying or selling online, and \"Prepare my police report\" in \"I've been scammed\".",
-    "notes_ar": "جديد: \"افحص عرضا\" لعروض العمل والبيع والشراء عبر الإنترنت، و\"جهز بلاغي للشرطة\" في \"تعرضت للاحتيال\".",
-    "notes_ur": "نیا: نوکری کی پیشکش اور آن لائن خرید و فروخت کے لیے \"پیشکش چیک کریں\"، اور \"میرے ساتھ دھوکہ ہوا\" میں \"پولیس رپورٹ تیار کریں\"۔"
+    "sha256": "eb93654b15f9b657c51d053163c86a09ccfeee00ba9eef4f791b16bdff5af169",
+    "notes_en": "New: \"Check a document\" finds signs of forgery in visas, job offers and official letters. \"Check an offer\" now reads the text you paste. And a \"What's new\" page.",
+    "notes_ar": "جديد: \"افحص مستندا\" يكشف علامات التزوير في التأشيرات وعروض العمل والخطابات الرسمية. \"افحص عرضا\" يقرأ الآن النص الذي تلصقه. وصفحة \"ما الجديد\".",
+    "notes_ur": "نیا: \"دستاویز چیک کریں\" ویزا، نوکری کی پیشکش اور سرکاری خطوں میں جعلسازی کی نشانیاں تلاش کرتا ہے۔ \"پیشکش چیک کریں\" اب پیسٹ کیا گیا متن پڑھتا ہے۔ اور \"نیا کیا ہے\" صفحہ۔"
   },
   "contacts": [
     {
