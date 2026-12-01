@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "2.20.11",
-  "notes_en": "Clearer steps on the banking-call guard screen for letting SHAHID run during calls on Huawei phones.",
-  "notes_ar": "خطوات أوضح في شاشة حماية البنك لتشغيل شاهد أثناء المكالمات على هواتف هواوي.",
-  "notes_ur": "ہواوے فونز پر کالز کے دوران شاہد کو چلنے دینے کے لیے بینک کی حفاظت کی اسکرین پر واضح اقدامات۔"
+  "versionCode": 48,
+  "versionName": "2.21.0",
+  "notes_en": "Live version: test and diagnostic screens removed, and no call log is kept on your phone. Banking-call protection works as before.",
+  "notes_ar": "النسخة النهائية: أزيلت شاشات الاختبار والتشخيص، ولا يحفظ أي سجل للمكالمات على هاتفك. حماية البنك أثناء المكالمات تعمل كما هي.",
+  "notes_ur": "حتمی ورژن: ٹیسٹ اور تشخیصی اسکرینیں ہٹا دی گئیں، اور آپ کے فون پر کالز کا کوئی ریکارڈ نہیں رکھا جاتا۔ کال کے دوران بینک کی حفاظت پہلے کی طرح کام کرتی ہے۔"
 }
