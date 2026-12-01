@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "2.24.0",
-  "notes_en": "New: \"Check an offer\" for job offers and buying or selling online, and \"Prepare my police report\" in \"I've been scammed\".",
-  "notes_ar": "جديد: \"افحص عرضا\" لعروض العمل والبيع والشراء عبر الإنترنت، و\"جهز بلاغي للشرطة\" في \"تعرضت للاحتيال\".",
-  "notes_ur": "نیا: نوکری کی پیشکش اور آن لائن خرید و فروخت کے لیے \"پیشکش چیک کریں\"، اور \"میرے ساتھ دھوکہ ہوا\" میں \"پولیس رپورٹ تیار کریں\"۔"
+  "versionCode": 54,
+  "versionName": "2.25.0",
+  "notes_en": "New: \"Check a document\" finds signs of forgery in visas, job offers and official letters. \"Check an offer\" now reads the text you paste. And a \"What's new\" page.",
+  "notes_ar": "جديد: \"افحص مستندا\" يكشف علامات التزوير في التأشيرات وعروض العمل والخطابات الرسمية. \"افحص عرضا\" يقرأ الآن النص الذي تلصقه. وصفحة \"ما الجديد\".",
+  "notes_ur": "نیا: \"دستاویز چیک کریں\" ویزا، نوکری کی پیشکش اور سرکاری خطوں میں جعلسازی کی نشانیاں تلاش کرتا ہے۔ \"پیشکش چیک کریں\" اب پیسٹ کیا گیا متن پڑھتا ہے۔ اور \"نیا کیا ہے\" صفحہ۔"
 }
