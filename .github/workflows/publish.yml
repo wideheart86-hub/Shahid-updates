@@ -2,7 +2,7 @@ name: Publish signed SHAHID update
 on:
   push:
     branches: [main]
-    paths: ["numbers.txt", "websites.txt", "phrases.txt", "top.txt", "news.json", "apps.txt", "vault.json", "app/**", "scripts/**"]
+    paths: ["numbers.txt", "websites.txt", "phrases.txt", "top.txt", "news.json", "apps.txt", "bank_apps.txt", "firm_warnings.txt", "vault.json", "contacts.json", "app/**", "scripts/**"]
   schedule:
     - cron: "17 4 * * *"   # daily 08:17 UAE time: fetch the latest scam news
   workflow_dispatch:
@@ -21,6 +21,8 @@ jobs:
         run: python3 scripts/fetch_news.py || true
       - name: Fetch live scam websites from security feeds (never blocks publishing)
         run: python3 scripts/fetch_feeds.py || true
+      - name: Fetch UAE regulators' licensed firms and warnings (never blocks publishing)
+        run: python3 scripts/fetch_regulators.py || true
       - name: Build and sign pack.json
         env:
           SHAHID_SIGNING_KEY: ${{ secrets.SHAHID_SIGNING_KEY }}
@@ -29,5 +31,5 @@ jobs:
         run: |
           git config user.name "shahid-update-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pack.json pack.json.sig; for f in news.json feeds.json; do [ -f "$f" ] && git add "$f"; done
+          git add pack.json pack.json.sig; for f in news.json feeds.json regulators.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || { git commit -m "Signed update $(python3 -c 'import json;print(json.load(open("pack.json"))["version"])')"; git push; }
