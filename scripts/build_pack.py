@@ -81,6 +81,17 @@ def main():
     for x in regs.get("warnings", []):
         if 2 <= len(x.get("name", "")) <= 120 and ok_url(x.get("url", "")):
             firm_warnings.append({k: str(x.get(k, ""))[:160] for k in ("name", "reg", "category", "date", "url")})
+    # Companies licensed by the Capital Market Authority (former SCA): exported by hand monthly (import_cma_export.py)
+    cpath = os.path.join(ROOT, "cma_licensed.json")
+    if os.path.exists(cpath):
+        cma = json.load(open(cpath, encoding="utf-8"))
+        asof = cma.get("exported", "")
+        for x in cma.get("items", []):
+            name, code = x.get("name", "").strip(), x.get("code", "").strip()
+            if not (2 <= len(name) <= 160): continue
+            site = re.sub(r"^(https?://)?(www\.)?", "", x.get("website", "").strip().lower()).split("/")[0]
+            licensed.append({"name": name[:120], "reg": "CMA", "type": f"CMA licence {code}" + (f", since {x.get('year')}" if x.get("year") else "") + (f" (CMA list of {asof})" if asof else ""),
+                             "status": x.get("status", "")[:40], "ref": code[:40], "site": site[:120], "url": cma.get("source", "")})
     wpath = os.path.join(ROOT, "firm_warnings.txt")
     if os.path.exists(wpath):
         for i, raw in enumerate(open(wpath, encoding="utf-8"), 1):

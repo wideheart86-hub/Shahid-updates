@@ -1,0 +1,2400 @@
+{
+ "exported": "2026-12-01",
+ "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies.aspx",
+ "items": [
+  {
+   "code": "CP-0001315",
+   "name": "4T GLOBAL MARKETS FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "https://4tglobal.ae/",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001657",
+   "name": "9XMARKETS INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.9xmarkets.ae",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001161",
+   "name": "A P C FINANCE CONSULTANTS LLC",
+   "status": "Active",
+   "website": "www.apc-dubai.com",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000152",
+   "name": "ABSOLUTE RETURN INVESTMENT ADVISERS (ARIA) LIMITED (DUBAI BRANCH)",
+   "status": "Active",
+   "website": "www.ariaprivateclients.com",
+   "year": "2016"
+  },
+  {
+   "code": "CP-0001209",
+   "name": "Abu Dhabi Clear LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000041",
+   "name": "Abu Dhabi Commercial Bank",
+   "status": "Active",
+   "website": "www.adcb.com",
+   "year": "2010"
+  },
+  {
+   "code": "CP-0000260",
+   "name": "Abu Dhabi Depository LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000007",
+   "name": "ABU DHABI ISLAMIC BANK",
+   "status": "Active",
+   "website": "adib.com",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0000063",
+   "name": "Abu Dhabi Securities Exchange",
+   "status": "Active",
+   "website": "www.adx.ae",
+   "year": "2001"
+  },
+  {
+   "code": "CP-0001755",
+   "name": "ACCUINDEX MENA FINANCIAL SERVICES L.L.C S.O.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001956",
+   "name": "ACTIVTRADES FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "activtrades.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000138",
+   "name": "Acuma LLC",
+   "status": "Active",
+   "website": "www.acuma.ae",
+   "year": "2012"
+  },
+  {
+   "code": "CP-0001239",
+   "name": "AD Awqaf Investments - L.L.C - O.P.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000089",
+   "name": "ADCB Securities",
+   "status": "Active",
+   "website": "www.adcbsecurities.com",
+   "year": "2005"
+  },
+  {
+   "code": "CP-0000091",
+   "name": "ADIB Securities",
+   "status": "Active",
+   "website": "www.adibsecurities.ae",
+   "year": "2005"
+  },
+  {
+   "code": "CP-0000786",
+   "name": "ADS SECURITIES - L.L.C - S.P.C",
+   "status": "Active",
+   "website": "https://www.adss.com",
+   "year": "2021"
+  },
+  {
+   "code": "CP-0001108",
+   "name": "AETRAM FINSERV LLC",
+   "status": "Active",
+   "website": "Yet to be constucted",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000107",
+   "name": "AETRAM TRADES FZCO",
+   "status": "Active",
+   "website": "www.aetramtrades.ae",
+   "year": "2006"
+  },
+  {
+   "code": "CP-0001874",
+   "name": "AIONION FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000237",
+   "name": "AIX Financial Consultation LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2022"
+  },
+  {
+   "code": "CP-0000054",
+   "name": "AJMAN BANK P.J.S.C",
+   "status": "Active",
+   "website": "www.ajmanbank.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0000881",
+   "name": "AL AHLIA BAHRAIN",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000086",
+   "name": "AL ANSARI FINANCIAL BROKERAGE L.L.C.",
+   "status": "Active",
+   "website": "www.afsonline.ae",
+   "year": "2005"
+  },
+  {
+   "code": "CP-0002076",
+   "name": "Al Arabi Investment Group LLC",
+   "status": "Active",
+   "website": "www.ab-invest.net",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000087",
+   "name": "Al Dar Shares and Bonds",
+   "status": "Active",
+   "website": "www.aldarshares.com",
+   "year": "2005"
+  },
+  {
+   "code": "CP-0000057",
+   "name": "AL HILAL BANK",
+   "status": "Active",
+   "website": "",
+   "year": "2019"
+  },
+  {
+   "code": "CP-0000065",
+   "name": "Al Mal Capital PSC",
+   "status": "Active",
+   "website": "almalcapital.com",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0000169",
+   "name": "AL Ramz Capital",
+   "status": "Active",
+   "website": "www.alramz.ae",
+   "year": "2001"
+  },
+  {
+   "code": "CP-0000159",
+   "name": "Al Ramz Corporation Investment and Development P.J.S.C",
+   "status": "Active",
+   "website": "",
+   "year": "2016"
+  },
+  {
+   "code": "CP-0000083",
+   "name": "Al Sahel Shares Cente",
+   "status": "Active",
+   "website": "www.alsahelshare.com",
+   "year": "2004"
+  },
+  {
+   "code": "CP-0000075",
+   "name": "Al Wathbah Capital L.L.C",
+   "status": "Active",
+   "website": "www.alwathbah.ae",
+   "year": "2001"
+  },
+  {
+   "code": "CP-0000092",
+   "name": "Al-Brooge Securities",
+   "status": "Active",
+   "website": "www.brooge.ae",
+   "year": "2005"
+  },
+  {
+   "code": "CP-0000810",
+   "name": "ALFA FINANCIAL LLC",
+   "status": "Active",
+   "website": "https://www.alfafinancials.com/",
+   "year": "2021"
+  },
+  {
+   "code": "CP-0001457",
+   "name": "ALFRED IM FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0002001",
+   "name": "ALKARNAK FINANCIAL ADVISERS L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000080",
+   "name": "ALKHAZNA CAPITAL L.L.C",
+   "status": "Active",
+   "website": "https://alkhaznacapital.ae",
+   "year": "2001"
+  },
+  {
+   "code": "CP-0000133",
+   "name": "Allied Investment Partners PJ S C",
+   "status": "Active",
+   "website": "www.aipuae.com",
+   "year": "2015"
+  },
+  {
+   "code": "CP-0001532",
+   "name": "ALPER ADMINISTRATION OF FUNDS - L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0002010",
+   "name": "Alpin Capital Financial Services LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001277",
+   "name": "ALTUS IML FOR FINANCIAL CONSULTATION & FINANCIAL ANALYSIS CO. L.L.C",
+   "status": "Active",
+   "website": "www.altusinvestment.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001097",
+   "name": "AMANA MENA PROMOTIONAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000103",
+   "name": "Amwal Brokerage",
+   "status": "Active",
+   "website": "www.alamwal.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0001118",
+   "name": "Anax Capital Financial Markets L.L.C",
+   "status": "Active",
+   "website": "https://www.anaxcapital.ae/",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001836",
+   "name": "ANGEL SKY FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000033",
+   "name": "APEX FUND SERVICES LTD - ABU DHABI",
+   "status": "Active",
+   "website": "www.apexfundservices.com",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0001330",
+   "name": "APOLONIA CAPITAL FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000055",
+   "name": "ARAB BANK FOR INVESTMENT& FOREIGN TRADE",
+   "status": "Active",
+   "website": "www.almasraf.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0001628",
+   "name": "ARAB GLOBAL VIRTUAL ASSETS SERVICES – L.L.C - S.P.C",
+   "status": "Active",
+   "website": "www.arabglobal.ae",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0002046",
+   "name": "ARABIAN FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001178",
+   "name": "ARAKAR INVESTMENT MANAGEMENT L.L.C",
+   "status": "Active",
+   "website": "WWW.ARAKAR.COM",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000478",
+   "name": "Arqaam capital Limited",
+   "status": "Active",
+   "website": "www.arqaamcapital.com",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000023",
+   "name": "Arqaam Securities LLC",
+   "status": "Active",
+   "website": "www.arqaamcapital.com",
+   "year": "2006"
+  },
+  {
+   "code": "CP-0001440",
+   "name": "ARROW FINANCIALS L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001910",
+   "name": "Ascent Fund services LLC",
+   "status": "Active",
+   "website": "https://www.theascent-group.com/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000953",
+   "name": "ATFX MENA FINANCIAL SERVICES LLC",
+   "status": "Active",
+   "website": "www.atfxmena.com",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0001505",
+   "name": "ATRIANCE FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "WWW.Atriance.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001722",
+   "name": "AURENEX FINANCIAL SERVICE L.L.C",
+   "status": "Active",
+   "website": "http://www.aurenex.net/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001246",
+   "name": "AUS GLOBAL FINANCIAL SERVICES LLC",
+   "status": "Active",
+   "website": "AUSglobal.ae",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001746",
+   "name": "AXIORY MENA FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "https://axiorymena.me/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000941",
+   "name": "B D SWISS MENA FINANCIAL ADVISORS L.L.C",
+   "status": "Active",
+   "website": "https://lp4.bdswiss.com/bdswiss-ae/en/",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001753",
+   "name": "BAAZEX FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000251",
+   "name": "Bank of Sharjah",
+   "status": "Active",
+   "website": "www.bankofsharjah.com",
+   "year": "2022"
+  },
+  {
+   "code": "CP-0000756",
+   "name": "BANQUE MISR",
+   "status": "Active",
+   "website": "https://www.banquemisr.ae/",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000105",
+   "name": "BARJEEL GEOJIT FINANCIAL SERVICES LLC",
+   "status": "Active",
+   "website": "www.barjeel.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0001216",
+   "name": "BBCORP INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "Under Construction",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001664",
+   "name": "BCC Invest",
+   "status": "Active",
+   "website": "www.bcc-invest.kz",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001541",
+   "name": "Beemarkets Introduction to Financial Services L.L.C",
+   "status": "Active",
+   "website": "https://www.beemarkets.ae/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001998",
+   "name": "BHAARAT SKY FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000101",
+   "name": "BHM Capital Financial Services P.S.C",
+   "status": "Active",
+   "website": "https://www.bhmuae.ae/?gclid=EAIaIQobChMIqc3f1-Sb_AIVh49oCR28nweCEAAYASAAEgKslPD_BwE",
+   "year": "2006"
+  },
+  {
+   "code": "CP-0001151",
+   "name": "BIT CULTURE INTRODUCTION FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0002056",
+   "name": "Bitdelta Securities Financial Services L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001636",
+   "name": "BLUEBERRY FINANCIAL CONSULTATION L.L.C",
+   "status": "Active",
+   "website": "blueberryfinancial.ae",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001459",
+   "name": "BRISKGAINS ADMINISTRATIVE SERVICES OF INVESTMENT FUND L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001971",
+   "name": "BTC DANA FINANCIAL SERVICES L.L.C S.O.C",
+   "status": "Active",
+   "website": "btcdana.io",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001908",
+   "name": "BTS FXPRO SECURITIES & FINANCIAL PRODUCTS PROMOTION L.L.C",
+   "status": "Active",
+   "website": "www.btsfxpro.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001743",
+   "name": "BURSAPLUS FINANCIAL L.L.C S.O.C",
+   "status": "Active",
+   "website": "bursa-plus.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001580",
+   "name": "Bybit Virtual Asset Platform Operator",
+   "status": "Active",
+   "website": "www.bybit.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001454",
+   "name": "C G GLOBAL FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.cgfx.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001368",
+   "name": "CAPINTRO SECURITIES & FINANCIAL PRODUCTS PROMOTION L.L.C",
+   "status": "Active",
+   "website": "www.capintropartners.com",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000937",
+   "name": "CAPITAL COM MENA SECURITIES TRADING L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001848",
+   "name": "CAPITAL EDGE FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001891",
+   "name": "CAPITAL VAULT VIRTUAL SERVICES - L.L.C. - S.P.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000093",
+   "name": "CBD Financial Services",
+   "status": "Active",
+   "website": "www.cbd.ae/fs",
+   "year": "2005"
+  },
+  {
+   "code": "CP-0000038",
+   "name": "Century Financial Consultancy LLC",
+   "status": "Active",
+   "website": "www.century.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0000894",
+   "name": "CFI FINANCIAL MARKETS L.L.C",
+   "status": "Active",
+   "website": "https://cfifinancial.com/en/uae",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0001474",
+   "name": "CHOCOLATE FINANCE FOR MANAGING INVESTMENTS OF INVESTMENT FUNDS - L.L.C - S.P.C",
+   "status": "Active",
+   "website": "www.chocolatefinance.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000060",
+   "name": "CITIBANK N.A.",
+   "status": "Active",
+   "website": "http://www.citibank.com/uae/homepage/index.htm",
+   "year": "2010"
+  },
+  {
+   "code": "CP-0001991",
+   "name": "CM GLOBAL FINANCIAL L.L.C S.O.C",
+   "status": "Active",
+   "website": "cmtrading.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000805",
+   "name": "CMS FINANCIAL LLC",
+   "status": "Active",
+   "website": "www.cmsfinancial.ae",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0000046",
+   "name": "COMMERCIAL BANK OF DUBAI",
+   "status": "Active",
+   "website": "http://www.cbd.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0000193",
+   "name": "Continental Financial Services LLC",
+   "status": "Active",
+   "website": "https://cfsgroup.com/",
+   "year": "2015"
+  },
+  {
+   "code": "CP-0001669",
+   "name": "Converse Bank CJSC",
+   "status": "Active",
+   "website": "https://conversebank.am/hy/home",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001163",
+   "name": "CPT MENA FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "CPTMarkets.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0002114",
+   "name": "Credit Financial Invest for Financial Brokerage",
+   "status": "Active",
+   "website": "www.cfi.trade",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001748",
+   "name": "Cube Invest CJSC",
+   "status": "Active",
+   "website": "+374 11 800810",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001331",
+   "name": "CXM Securities LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001362",
+   "name": "D X G Financial Advisory and Introducing Brokers LLC",
+   "status": "Active",
+   "website": "Under Construction",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000037",
+   "name": "DAMAN INVESTMENTS P.S.C",
+   "status": "Active",
+   "website": "www.daman.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0001473",
+   "name": "DAMAN MARKETS FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "https://damanmarkets.com/",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000085",
+   "name": "DAMAN SECURITIES LLC",
+   "status": "Active",
+   "website": "www.damansecurities.ae",
+   "year": "2005"
+  },
+  {
+   "code": "CP-0001364",
+   "name": "Dax Capital Financial services Introduction L.L.C",
+   "status": "Active",
+   "website": "https://daxcapitalmarketing.com/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000218",
+   "name": "DBFS COMMODITIES DMCC",
+   "status": "Active",
+   "website": "https://www.dbfs.ae/",
+   "year": "2006"
+  },
+  {
+   "code": "CP-0001253",
+   "name": "DBINVEST FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.dbinvesting.ae",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001785",
+   "name": "DEFINITECOM FINANCIAL BROKERAGE SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.definite.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000999",
+   "name": "Deriv Capital Contracts & Currencies L.L.C",
+   "status": "Active",
+   "website": "https://deriv.com/ae",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000059",
+   "name": "Deutsche Securities and Services",
+   "status": "Active",
+   "website": "www.db.com",
+   "year": "2010"
+  },
+  {
+   "code": "CP-0001543",
+   "name": "DHAM REIT Management LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000775",
+   "name": "DIRECT TT FOR FINANCIAL CONSULTING L.L.C",
+   "status": "Active",
+   "website": "www.dttuae.com",
+   "year": "2022"
+  },
+  {
+   "code": "CP-0001928",
+   "name": "Dominion Financial Services L.L.C",
+   "status": "Active",
+   "website": "www.dominionmarkets.ae",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000010",
+   "name": "Dubai Central Securities Depository",
+   "status": "Active",
+   "website": "www.dubaicsd.ae",
+   "year": "2010"
+  },
+  {
+   "code": "CP-0000179",
+   "name": "Dubai Clear LLC",
+   "status": "Active",
+   "website": "www.dubaiclear.ae",
+   "year": "2020"
+  },
+  {
+   "code": "CP-0000004",
+   "name": "Dubai Commodities Clearing Corporation DMCC",
+   "status": "Active",
+   "website": "www.dccc.co.ae",
+   "year": "2020"
+  },
+  {
+   "code": "CP-0000064",
+   "name": "Dubai Financial Market (PJSC)",
+   "status": "Active",
+   "website": "",
+   "year": "2000"
+  },
+  {
+   "code": "CP-0001219",
+   "name": "Dubai Gold and Commodities Exchange",
+   "status": "Active",
+   "website": "",
+   "year": "2005"
+  },
+  {
+   "code": "CP-0002057",
+   "name": "Dubai Gold and Commodity Exchange",
+   "status": "Active",
+   "website": "",
+   "year": "2005"
+  },
+  {
+   "code": "CP-0000042",
+   "name": "DUBAI ISLAMIC BANK",
+   "status": "Active",
+   "website": "dib.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0000808",
+   "name": "Eastern Trust LLC",
+   "status": "Active",
+   "website": "www.easterntrustllc.com",
+   "year": "2021"
+  },
+  {
+   "code": "CP-0001382",
+   "name": "EC MARKETS SECURITIES & FINANCIAL PROMOTION L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000084",
+   "name": "EFG Hermes UAE",
+   "status": "Active",
+   "website": "www.efghermes.com",
+   "year": "2004"
+  },
+  {
+   "code": "CP-0002185",
+   "name": "EFG Hermes International Securities Brokerage",
+   "status": "Active",
+   "website": "www.efgholding.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001780",
+   "name": "EIGHTCAP GLOBAL FINANCIAL MARKETS MENA L.L.C",
+   "status": "Active",
+   "website": "WWW.Eightcap.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000094",
+   "name": "Electronic Stock Brokerage Company",
+   "status": "Active",
+   "website": "www.e-stock.ae",
+   "year": "2009"
+  },
+  {
+   "code": "CP-0001466",
+   "name": "ELEVATE FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001782",
+   "name": "ELISH FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001022",
+   "name": "emirates coin investment",
+   "status": "Active",
+   "website": "www.emcoin.com",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000048",
+   "name": "EMIRATES INVESTMENT BANK",
+   "status": "Active",
+   "website": "http://www.eibank.com",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0000049",
+   "name": "EMIRATES ISLAMIC BANK",
+   "status": "Active",
+   "website": "http://www.emiratesislamicbank.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0000121",
+   "name": "EMIRATES NBD BANK PJSC",
+   "status": "Active",
+   "website": "www.emiratesnbd.com",
+   "year": "2017"
+  },
+  {
+   "code": "CP-0000035",
+   "name": "EMIRATES NBD CAPITAL LLC",
+   "status": "Active",
+   "website": "www.emiratesnbd.com",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0000073",
+   "name": "Emirates NBD Securities L.L.C",
+   "status": "Active",
+   "website": "www.emiratesnbdsecurities.com",
+   "year": "2010"
+  },
+  {
+   "code": "CP-0001503",
+   "name": "EMPIRE MARKETS FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "FXEM.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000791",
+   "name": "Equiti Securities Currencies Brokers LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2022"
+  },
+  {
+   "code": "CP-0000068",
+   "name": "ETIHAD CAPITAL P.J.S.C",
+   "status": "Active",
+   "website": "www.etihadcapital.com",
+   "year": "2017"
+  },
+  {
+   "code": "CP-0001094",
+   "name": "Eureeca Securities LLC",
+   "status": "Active",
+   "website": "www.eureeca.com",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001214",
+   "name": "EXINITY GLOBAL FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001100",
+   "name": "EXNESS MENA FINANCIAL BROKERS L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000072",
+   "name": "FAB Securities",
+   "status": "Active",
+   "website": "www.securitiesfab.com",
+   "year": "2001"
+  },
+  {
+   "code": "CP-0001615",
+   "name": "FASTONE GLOBAL MARKETS L.L.C",
+   "status": "Active",
+   "website": "fastone.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000070",
+   "name": "FH capital PJS",
+   "status": "Active",
+   "website": "www.fhcapital.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0001661",
+   "name": "Finalto Financial Services MENA LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000050",
+   "name": "FINANCE HOUSE - PSC",
+   "status": "Active",
+   "website": "http://www.fh.ae",
+   "year": "2010"
+  },
+  {
+   "code": "CP-0000088",
+   "name": "Finance House Securities",
+   "status": "Active",
+   "website": "www.fhs.ae",
+   "year": "2005"
+  },
+  {
+   "code": "CP-0001560",
+   "name": "FINDAVIS FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001146",
+   "name": "Finvasia Capital Introduction To Financial Services L.L.C",
+   "status": "Active",
+   "website": "www.finvasia.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001865",
+   "name": "First Abu Dhabi Asset Management - L.L.C- S.P.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000044",
+   "name": "FIRST ABU DHABI BANK",
+   "status": "Active",
+   "website": "http://www.bankfab.com",
+   "year": "2010"
+  },
+  {
+   "code": "CP-0000235",
+   "name": "Fitch Ratings Ltd",
+   "status": "Active",
+   "website": "www.fitchratings.com",
+   "year": "2021"
+  },
+  {
+   "code": "CP-0000008",
+   "name": "Forefront Capital Financial Advisors L.L.C",
+   "status": "Active",
+   "website": "https://4front.capital/",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0001858",
+   "name": "FORTUNE WEALTH ADVISORS L.L.C S.O.C",
+   "status": "Active",
+   "website": "fortunewealth.ae",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001751",
+   "name": "FP MARKETS MENA SECURITIES L.L.C S.O.C",
+   "status": "Active",
+   "website": "WWW.FPMarkets.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0002040",
+   "name": "FP TRADING SECURITIES L.L.C",
+   "status": "Active",
+   "website": "www.fptrading.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001634",
+   "name": "FRANKLIN TEMPLETON FOR MANAGING INVESTMENTS OF INVESTMENT FUNDS M E - L.L.C - S.P.C",
+   "status": "Active",
+   "website": "https://www.franklintempleton.com/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000969",
+   "name": "FUNDAMENT CAPITAL INVESTMENT MANAGEMENT L.L.C",
+   "status": "Active",
+   "website": "www.fundamentcapital.ae",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0001264",
+   "name": "GEM INTRODUCING FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000238",
+   "name": "GII INVESTMENT MANAGEMENT - SOLE PROPRIETORSHIP PJSC",
+   "status": "Active",
+   "website": "",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0001747",
+   "name": "GIV TRADE FINANCIAL SERVICES L.L.C S.O.C",
+   "status": "Active",
+   "website": "givtrade.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000965",
+   "name": "Global Financial Securities",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001926",
+   "name": "GMBB Global Financial Services L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001120",
+   "name": "GODO INTRODUCTION FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.godo.ae",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0002037",
+   "name": "GODO SECURITIES L.L.C.",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000823",
+   "name": "GOLDMINE INTRODUCTION SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0000158",
+   "name": "GREENSTONE EQUITY PARTNERS FINANCIAL PRODUCTS PROMOTION L.L.C.",
+   "status": "Active",
+   "website": "www.gsequity.com",
+   "year": "2019"
+  },
+  {
+   "code": "CP-0001498",
+   "name": "GROWTH CAPITAL CONNECT FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001204",
+   "name": "GTCFX Securities Brokers LLC",
+   "status": "Active",
+   "website": "https://www.gtcfx.com/en-ae",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001046",
+   "name": "GULF EQUITY CAPITAL INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000151",
+   "name": "Gulf Islamic Investments L.L.C",
+   "status": "Active",
+   "website": "www.giiadvisory.com",
+   "year": "2016"
+  },
+  {
+   "code": "CP-0000145",
+   "name": "GWM Financial Planning Limited",
+   "status": "Active",
+   "website": "www.gurdianwealthmanagement.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000181",
+   "name": "Habib Bank AG Zurich",
+   "status": "Active",
+   "website": "www.habibbank.com",
+   "year": "2019"
+  },
+  {
+   "code": "CP-0000575",
+   "name": "Habib Bank Limited - UAE",
+   "status": "Active",
+   "website": "https://www.hbl.com/",
+   "year": "2022"
+  },
+  {
+   "code": "CP-0001544",
+   "name": "HANTEC CAPITAL FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001512",
+   "name": "Hattword financial consultancies LLC",
+   "status": "Active",
+   "website": "www.hattword.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000914",
+   "name": "HEDGE AND SACHS FINANCIAL CONSULTATIONS L.L.C",
+   "status": "Active",
+   "website": "www.hedgeandsachs.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001730",
+   "name": "HF MENA FINANCIAL PROMOTION SERVICES L.L.C",
+   "status": "Active",
+   "website": "https://www.hfm-mena.com/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001568",
+   "name": "HONOR FINANCIAL CONSULTANCY L.L.C.",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000036",
+   "name": "HOXTON FINANCIAL CONSULTANTS L.L.C",
+   "status": "Active",
+   "website": "www.hoxtonfinancial.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0000061",
+   "name": "HSBC Bank Middle East Limited",
+   "status": "Active",
+   "website": "www.hsbc.ae",
+   "year": "2010"
+  },
+  {
+   "code": "CP-0001625",
+   "name": "HSBC Investment Funds (Luxembourg) S.A - Dubai Branch",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000104",
+   "name": "HSBC Middle East Securities",
+   "status": "Active",
+   "website": "NA",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0001759",
+   "name": "HYCM FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0002078",
+   "name": "IBNX Financial Services L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0002049",
+   "name": "IC TRADING SECURITIES L.L.C",
+   "status": "Active",
+   "website": "ICTrading.AE",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001588",
+   "name": "ICEBERG PORTFOLIO MANAGEMENT L.L.C",
+   "status": "Active",
+   "website": "ib-pm.net",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001556",
+   "name": "ICM Mena Securities and Financial Products Promotion L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000188",
+   "name": "INDIGO FINANCIAL ANALYSIS & CONSULTANCY LLC",
+   "status": "Active",
+   "website": "www.indigosca.com",
+   "year": "2015"
+  },
+  {
+   "code": "CP-0002002",
+   "name": "INFINITY WEALTH FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001749",
+   "name": "INFINOX FINANCIAL CONSULTANTS L.L.C S.O.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001311",
+   "name": "INGOT FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000082",
+   "name": "International Securities L.L.C",
+   "status": "Active",
+   "website": "www.intlsecurities.ae",
+   "year": "2004"
+  },
+  {
+   "code": "CP-0001929",
+   "name": "IUX MENA FINANCIAL CONSULTATION L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001526",
+   "name": "Jabal Asset Management",
+   "status": "Active",
+   "website": "Jabal.om",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001742",
+   "name": "JMI BROKERS INTRODUCING FINANCIAL SERVICES - L.L.C - S.P.C",
+   "status": "Active",
+   "website": "jmibrokers.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0002165",
+   "name": "JSC Teniz Capital Investment Banking",
+   "status": "Active",
+   "website": "https://tenizcap.kz",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001051",
+   "name": "KAMA CAPITAL SECURITIES BROKER L.L.C",
+   "status": "Active",
+   "website": "https://kamacapital.ae/",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001978",
+   "name": "Karmal Brokerage",
+   "status": "Active",
+   "website": "https://isx-karmal.com/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001255",
+   "name": "KIRA FINANCIAL BROKERS LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001268",
+   "name": "KOTAK MAHINDRA (INTERNATIONAL) LIMITED",
+   "status": "Active",
+   "website": "https://www.kotak.com/en/investor-relations/governance/subsidiaries.html",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001870",
+   "name": "KUDO FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "kudotrade.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001994",
+   "name": "L M G FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0002214",
+   "name": "Landmark Capital CJSC",
+   "status": "Active",
+   "website": "https://www.landmarkcapital.am/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000933",
+   "name": "Laval Securities BV",
+   "status": "Active",
+   "website": "",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0001924",
+   "name": "LEGACY PRIVATE ADVISORY L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001155",
+   "name": "LEGACY PROFS FINANCIAL ADVISORS LLC",
+   "status": "Active",
+   "website": "https://legacycapitalfa.com/",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001614",
+   "name": "LIRUNEX FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "Lirunex.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000214",
+   "name": "Lunate Capital LLC",
+   "status": "Active",
+   "website": "www.Lunate.com",
+   "year": "2019"
+  },
+  {
+   "code": "CP-0001516",
+   "name": "LUX ACTUARIES FINANCIAL CONSULTING L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000019",
+   "name": "Mada Capital Investment Management",
+   "status": "Active",
+   "website": "www.madacapitalfs.com",
+   "year": "2020"
+  },
+  {
+   "code": "CP-0000020",
+   "name": "MAREX CAPITAL (AD) LIMITED",
+   "status": "Active",
+   "website": "www.marex.com",
+   "year": "2021"
+  },
+  {
+   "code": "CP-0000150",
+   "name": "MARKET MAKER ADVISORS FINANCIAL ADVISORS LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2016"
+  },
+  {
+   "code": "CP-0001952",
+   "name": "MARKETBEAT INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.marketbeatmarketing.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000079",
+   "name": "Mashreq Securities",
+   "status": "Active",
+   "website": "www.masherqsecurities.com",
+   "year": "2001"
+  },
+  {
+   "code": "CP-0000120",
+   "name": "MASHREQBANK PSC",
+   "status": "Active",
+   "website": "www.mashreqbank.com",
+   "year": "2006"
+  },
+  {
+   "code": "CP-0001256",
+   "name": "MB MARKETS FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.mexbridge.ae",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001723",
+   "name": "MENA CAPITAL FINANCIAL MARKETS L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000097",
+   "name": "Mena Corp Financial Services",
+   "status": "Active",
+   "website": "www.menacorpfinance.com",
+   "year": "2006"
+  },
+  {
+   "code": "CP-0001826",
+   "name": "MERCATO BROKERS FINANCIAL SERVICES L.L.C S.O.C",
+   "status": "Active",
+   "website": "mercatobrokers.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001427",
+   "name": "METAWORLD ADVISORY L.L.C",
+   "status": "Active",
+   "website": "https://www.metaworldcbc.com/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001686",
+   "name": "Meta-X Markets",
+   "status": "Active",
+   "website": "www.mxm.am",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000816",
+   "name": "MEX GLOBAL FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.Mex.ae",
+   "year": "2022"
+  },
+  {
+   "code": "CP-0001446",
+   "name": "MFA FUND MANAGEMENT L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001072",
+   "name": "MH Markets Financial Services LLC",
+   "status": "Active",
+   "website": "https://www.mhmarketsfs.com/",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0001668",
+   "name": "MITRADE FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "https://www.mitrade.com/en",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000137",
+   "name": "Mondial Dubai LLC",
+   "status": "Active",
+   "website": "www.mondialdubai.com",
+   "year": "2012"
+  },
+  {
+   "code": "CP-0001698",
+   "name": "MONETA GLOBAL FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "https://www.monetamarkets.ae/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0002005",
+   "name": "MONEYPLANT FX FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0002065",
+   "name": "Morgan Stanley & Co International Plc",
+   "status": "Active",
+   "website": "https://www.morganstanley.com/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000917",
+   "name": "NAQDI SECURITIES CURRENCIES BROKERS L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0000052",
+   "name": "NATIONAL BANK OF FUJAIRAH",
+   "status": "Active",
+   "website": "http://www.nbf.ae",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000051",
+   "name": "NATIONAL BANK OF RAS AL-KHAIMAH",
+   "status": "Active",
+   "website": "http://www.rakbank.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0000302",
+   "name": "NATIONAL BANK OF UMM AL QAIWAIN",
+   "status": "Active",
+   "website": "http://www.nbq.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000034",
+   "name": "NATIONAL BONDS CORPORATION SOLE PROPRIETORSHIP P.S.C",
+   "status": "Active",
+   "website": "www.nationalbonds.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0000161",
+   "name": "NATIONAL RESOURCES FOR FINANCIAL CONSULTING L.L.C",
+   "status": "Active",
+   "website": "www.nr-investments.com",
+   "year": "2015"
+  },
+  {
+   "code": "CP-0001783",
+   "name": "NAVIRA FINANCIAL MARKET L.L.C",
+   "status": "Active",
+   "website": "https://naviramarkets.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000803",
+   "name": "NCM FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "https://www.ncmfinancials.com/",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0000148",
+   "name": "NEBA Private Clients Financial Advisors LLC",
+   "status": "Active",
+   "website": "https://www.nebaprivateclients.com/",
+   "year": "2016"
+  },
+  {
+   "code": "CP-0001589",
+   "name": "Neex Securities LLC",
+   "status": "Active",
+   "website": "www.neexae.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001376",
+   "name": "Neomarkets Mena For Financial Consultation & Financial Analysis",
+   "status": "Active",
+   "website": "www. Neomarkets.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001224",
+   "name": "NEOVISION INVESTMENT FUND MANAGEMENT - L.L.C",
+   "status": "Active",
+   "website": "https://neovision-wealth.com/",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001672",
+   "name": "NEXTGEN CAPITAL ADVISORS L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000005",
+   "name": "Nexus Financial Advisers LLC",
+   "status": "Active",
+   "website": "www.nexusfinancialadvisers.com",
+   "year": "2019"
+  },
+  {
+   "code": "CP-0001361",
+   "name": "Nobles Capital Advisors and Introducing Brokers LLC",
+   "status": "Active",
+   "website": "Nobles Capital",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000147",
+   "name": "NOOR CAPITAL PJSC",
+   "status": "Active",
+   "website": "www.noorcapital.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0001724",
+   "name": "NORD PRIME FINANCIAL SERVICES L.L.C S.O.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001834",
+   "name": "OCEANE GLOBAL FOR MARKET MAKING - L.L.C-S.P.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001618",
+   "name": "OEXN INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001786",
+   "name": "OPO FINANCIAL L.L.C S.O.C",
+   "status": "Active",
+   "website": "www.opo.ae",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000717",
+   "name": "Orient Financial Brokers LLC",
+   "status": "Active",
+   "website": "www.orientfinance.com",
+   "year": "2021"
+  },
+  {
+   "code": "CP-0001829",
+   "name": "OW MARKETS FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "OW.AE",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001424",
+   "name": "PEPPERSTONE FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.pepperstone.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000114",
+   "name": "PHILLIP FUTURES DMCC",
+   "status": "Active",
+   "website": "www.phillipdmcc.ae",
+   "year": "2006"
+  },
+  {
+   "code": "CP-0000090",
+   "name": "Pioneers Waseet Securities",
+   "status": "Active",
+   "website": "www.pioneersuae.com",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0001317",
+   "name": "Plus500Gulf Securities L.L.C",
+   "status": "Active",
+   "website": "https://www.plus500.com/en-ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001884",
+   "name": "PRIMA GLOBAL FINANCIALS L.L.C",
+   "status": "Active",
+   "website": "prima-capital.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001872",
+   "name": "PRIME X CAPITAL FINANCIAL PRODUCTS PROMOTION L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001633",
+   "name": "PU Prime Financial Services LLC",
+   "status": "Active",
+   "website": "www.puprime.ae",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000272",
+   "name": "Q MARKET MAKER LLC",
+   "status": "Active",
+   "website": "www.qmm.ae",
+   "year": "2020"
+  },
+  {
+   "code": "CP-0001886",
+   "name": "RA PRIME CAPITAL FINANCIALS L.L.C",
+   "status": "Active",
+   "website": "raprime.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001976",
+   "name": "Rabee Securities PJSC",
+   "status": "Active",
+   "website": "www.rs.iq",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001638",
+   "name": "REGAL FALCON INVESTMENT MANAGEMENT",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001868",
+   "name": "RIYADEX FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001170",
+   "name": "ROBOMARKETS FINANCIAL BROKERAGE L.L.C",
+   "status": "Active",
+   "website": "NA",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000039",
+   "name": "ROYAL CAPITAL - P.S.C - O.P.C",
+   "status": "Active",
+   "website": "www.royalcapital.ae",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0001585",
+   "name": "Royal Citadel Introduction To Financial Services LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001594",
+   "name": "Ruya Community Islamic Bank LLC",
+   "status": "Active",
+   "website": "https://ruyabank.ae/",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001898",
+   "name": "S R F X FINANCIAL CONSULTATION L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001833",
+   "name": "Safari Asia Limited",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001194",
+   "name": "SANABIL INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "http://sanabilcapital.ae/",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001499",
+   "name": "SCOPE MARKETS PRIME FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001513",
+   "name": "SEVENYX FINANCIAL ADVISORY AND INTRODUCING SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.Sevenyx.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001697",
+   "name": "SFC Financial Services L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000303",
+   "name": "SHARJAH ISLAMIC BANK",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000098",
+   "name": "Sharjah Islamic Securities LLC SP",
+   "status": "Active",
+   "website": "www.sifs.ae",
+   "year": "2006"
+  },
+  {
+   "code": "CP-0000156",
+   "name": "SHUAA CAPITAL PSC",
+   "status": "Active",
+   "website": "www.shuaa.com",
+   "year": "2014"
+  },
+  {
+   "code": "CP-0000027",
+   "name": "SICO Invest L.L.C",
+   "status": "Active",
+   "website": "www.sicouae.com",
+   "year": "2002"
+  },
+  {
+   "code": "CP-0000581",
+   "name": "SILWANA BROKERAGE IN COMMODITIES LISTED IN LOCAL MARKETS L.L.C",
+   "status": "Active",
+   "website": "Under Construction",
+   "year": "2021"
+  },
+  {
+   "code": "CP-0002097",
+   "name": "Sirius Capital Close Joint Stock Company",
+   "status": "Active",
+   "website": "www.siriuscapital.am",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001492",
+   "name": "SKY BRIDGE INTRODUCTION FINANCIAL SERVICES LLC",
+   "status": "Active",
+   "website": "www.skybridgeadvisory.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001372",
+   "name": "Sky Links Capital L.L.C",
+   "status": "Active",
+   "website": "https://skylinkscapitalllc.ae/",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000195",
+   "name": "Skybound Wealth Management Limited",
+   "status": "Active",
+   "website": "https://www.skyboundwealth.com/",
+   "year": "2014"
+  },
+  {
+   "code": "CP-0001579",
+   "name": "SKYRISS FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001921",
+   "name": "Smart Securities Financial Services L.L.C",
+   "status": "Active",
+   "website": "http://smartsec.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000799",
+   "name": "Smart Wings Introduction Services L.L.C",
+   "status": "Active",
+   "website": "https://smartwings.ae/",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0001244",
+   "name": "SOLAND FINANCE CONSULTANCY L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001210",
+   "name": "Spectra Global Financial Markets LLC",
+   "status": "Active",
+   "website": "Under the Construction",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001539",
+   "name": "SQIF Capital Joint-Stock Company",
+   "status": "Active",
+   "website": "https://sqif.kz",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000062",
+   "name": "Standard Chartered Bank",
+   "status": "Active",
+   "website": "www.standardchartered.com",
+   "year": "2011"
+  },
+  {
+   "code": "CP-0001206",
+   "name": "STARTRADER GLOBAL Financial Consultation & Financial Analysis",
+   "status": "Active",
+   "website": "www.startrader.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000804",
+   "name": "STERLING FINANCIAL SERVICES LLC",
+   "status": "Active",
+   "website": "WWW.SFBME.COM",
+   "year": "2021"
+  },
+  {
+   "code": "CP-0001298",
+   "name": "STHIRIX FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "https://sthirix.ae/",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001280",
+   "name": "STONEFORT SECURITIES LLC",
+   "status": "Active",
+   "website": "https://stonefort.ae/",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001000",
+   "name": "STONEX FINANCIAL LTD - DUBAI BRANCH",
+   "status": "Active",
+   "website": "https://www.gaincapital.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0002009",
+   "name": "SUKOON WORKPLACE SAVINGS SOLUTIONS FUND ADMINISTRATOR L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001352",
+   "name": "TATHMEER CROWDFUNDING LLC",
+   "status": "Active",
+   "website": "https://tathmeer.io/",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000998",
+   "name": "TATTVAM CAPITAL SECURITIES L.L.C",
+   "status": "Active",
+   "website": "www.tattvammarkets.ae",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001245",
+   "name": "Taurex Financial Services LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001251",
+   "name": "Taurex Financial Services LLC",
+   "status": "Active",
+   "website": "www.taurexmena.com",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000176",
+   "name": "The Saudi National Bank",
+   "status": "Active",
+   "website": "https//uae.alahli.com",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0001789",
+   "name": "Thndr Financial Ltd.",
+   "status": "Active",
+   "website": "www.thndr.app",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000143",
+   "name": "Titan Wealth Financial Consultation and Financial Analysis LLC",
+   "status": "Active",
+   "website": "https://titanwealth.ae/",
+   "year": "2013"
+  },
+  {
+   "code": "CP-0001407",
+   "name": "TRADE EVERY DAY FINANCIAL ADVISORS L.L.C",
+   "status": "Active",
+   "website": "Under Construction",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001436",
+   "name": "TRADEHILLS FINANCIAL CONSULTANCY SERVICES LLC",
+   "status": "Active",
+   "website": "https://trade-hills.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000880",
+   "name": "TRADELINE SECURITIES W.L.L",
+   "status": "Active",
+   "website": "www.tradelinesecurities.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001647",
+   "name": "TRADEQUOMARKETS FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.tradequo.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000766",
+   "name": "Traders Hub Capital Markets",
+   "status": "Active",
+   "website": "https://tradershub.ae/",
+   "year": "2022"
+  },
+  {
+   "code": "CP-0000757",
+   "name": "TRADEVIEW FINANCIAL ADVISORS L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001972",
+   "name": "TRADEWILL FINANCIAL SERVICES L.L.C S.O.C",
+   "status": "Active",
+   "website": "tradewill.io",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001117",
+   "name": "Traze Securities L.L.C",
+   "status": "Active",
+   "website": "www.traze.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001673",
+   "name": "TRUST CAPITAL INTRODUCTION TO FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001731",
+   "name": "Turaco Fund Administration - L.L.C - S.P.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0002204",
+   "name": "Ubhar Capital SAOC",
+   "status": "Active",
+   "website": "https://u-capital.net/",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000058",
+   "name": "UBL Bank",
+   "status": "Active",
+   "website": "www.ubldirect.com",
+   "year": "2018"
+  },
+  {
+   "code": "CP-0002206",
+   "name": "UBS AG London Branch",
+   "status": "Active",
+   "website": "www.UBS.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001857",
+   "name": "UEXO GLOBAL MARKETS L.L.C",
+   "status": "Active",
+   "website": "uexo.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0002101",
+   "name": "United Financial Investments",
+   "status": "Active",
+   "website": "www.ufico.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001642",
+   "name": "UPFOREX FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.upforexfinancialservices.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001597",
+   "name": "VAHA MENA FINANCIAL SERVICES L.L.C S.O.C",
+   "status": "Active",
+   "website": "arfx.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001715",
+   "name": "VANTAGE GLOBAL FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000666",
+   "name": "VANTAGE MARKETS FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "https://www.vantagemarkets.com/",
+   "year": "2005"
+  },
+  {
+   "code": "CP-0001467",
+   "name": "VARD FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001685",
+   "name": "VCG Securities Financial Consultation LLC",
+   "status": "Active",
+   "website": "www.vcgsecurities.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001444",
+   "name": "VICTORY LINE INTRODUCTION FINANCIAL SERVICES LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000012",
+   "name": "Vitta Financial Analysis And Consultancy LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001037",
+   "name": "VPFX FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "vpfxmena.com",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001215",
+   "name": "VT Markets (PTY) Ltd-Dubai Branch",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001951",
+   "name": "VTINDEX FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001001",
+   "name": "W H G CAPITAL INVESTMENT MANAGEMENT L.L.C",
+   "status": "Active",
+   "website": "www.whg-cap.com",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001172",
+   "name": "WAFRA GULF F X CURRENCIES BROKERS L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000066",
+   "name": "WAHA INVESTMENT P.J.S.C",
+   "status": "Active",
+   "website": "www.wahacapital.ae",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0001390",
+   "name": "WAYSTONE ME MANAGING INVESTMENTS OF INVESTMENT FUNDS L.L.C",
+   "status": "Active",
+   "website": "https://www.waystone.com/",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001307",
+   "name": "WEALTH PROSPERITY FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001970",
+   "name": "WHITE CRESCENT CALL CENTER L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001502",
+   "name": "WHITE STONE FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.wsfs.ae",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0000719",
+   "name": "WIO SECURITIES LLC",
+   "status": "Active",
+   "website": "https://wioinvest.io/",
+   "year": "2023"
+  },
+  {
+   "code": "CP-0001761",
+   "name": "WISUNO MENA FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0000099",
+   "name": "World Investments P.S.C",
+   "status": "Active",
+   "website": "worldinvestments.ae",
+   "year": "2006"
+  },
+  {
+   "code": "CP-0000752",
+   "name": "X Cube LLC",
+   "status": "Active",
+   "website": "www.xcube.ae",
+   "year": "2021"
+  },
+  {
+   "code": "CP-0002014",
+   "name": "X GLOBAL FINANCIAL SERVICES LLC",
+   "status": "Active",
+   "website": "xglobalmarkets.com",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001937",
+   "name": "XCHIEF FINANCIAL SERVICES L.L.C S.O.C",
+   "status": "Active",
+   "website": "xchief.ae",
+   "year": "2026"
+  },
+  {
+   "code": "CP-0001487",
+   "name": "XM FINANCIAL PRODUCTS PROMOTION L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001567",
+   "name": "XS COM FINANCIAL CONSULTATION L.L.C",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001283",
+   "name": "XTB FINANCIAL SERVICES L.L.C",
+   "status": "Active",
+   "website": "www.xtb.com",
+   "year": "2024"
+  },
+  {
+   "code": "CP-0000297",
+   "name": "ZAND BANK P.J.S.C.",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  },
+  {
+   "code": "CP-0001653",
+   "name": "ZitaPlus Financial Services LLC",
+   "status": "Active",
+   "website": "",
+   "year": "2025"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "2.23.0",
-  "notes_en": "New: \"Is this company licensed?\" Check an investment or crypto company against UAE regulators' lists before you invest.",
-  "notes_ar": "جديد: \"هل هذه الشركة مرخصة؟\" تحقق من شركة استثمار أو عملات رقمية في قوائم الجهات الرقابية في الإمارات قبل أن تستثمر.",
-  "notes_ur": "نیا: \"کیا یہ کمپنی لائسنس یافتہ ہے؟\" سرمایہ کاری سے پہلے کسی سرمایہ کاری یا کرپٹو کمپنی کو متحدہ عرب امارات کے ریگولیٹرز کی فہرستوں میں چیک کریں۔"
+  "versionCode": 51,
+  "versionName": "2.23.1",
+  "notes_en": "Company check: 342 companies licensed by the Capital Market Authority added, \"Did you mean…?\" for typing slips, and a clear note that \"not found\" does not mean safe.",
+  "notes_ar": "فحص الشركات: أضيفت 342 شركة مرخصة من هيئة سوق رأس المال، واقتراح \"هل تقصد…؟\" عند الخطأ في الكتابة، وتنبيه واضح أن \"غير موجودة\" لا تعني أنها آمنة.",
+  "notes_ur": "کمپنی چیک: کیپیٹل مارکیٹ اتھارٹی سے لائسنس یافتہ 342 کمپنیاں شامل، ٹائپنگ کی غلطی پر \"کیا آپ کا مطلب ہے…؟\"، اور واضح نوٹ کہ \"نہیں ملی\" کا مطلب محفوظ نہیں۔"
 }
