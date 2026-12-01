@@ -44,7 +44,7 @@ def main():
         if len(v) < 4: errors.append(f"phrases.txt:{i}: phrase too short"); continue
         phrase_list.append({"text": v, "source": s})
     VAULT_IDS = {"fines", "delivery", "bank", "gov", "job", "invest", "family", "prize", "rent", "games", "drugs",
-                 "links", "otp", "spoof", "remote", "qr", "social", "voiceclone", "complaint", "visa"}
+                 "links", "otp", "spoof", "remote", "qr", "social", "voiceclone", "complaint", "visa", "taskjob"}
     top_rows, e = read("top.txt"); errors += e
     top = []
     for i, v, s in top_rows:
@@ -62,6 +62,14 @@ def main():
         if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z0-9_]+)+", v): errors.append(f"apps.txt:{i}: not an Android package name: {v}"); continue
         if v.startswith(("com.android.", "com.google.android.", "ae.shahid.")): errors.append(f"apps.txt:{i}: system or SHAHID app cannot be listed: {v}"); continue
         bad_apps.append({"package": v, "source": s})
+    bank_rows, e = read("bank_apps.txt"); errors += e
+    bank_apps = []
+    for i, v, s in bank_rows:
+        pkg, _, sha = v.partition("@")
+        pkg, sha = pkg.strip(), sha.strip().replace(":", "").lower()
+        if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z0-9_]+)+", pkg): errors.append(f"bank_apps.txt:{i}: not an Android package name: {pkg}"); continue
+        if sha and not re.fullmatch(r"[0-9a-f]{64}", sha): errors.append(f"bank_apps.txt:{i}: certificate must be a SHA-256 (64 hex characters)"); continue
+        bank_apps.append({"package": pkg, "sha256": sha, "source": s})
     vault = []
     vpath = os.path.join(ROOT, "vault.json")
     if os.path.exists(vpath):
@@ -100,7 +108,7 @@ def main():
 
     pack_path = os.path.join(ROOT, "pack.json")
     old = json.load(open(pack_path, encoding="utf-8")) if os.path.exists(pack_path) else {"version": 0}
-    body = {"blocked_domains": blocked_domains, "phrases": phrase_list, "blocked_numbers": blocked_numbers, "top": top, "news": news, "bad_apps": bad_apps, "vault": vault, "app": app, "contacts": contacts}
+    body = {"blocked_domains": blocked_domains, "phrases": phrase_list, "blocked_numbers": blocked_numbers, "top": top, "news": news, "bad_apps": bad_apps, "bank_apps": bank_apps, "vault": vault, "app": app, "contacts": contacts}
     same = all(old.get(k) == v for k, v in body.items())
     if same and os.path.exists(pack_path + ".sig"):
         print("No changes; version stays", old.get("version")); return

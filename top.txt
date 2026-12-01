@@ -5,4 +5,4 @@ fines | Dubai Police and RTA warnings about fake fine messages
 delivery | Resecurity and Emirates Post warnings (Smishing Triad)
 bank | UAE Central Bank and banks' warnings about calls asking for codes
 gov | Dubai Police warning: fake UAE PASS / ICP / "Dubai Crisis Management"
-job | Fake task-based jobs on WhatsApp and Telegram
+taskjob | Fake "task" jobs in Telegram groups (Amazon, TikTok, hotel reviews), reported by SHAHID users (Dec 2026)

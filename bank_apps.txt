@@ -1,0 +1,6 @@
+# SHAHID official bank and payment apps that people may install from the bank's own website (not an app store).
+# SHAHID's phone check-up does not call these "fake bank apps". One per line:
+#   package.name | source                      (trust by package name)
+#   package.name @ <SHA-256 of signing cert> | source   (also check the bank's signing certificate: preferred)
+com.adib.mobile | ADIB official app (seen on a SHAHID tester's phone, Nov 2026)
+app.tabby.client | Tabby official app (seen on a SHAHID tester's phone, Nov 2026)

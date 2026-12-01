@@ -192,6 +192,47 @@
    }
   },
   {
+   "id": "taskjob",
+   "cat": "type",
+   "icon": "📲",
+   "en": {
+    "t": "\"Task\" jobs on Telegram (Amazon, TikTok, hotel reviews)",
+    "d": "A Telegram or WhatsApp group offers part-time \"tasks\" for Amazon, TikTok, YouTube, Google Maps or hotel booking sites: like, rate or review, and send a screenshot of each task. Small payments come first. Then a \"combination\" or \"prepaid\" task needs a deposit to continue or to withdraw your earnings. The deposits keep growing and the money never comes back.",
+    "signs": [
+     "Easy money for simple tasks, using big names like Amazon, TikTok, YouTube, Google Maps or Booking.com",
+     "You send screenshots or \"reports\" of each task to a mentor or receptionist",
+     "A deposit is needed to unlock tasks or withdraw (combination or prepaid task, VIP level)",
+     "Other members post big wins, but they are fake accounts or bots"
+    ],
+    "ex": "Part-time job: earn 300-800 AED a day liking TikTok videos and rating hotels. Join our Telegram group. Task 18 is a combination task: deposit 1500 AED to continue and withdraw your commission.",
+    "do": "Never deposit money to get paid: a real job never asks you to pay. Leave the group, block the contacts and report them. If you already paid, call your bank now and report it to the police (eCrime or Aman)."
+   },
+   "ar": {
+    "t": "وظائف \"المهام\" على تيليجرام (أمازون، تيك توك، تقييم الفنادق)",
+    "d": "مجموعة على تيليجرام أو واتساب تعرض \"مهام\" بدوام جزئي لصالح أمازون أو تيك توك أو يوتيوب أو خرائط جوجل أو مواقع حجز الفنادق: إعجاب أو تقييم أو مراجعة، وإرسال لقطة شاشة لكل مهمة. تصلك مبالغ صغيرة في البداية. ثم تحتاج مهمة \"مجمعة\" أو \"مدفوعة مسبقا\" إلى إيداع للمتابعة أو لسحب أرباحك. تكبر الإيداعات ولا يعود المال أبدا.",
+    "signs": [
+     "مال سهل مقابل مهام بسيطة، باستخدام أسماء كبيرة مثل أمازون أو تيك توك أو يوتيوب أو خرائط جوجل أو بوكينج",
+     "ترسل لقطات شاشة أو \"تقارير\" عن كل مهمة إلى مشرف أو موظف استقبال",
+     "يطلب منك إيداع لفتح المهام أو للسحب (مهمة مجمعة أو مدفوعة مسبقا أو مستوى VIP)",
+     "أعضاء آخرون ينشرون أرباحا كبيرة، لكنهم حسابات وهمية أو بوتات"
+    ],
+    "ex": "عمل جزئي: اربح من 300 إلى 800 درهم يوميا بالإعجاب بفيديوهات تيك توك وتقييم الفنادق. انضم إلى مجموعة تيليجرام. المهمة 18 مهمة مجمعة: أودع 1500 درهم للمتابعة وسحب عمولتك.",
+    "do": "لا تودع مالا لتحصل على أجرك: الوظيفة الحقيقية لا تطلب منك الدفع أبدا. اخرج من المجموعة واحظر جهات الاتصال وأبلغ عنها. إذا دفعت بالفعل، اتصل ببنكك الآن وأبلغ الشرطة (الجرائم الإلكترونية أو أمان)."
+   },
+   "ur": {
+    "t": "ٹیلیگرام پر \"ٹاسک\" جابز (ایمیزون، ٹک ٹاک، ہوٹل ریویوز)",
+    "d": "ٹیلیگرام یا واٹس ایپ گروپ ایمیزون، ٹک ٹاک، یوٹیوب، گوگل میپس یا ہوٹل بکنگ سائٹس کے لیے پارٹ ٹائم \"ٹاسک\" پیش کرتا ہے: لائک، ریٹ یا ریویو کریں اور ہر ٹاسک کا اسکرین شاٹ بھیجیں۔ شروع میں چھوٹی ادائیگیاں ملتی ہیں۔ پھر \"کمبی نیشن\" یا \"پری پیڈ\" ٹاسک میں آگے بڑھنے یا کمائی نکالنے کے لیے رقم جمع کرانی پڑتی ہے۔ جمع رقم بڑھتی جاتی ہے اور پیسہ کبھی واپس نہیں آتا۔",
+    "signs": [
+     "آسان ٹاسکس پر آسان پیسہ، ایمیزون، ٹک ٹاک، یوٹیوب، گوگل میپس یا بکنگ جیسے بڑے ناموں کے ساتھ",
+     "ہر ٹاسک کے اسکرین شاٹ یا \"رپورٹ\" کسی مینٹور یا ریسیپشنسٹ کو بھیجنا",
+     "ٹاسک کھولنے یا رقم نکالنے کے لیے رقم جمع کرانا (کمبی نیشن یا پری پیڈ ٹاسک، VIP لیول)",
+     "دوسرے ممبرز بڑی کمائی دکھاتے ہیں، لیکن وہ جعلی اکاؤنٹس یا بوٹس ہیں"
+    ],
+    "ex": "پارٹ ٹائم جاب: ٹک ٹاک ویڈیوز لائک کر کے اور ہوٹلوں کی ریٹنگ دے کر روزانہ 300 سے 800 درہم کمائیں۔ ہمارے ٹیلیگرام گروپ میں شامل ہوں۔ ٹاسک 18 کمبی نیشن ٹاسک ہے: آگے بڑھنے اور کمیشن نکالنے کے لیے 1500 درہم جمع کرائیں۔",
+    "do": "پیسے لینے کے لیے کبھی رقم جمع نہ کرائیں: اصل نوکری کبھی ادائیگی نہیں مانگتی۔ گروپ چھوڑ دیں، رابطے بلاک کریں اور رپورٹ کریں۔ اگر آپ ادائیگی کر چکے ہیں تو ابھی اپنے بینک کو کال کریں اور پولیس کو رپورٹ کریں (ای کرائم یا امان)۔"
+   }
+  },
+  {
    "id": "invest",
    "cat": "type",
    "icon": "📈",
