@@ -1,6 +1,6 @@
 {
-  "version": 47,
-  "updated": "2026-12-01",
+  "version": 48,
+  "updated": "2026-12-02",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -10,6 +10,14 @@
     {
       "domain": "tcsz.top",
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
+    },
+    {
+      "domain": "qo-track-au.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "qs-track-au.com",
+      "source": "OpenPhish: may target GCC users"
     },
     {
       "domain": "ae-emiratespost-login.live",
@@ -84,119 +92,155 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "roblox.com.sy",
+      "domain": "dzisiejszebiezacewydarzenia.pl",
       "source": "OpenPhish"
     },
     {
-      "domain": "4everland.app",
+      "domain": "webempresassafra.online",
       "source": "OpenPhish"
     },
     {
-      "domain": "cashapp-secures.io",
+      "domain": "cerosop.sbs",
       "source": "OpenPhish"
     },
     {
-      "domain": "nologyinteractive.com",
+      "domain": "alertas-de-viaje.mx",
       "source": "OpenPhish"
     },
     {
-      "domain": "vendedorcarteiraolx.online",
+      "domain": "topup-center.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "aruba-assistenza.bar",
+      "domain": "creditunion-authority.org",
       "source": "OpenPhish"
     },
     {
-      "domain": "business-support-partner.com",
+      "domain": "framer.wiki",
       "source": "OpenPhish"
     },
     {
-      "domain": "quintavernoxium.com",
+      "domain": "tinylink.eu",
       "source": "OpenPhish"
     },
     {
-      "domain": "new-tenant573489534.sbs",
+      "domain": "satchellengineering.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "trlnwl.ink",
+      "domain": "tinyurl6.site",
       "source": "OpenPhish"
     },
     {
-      "domain": "lakecityrmc.com",
+      "domain": "donate-ngo.info",
       "source": "OpenPhish"
     },
     {
-      "domain": "supportsite.help",
+      "domain": "healthcarepatientportal.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "asllgemeinen99.site",
+      "domain": "securefinancial.eu",
       "source": "OpenPhish"
     },
     {
-      "domain": "craftum.io",
+      "domain": "mvprep.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "interni-it.cz",
+      "domain": "tinyurl8.site",
       "source": "OpenPhish"
     },
     {
-      "domain": "upfling.site",
+      "domain": "aht.io",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.ly",
+      "domain": "insurace-rate.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.pt",
+      "domain": "builtwithrocket.new",
       "source": "OpenPhish"
     },
     {
-      "domain": "orvexsp.com",
+      "domain": "newsalerts.eu",
       "source": "OpenPhish"
     },
     {
-      "domain": "dravupem.top",
+      "domain": "braventhornix.pro",
       "source": "OpenPhish"
     },
     {
-      "domain": "10563369.com",
+      "domain": "thalvornexis.pro",
       "source": "OpenPhish"
     },
     {
-      "domain": "beqst.cc",
+      "domain": "caldriventhora.pro",
       "source": "OpenPhish"
     },
     {
-      "domain": "devs.surf",
+      "domain": "44433l.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "brt-spedizioni.info",
+      "domain": "indianews.me",
       "source": "OpenPhish"
     },
     {
-      "domain": "eventzones.de",
+      "domain": "to.lk",
       "source": "OpenPhish"
     },
     {
-      "domain": "convex.cloud",
+      "domain": "healthyemployee.me",
       "source": "OpenPhish"
     },
     {
-      "domain": "cjyhpndctee.com",
+      "domain": "whafsyetwepp.vip",
       "source": "OpenPhish"
     },
     {
-      "domain": "lygrunfeng.com",
+      "domain": "anpostcustom.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "dc-locksmithservice.com",
+      "domain": "shfiles.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "wfhwoker.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "auth-secure.me",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "thezombieapocolypse.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ceruxi.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "appcopharma.co",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hx0mg.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "updatedtravel.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rbxcalculatorpro.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rezemon.biz",
       "source": "OpenPhish"
     },
     {
@@ -204,27 +248,163 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "gt.tc",
+      "domain": "tech-institute.org",
       "source": "OpenPhish"
     },
     {
-      "domain": "portfolio-statement.help",
+      "domain": "webshar.es",
       "source": "OpenPhish"
     },
     {
-      "domain": "userfinancial-report.help",
+      "domain": "kyametvktndenelrypczac.blog",
       "source": "OpenPhish"
     },
     {
-      "domain": "news-kuailianvpn.com",
+      "domain": "aq4ff.top",
       "source": "OpenPhish"
     },
     {
-      "domain": "harilnsdalerodeo.com",
+      "domain": "free-antivir.us",
       "source": "OpenPhish"
     },
     {
-      "domain": "m365-uni-jena.de",
+      "domain": "safebank.onl",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "freeshare.link",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "nagts.org",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ceruos.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cerxui.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "pr-universe.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "verifypass.pw",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "typedream.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "inhwn.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "webaccess-alerts.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "diemeng.club",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "easemytravels.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "facilities-information.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "login-auth.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "site.je",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "me-l.co",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ehlukile.co.za",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "web.id",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "wywqyrswopp.one",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "whatdewppt.cyou",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ohmybargains.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mycircleonline.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "magshoponline.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "authentication.ms",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "a365756.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cc.cd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hostel.town",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "whatdewpp.cyou",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sendsecure.eu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "magazineluiiza.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kleoservice.ru",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "webaccess-alert.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "misitiohostgator.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tailoper.at",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "currentnewsalerts.com",
       "source": "OpenPhish"
     },
     {
@@ -232,43 +412,55 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "shopeexplore.cc",
+      "domain": "allaccess.xyz",
       "source": "OpenPhish"
     },
     {
-      "domain": "maxifi.net",
+      "domain": "bet83070.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "yishenghai.cn",
+      "domain": "bet83064.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "o356.ee",
+      "domain": "securebankinggroup.org",
       "source": "OpenPhish"
     },
     {
-      "domain": "drbill.cc",
+      "domain": "mdrglobalmall.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "imtekn.im",
+      "domain": "teaqqw.homes",
       "source": "OpenPhish"
     },
     {
-      "domain": "linkstamps.com",
+      "domain": "itpatches.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.ss",
+      "domain": "sscope.sa",
       "source": "OpenPhish"
     },
     {
-      "domain": "029365amylzz.com",
+      "domain": "regularisationsav.eu",
       "source": "OpenPhish"
     },
     {
-      "domain": "web.id",
+      "domain": "cyberfish.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "defendid.us",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "creditunion-authority.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "safetysportswear.com",
       "source": "OpenPhish"
     }
   ],
@@ -418,6 +610,15 @@
       "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
     },
     {
+      "title": "Winter scam: Abu Dhabi Police warn of fake bike, campsite rental offers",
+      "url": "https://www.khaleejtimes.com/uae/winter-scam-abu-dhabi-police-warn-fake-bike-campsite-rental-offers",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-22/jzkb0lek/phone.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=48,0,516,344",
+      "source": "khaleejtimes.com",
+      "ts": 1795353300,
+      "lang": "en",
+      "summary": "Scammers are taking advantage of the growing demand for outdoor activities by posting fake advertisements on social media and other online platforms, Police said ..."
+    },
+    {
       "title": "Abu Dhabi Police issue warning against fraudulent ads, online links on rental bikes and holiday bookings",
       "url": "https://www.gulftoday.ae/news/2026/11/22/abu-dhbai-police-issue-warning-against-fraudulent-ads-online-links-on-rental-bikes-and-holiday-bookings",
       "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/22/1128983.webp",
@@ -434,15 +635,6 @@
       "ts": 1795344900,
       "lang": "ar",
       "summary": "حذّرت شرطة أبوظبي أفراد المجتمع من الوقوع ضحية للإعلانات والروابط الإلكترونية الوهمية التي يروّج لها محتالون عبر مواقع التواصل الاجتماعي والمنصات الإلكترونية، بشأن تأجير وبيع الدراجات النارية وحجز الا ..."
-    },
-    {
-      "title": "شرطة أبوظبي تحذر من احتيال تأجير الدراجات والاستراحات",
-      "url": "https://www.albayan.ae/news/uae/1566933",
-      "image": "https://www.albayan.ae/assets/images/2026/11/22/5423518.jpeg",
-      "source": "albayan.ae",
-      "ts": 1795304820,
-      "lang": "ar",
-      "summary": "حذّرت شرطة أبوظبي الجمهور من إعلانات وروابط إلكترونية وهمية، تستهدف الراغبين في استئجار الدراجات النارية، وحجز الاستراحا ..."
     }
   ],
   "bad_apps": [],
@@ -5444,13 +5636,13 @@
     }
   ],
   "app": {
-    "versionCode": 54,
-    "versionName": "2.25.0",
+    "versionCode": 55,
+    "versionName": "2.25.1",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "eb93654b15f9b657c51d053163c86a09ccfeee00ba9eef4f791b16bdff5af169",
-    "notes_en": "New: \"Check a document\" finds signs of forgery in visas, job offers and official letters. \"Check an offer\" now reads the text you paste. And a \"What's new\" page.",
-    "notes_ar": "جديد: \"افحص مستندا\" يكشف علامات التزوير في التأشيرات وعروض العمل والخطابات الرسمية. \"افحص عرضا\" يقرأ الآن النص الذي تلصقه. وصفحة \"ما الجديد\".",
-    "notes_ur": "نیا: \"دستاویز چیک کریں\" ویزا، نوکری کی پیشکش اور سرکاری خطوں میں جعلسازی کی نشانیاں تلاش کرتا ہے۔ \"پیشکش چیک کریں\" اب پیسٹ کیا گیا متن پڑھتا ہے۔ اور \"نیا کیا ہے\" صفحہ۔"
+    "sha256": "34338ae2a0bb2c63b1482fd767572fc77b6f0a97d619f566e3b4a26320b716b6",
+    "notes_en": "Check a document now shows which app changed a PDF, what it changed and on which page, with \"Show what changed\" to compare the earlier version. Results are shown as clear bullet points.",
+    "notes_ar": "افحص مستندا يبين الآن التطبيق الذي عدل ملف PDF، وما الذي غيره وفي أي صفحة، مع \"اعرض ما تغير\" لمقارنة النسخة السابقة. والنتائج تظهر في نقاط واضحة.",
+    "notes_ur": "دستاویز چیک کریں اب بتاتا ہے کہ کس ایپ نے PDF بدلی، کیا بدلا اور کس صفحے پر، اور \"دکھائیں کیا بدلا\" سے پچھلے ورژن کا موازنہ۔ نتائج اب واضح نکات میں۔"
   },
   "contacts": [
     {
