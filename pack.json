@@ -1,5 +1,5 @@
 {
-  "version": 48,
+  "version": 49,
   "updated": "2026-12-02",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -610,15 +610,6 @@
       "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
     },
     {
-      "title": "Winter scam: Abu Dhabi Police warn of fake bike, campsite rental offers",
-      "url": "https://www.khaleejtimes.com/uae/winter-scam-abu-dhabi-police-warn-fake-bike-campsite-rental-offers",
-      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-22/jzkb0lek/phone.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=48,0,516,344",
-      "source": "khaleejtimes.com",
-      "ts": 1795353300,
-      "lang": "en",
-      "summary": "Scammers are taking advantage of the growing demand for outdoor activities by posting fake advertisements on social media and other online platforms, Police said ..."
-    },
-    {
       "title": "Abu Dhabi Police issue warning against fraudulent ads, online links on rental bikes and holiday bookings",
       "url": "https://www.gulftoday.ae/news/2026/11/22/abu-dhbai-police-issue-warning-against-fraudulent-ads-online-links-on-rental-bikes-and-holiday-bookings",
       "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/22/1128983.webp",
@@ -635,6 +626,15 @@
       "ts": 1795344900,
       "lang": "ar",
       "summary": "حذّرت شرطة أبوظبي أفراد المجتمع من الوقوع ضحية للإعلانات والروابط الإلكترونية الوهمية التي يروّج لها محتالون عبر مواقع التواصل الاجتماعي والمنصات الإلكترونية، بشأن تأجير وبيع الدراجات النارية وحجز الا ..."
+    },
+    {
+      "title": "شرطة أبوظبي تحذر من احتيال تأجير الدراجات والاستراحات",
+      "url": "https://www.albayan.ae/news/uae/1566933",
+      "image": "https://www.albayan.ae/assets/images/2026/11/22/5423518.jpeg",
+      "source": "albayan.ae",
+      "ts": 1795304820,
+      "lang": "ar",
+      "summary": "حذّرت شرطة أبوظبي الجمهور من إعلانات وروابط إلكترونية وهمية، تستهدف الراغبين في استئجار الدراجات النارية، وحجز الاستراحا ..."
     }
   ],
   "bad_apps": [],
@@ -5636,13 +5636,13 @@
     }
   ],
   "app": {
-    "versionCode": 55,
-    "versionName": "2.25.1",
+    "versionCode": 56,
+    "versionName": "2.25.2",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "34338ae2a0bb2c63b1482fd767572fc77b6f0a97d619f566e3b4a26320b716b6",
-    "notes_en": "Check a document now shows which app changed a PDF, what it changed and on which page, with \"Show what changed\" to compare the earlier version. Results are shown as clear bullet points.",
-    "notes_ar": "افحص مستندا يبين الآن التطبيق الذي عدل ملف PDF، وما الذي غيره وفي أي صفحة، مع \"اعرض ما تغير\" لمقارنة النسخة السابقة. والنتائج تظهر في نقاط واضحة.",
-    "notes_ur": "دستاویز چیک کریں اب بتاتا ہے کہ کس ایپ نے PDF بدلی، کیا بدلا اور کس صفحے پر، اور \"دکھائیں کیا بدلا\" سے پچھلے ورژن کا موازنہ۔ نتائج اب واضح نکات میں۔"
+    "sha256": "e209a2df84e27595c453702436a7b00b94fa8a82f8e0dcfbb3b5b79d9588e15e",
+    "notes_en": "Check a document now finds edits even when an app saved the whole file again: text written with an extra font copy (with \"Show where\"), removed parts and late changes. New: \"Compare with the original\".",
+    "notes_ar": "افحص مستندا يكشف الآن التعديل حتى عندما يحفظ التطبيق الملف كله من جديد: نص بنسخة خط إضافية (مع \"اعرض المكان\")، وأجزاء أزيلت، وتعديل متأخر. جديد: \"قارن مع النسخة الأصلية\".",
+    "notes_ur": "دستاویز چیک کریں اب ترمیم پکڑتا ہے چاہے ایپ نے پوری فائل دوبارہ محفوظ کی ہو: اضافی فونٹ کاپی سے لکھا متن (\"جگہ دکھائیں\" کے ساتھ)، ہٹائے گئے حصے اور بعد کی تبدیلی۔ نیا: \"اصل سے موازنہ کریں\"۔"
   },
   "contacts": [
     {
