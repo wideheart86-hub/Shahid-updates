@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "2.25.1",
-  "notes_en": "Check a document now shows which app changed a PDF, what it changed and on which page, with \"Show what changed\" to compare the earlier version. Results are shown as clear bullet points.",
-  "notes_ar": "افحص مستندا يبين الآن التطبيق الذي عدل ملف PDF، وما الذي غيره وفي أي صفحة، مع \"اعرض ما تغير\" لمقارنة النسخة السابقة. والنتائج تظهر في نقاط واضحة.",
-  "notes_ur": "دستاویز چیک کریں اب بتاتا ہے کہ کس ایپ نے PDF بدلی، کیا بدلا اور کس صفحے پر، اور \"دکھائیں کیا بدلا\" سے پچھلے ورژن کا موازنہ۔ نتائج اب واضح نکات میں۔"
+  "versionCode": 56,
+  "versionName": "2.25.2",
+  "notes_en": "Check a document now finds edits even when an app saved the whole file again: text written with an extra font copy (with \"Show where\"), removed parts and late changes. New: \"Compare with the original\".",
+  "notes_ar": "افحص مستندا يكشف الآن التعديل حتى عندما يحفظ التطبيق الملف كله من جديد: نص بنسخة خط إضافية (مع \"اعرض المكان\")، وأجزاء أزيلت، وتعديل متأخر. جديد: \"قارن مع النسخة الأصلية\".",
+  "notes_ur": "دستاویز چیک کریں اب ترمیم پکڑتا ہے چاہے ایپ نے پوری فائل دوبارہ محفوظ کی ہو: اضافی فونٹ کاپی سے لکھا متن (\"جگہ دکھائیں\" کے ساتھ)، ہٹائے گئے حصے اور بعد کی تبدیلی۔ نیا: \"اصل سے موازنہ کریں\"۔"
 }
