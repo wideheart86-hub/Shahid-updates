@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "2.25.0",
-  "notes_en": "New: \"Check a document\" finds signs of forgery in visas, job offers and official letters. \"Check an offer\" now reads the text you paste. And a \"What's new\" page.",
-  "notes_ar": "جديد: \"افحص مستندا\" يكشف علامات التزوير في التأشيرات وعروض العمل والخطابات الرسمية. \"افحص عرضا\" يقرأ الآن النص الذي تلصقه. وصفحة \"ما الجديد\".",
-  "notes_ur": "نیا: \"دستاویز چیک کریں\" ویزا، نوکری کی پیشکش اور سرکاری خطوں میں جعلسازی کی نشانیاں تلاش کرتا ہے۔ \"پیشکش چیک کریں\" اب پیسٹ کیا گیا متن پڑھتا ہے۔ اور \"نیا کیا ہے\" صفحہ۔"
+  "versionCode": 55,
+  "versionName": "2.25.1",
+  "notes_en": "Check a document now shows which app changed a PDF, what it changed and on which page, with \"Show what changed\" to compare the earlier version. Results are shown as clear bullet points.",
+  "notes_ar": "افحص مستندا يبين الآن التطبيق الذي عدل ملف PDF، وما الذي غيره وفي أي صفحة، مع \"اعرض ما تغير\" لمقارنة النسخة السابقة. والنتائج تظهر في نقاط واضحة.",
+  "notes_ur": "دستاویز چیک کریں اب بتاتا ہے کہ کس ایپ نے PDF بدلی، کیا بدلا اور کس صفحے پر، اور \"دکھائیں کیا بدلا\" سے پچھلے ورژن کا موازنہ۔ نتائج اب واضح نکات میں۔"
 }
