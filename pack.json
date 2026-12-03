@@ -1,6 +1,6 @@
 {
-  "version": 49,
-  "updated": "2026-12-02",
+  "version": 50,
+  "updated": "2026-12-03",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -10,14 +10,6 @@
     {
       "domain": "tcsz.top",
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
-    },
-    {
-      "domain": "qo-track-au.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "qs-track-au.com",
-      "source": "OpenPhish: may target GCC users"
     },
     {
       "domain": "ae-emiratespost-login.live",
@@ -92,307 +84,59 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "dzisiejszebiezacewydarzenia.pl",
+      "domain": "roblox.ly",
       "source": "OpenPhish"
     },
     {
-      "domain": "webempresassafra.online",
+      "domain": "wvvw--roblox.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "cerosop.sbs",
+      "domain": "framer.ai",
       "source": "OpenPhish"
     },
     {
-      "domain": "alertas-de-viaje.mx",
+      "domain": "bolt.host",
       "source": "OpenPhish"
     },
     {
-      "domain": "topup-center.com",
+      "domain": "cerozai.lol",
       "source": "OpenPhish"
     },
     {
-      "domain": "creditunion-authority.org",
+      "domain": "lxi.be",
       "source": "OpenPhish"
     },
     {
-      "domain": "framer.wiki",
+      "domain": "steamcommunite.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "tinylink.eu",
+      "domain": "linodeobjects.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "satchellengineering.com",
+      "domain": "softbanana.online",
       "source": "OpenPhish"
     },
     {
-      "domain": "tinyurl6.site",
+      "domain": "spotifypremiumm.com.in",
       "source": "OpenPhish"
     },
     {
-      "domain": "donate-ngo.info",
+      "domain": "roblox.com.ss",
       "source": "OpenPhish"
     },
     {
-      "domain": "healthcarepatientportal.com",
+      "domain": "pl-oferta8219319391.sbs",
       "source": "OpenPhish"
     },
     {
-      "domain": "securefinancial.eu",
+      "domain": "amazonprime-support.fr",
       "source": "OpenPhish"
     },
     {
-      "domain": "mvprep.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "tinyurl8.site",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "aht.io",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "insurace-rate.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "builtwithrocket.new",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "newsalerts.eu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "braventhornix.pro",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "thalvornexis.pro",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "caldriventhora.pro",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "44433l.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "indianews.me",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "to.lk",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "healthyemployee.me",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whafsyetwepp.vip",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "anpostcustom.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "shfiles.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wfhwoker.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "auth-secure.me",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "thezombieapocolypse.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ceruxi.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "appcopharma.co",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hx0mg.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "updatedtravel.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rbxcalculatorpro.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rezemon.biz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "tech-institute.org",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "webshar.es",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kyametvktndenelrypczac.blog",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "aq4ff.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "free-antivir.us",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "safebank.onl",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "freeshare.link",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "nagts.org",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ceruos.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cerxui.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "pr-universe.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "verifypass.pw",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "typedream.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "inhwn.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "webaccess-alerts.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "diemeng.club",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "easemytravels.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "facilities-information.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "login-auth.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "site.je",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "me-l.co",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ehlukile.co.za",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "web.id",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wywqyrswopp.one",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whatdewppt.cyou",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ohmybargains.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mycircleonline.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "magshoponline.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "authentication.ms",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "a365756.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cc.cd",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hostel.town",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whatdewpp.cyou",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "sendsecure.eu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "magazineluiiza.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kleoservice.ru",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "webaccess-alert.net",
+      "domain": "clatex.at",
       "source": "OpenPhish"
     },
     {
@@ -400,67 +144,223 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "tailoper.at",
+      "domain": "weeblysite.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "currentnewsalerts.com",
+      "domain": "7312211422245222224552245593.xyz",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.et",
+      "domain": "10563369.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "allaccess.xyz",
+      "domain": "id854239.shop",
       "source": "OpenPhish"
     },
     {
-      "domain": "bet83070.com",
+      "domain": "business-support-partner.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "bet83064.com",
+      "domain": "roblox.com.kz",
       "source": "OpenPhish"
     },
     {
-      "domain": "securebankinggroup.org",
+      "domain": "livepackagetracking.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "mdrglobalmall.com",
+      "domain": "wasmer.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "teaqqw.homes",
+      "domain": "typedream.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "itpatches.com",
+      "domain": "ebay-app.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "sscope.sa",
+      "domain": "steam000.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "regularisationsav.eu",
+      "domain": "cpanel.site",
       "source": "OpenPhish"
     },
     {
-      "domain": "cyberfish.io",
+      "domain": "my.id",
       "source": "OpenPhish"
     },
     {
-      "domain": "defendid.us",
+      "domain": "4everland.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "creditunion-authority.com",
+      "domain": "edgeone.dev",
       "source": "OpenPhish"
     },
     {
-      "domain": "safetysportswear.com",
+      "domain": "goo.su",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "builtwithrocket.new",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "whafsyetwepp.cyou",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "falabella-mexico.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "0365dd.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sso-setup.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "valethosting.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "helpnets.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "botodocumnetcode.cfd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "daigarciacueto.com.ar",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "j8k4d1m6q2a9s5p3.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "topup-center.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hdm.com.vn",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "vygaming-id.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "image-upscaling.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lnternacionalconsultaspersonas.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "authentication.ms",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventzones.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "coinbasecustomercare.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "100029.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "grupodns.com.br",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "talvoremp.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cprapid.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "msk-kvm.ru",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "akucahkerjo.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "029365amyl.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.sy",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tffblpxlc.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "https-wvvw--roblox.co",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "traficsrfdi.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "craftum.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rbcode.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "zophirenthium.pro",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.mw",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "smwes.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "client-tangem.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bdgar.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "btyry.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lgpey.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "log-in.app",
       "source": "OpenPhish"
     }
   ],
@@ -592,6 +492,33 @@
   ],
   "news": [
     {
+      "title": "369 مليون يورو خسائر احتيال بنكي في بلجيكا",
+      "url": "https://www.emaratalyoum.com/business/local/NOZHDT7JBRLOVJGHHXAYTJH5MI/",
+      "image": "https://www.emaratalyoum.com/pf/resources/logos/logo-2023-1200x630.png?d=24",
+      "source": "emaratalyoum.com",
+      "ts": 1796227200,
+      "lang": "ar",
+      "summary": "كشف البنك الوطني البلجيكي عن ارتفاع عمليات الاحتيال المصرفي في البلاد 35% العام الماضي. وأوضح البنك أن الخسائر الناتجة عن هذه العمليات بلغت 369 مليون يورو، مشيراً إلى أن 2025 شهد تسجيل نحو 586.4 ألف ح ..."
+    },
+    {
+      "title": "«دبي لحماية المستهلك»: تحقّقوا من المعلومات قبل إتمام المشتريات",
+      "url": "https://www.alkhaleej.ae/2026-12-02/اقتصاد/أسواق-الإمارات/دبي-لحماية-المستهلك-تحققوا-من-المعلومات-قبل-إتمام-المشتريات",
+      "image": "",
+      "source": "alkhaleej.ae",
+      "ts": 1796219040,
+      "lang": "ar",
+      "summary": "الذكاء الاصطناعي يمنح الضحايا واجهات مقنعة احتيال واسع من إعلانـات السيارات إلـى التذاكر الحذر عند التعامل مع وسيط غير معروف تطورت أساليب الاحتيال التجاري لتتجاوز العروض المبالغ في جاذبيتها والأسعار ..."
+    },
+    {
+      "title": "369 مليون يورو عمليات احتيال بنكي في بلجيكا 2025",
+      "url": "https://www.wam.ae/ar/article/c3js4hg-369-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%8A%D9%88%D8%B1%D9%88-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%A8%D9%86%D9%83%D9%8A-%D8%A8%D9%84%D8%AC%D9%8A%D9%83%D8%A7-2025",
+      "image": "https://www.wam.ae/assets/images/logo/logo.png",
+      "source": "wam.ae",
+      "ts": 1796179500,
+      "lang": "ar",
+      "summary": "كشف البنك الوطني البلجيكي عن ارتفاع عمليات الاحتيال المصرفي في بلجيكا العام الماضي بنسبة 35% .وأوضح البنك أن الخسائر الناتجة عن هذه العمليات بلغت 369 مليون يورو مشيرا إلى أن العام الماضي شهد تسجيل نحو ..."
+    },
+    {
       "title": "UAE doctor warns against social media scams targeting cancer patients",
       "url": "https://www.gulftoday.ae/news/2026/11/30/uae-doctor-warns-against-social-media-scams-targeting-cancer-patients",
       "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/30/1130827.webp",
@@ -608,33 +535,6 @@
       "ts": 1795694760,
       "lang": "ar",
       "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
-    },
-    {
-      "title": "Abu Dhabi Police issue warning against fraudulent ads, online links on rental bikes and holiday bookings",
-      "url": "https://www.gulftoday.ae/news/2026/11/22/abu-dhbai-police-issue-warning-against-fraudulent-ads-online-links-on-rental-bikes-and-holiday-bookings",
-      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/22/1128983.webp",
-      "source": "gulftoday.ae",
-      "ts": 1795349640,
-      "lang": "en",
-      "summary": "Abu Dhabi Police have warned the public against falling victim to fraudulent advertisements and online links promoted by scammers via social media and ..."
-    },
-    {
-      "title": "شرطة أبوظبي تحذر من إعلانات وهمية لتأجير الدراجات وحجز الاستراحات والعزب",
-      "url": "https://www.alkhaleej.ae/2026-11-22/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D9%87%D9%85%D9%8A%D8%A9-%D9%84%D8%AA%D8%A3%D8%AC%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%AC%D8%A7%D8%AA-%D9%88%D8%AD%D8%AC%D8%B2-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B9%D8%B2%D8%A8",
-      "image": "",
-      "source": "alkhaleej.ae",
-      "ts": 1795344900,
-      "lang": "ar",
-      "summary": "حذّرت شرطة أبوظبي أفراد المجتمع من الوقوع ضحية للإعلانات والروابط الإلكترونية الوهمية التي يروّج لها محتالون عبر مواقع التواصل الاجتماعي والمنصات الإلكترونية، بشأن تأجير وبيع الدراجات النارية وحجز الا ..."
-    },
-    {
-      "title": "شرطة أبوظبي تحذر من احتيال تأجير الدراجات والاستراحات",
-      "url": "https://www.albayan.ae/news/uae/1566933",
-      "image": "https://www.albayan.ae/assets/images/2026/11/22/5423518.jpeg",
-      "source": "albayan.ae",
-      "ts": 1795304820,
-      "lang": "ar",
-      "summary": "حذّرت شرطة أبوظبي الجمهور من إعلانات وروابط إلكترونية وهمية، تستهدف الراغبين في استئجار الدراجات النارية، وحجز الاستراحا ..."
     }
   ],
   "bad_apps": [],
