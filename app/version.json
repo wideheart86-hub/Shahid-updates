@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "2.25.2",
-  "notes_en": "Check a document now finds edits even when an app saved the whole file again: text written with an extra font copy (with \"Show where\"), removed parts and late changes. New: \"Compare with the original\".",
-  "notes_ar": "افحص مستندا يكشف الآن التعديل حتى عندما يحفظ التطبيق الملف كله من جديد: نص بنسخة خط إضافية (مع \"اعرض المكان\")، وأجزاء أزيلت، وتعديل متأخر. جديد: \"قارن مع النسخة الأصلية\".",
-  "notes_ur": "دستاویز چیک کریں اب ترمیم پکڑتا ہے چاہے ایپ نے پوری فائل دوبارہ محفوظ کی ہو: اضافی فونٹ کاپی سے لکھا متن (\"جگہ دکھائیں\" کے ساتھ)، ہٹائے گئے حصے اور بعد کی تبدیلی۔ نیا: \"اصل سے موازنہ کریں\"۔"
+  "versionCode": 57,
+  "versionName": "2.25.3",
+  "notes_en": "Fixed: the \"Don't share this code\" and banking-call warnings no longer appear without a real call, and calls from your saved contacts never trigger them.",
+  "notes_ar": "إصلاح: لم يعد تحذير \"لا تشارك هذا الرمز\" وتحذير مكالمات البنوك يظهران دون مكالمة حقيقية، ومكالمات جهات اتصالك المحفوظة لا تسببهما.",
+  "notes_ur": "درست: \"یہ کوڈ شیئر نہ کریں\" اور بینکنگ کال کی وارننگ اب بغیر اصل کال کے نہیں آتیں، اور آپ کے محفوظ رابطوں کی کالز پر بھی نہیں آتیں۔"
 }
