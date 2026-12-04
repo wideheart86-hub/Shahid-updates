@@ -1,5 +1,5 @@
 {
-  "version": 51,
+  "version": 52,
   "updated": "2026-12-04",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -10,38 +10,6 @@
     {
       "domain": "tcsz.top",
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
-    },
-    {
-      "domain": "qj-track-au.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "qg-track-au.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "qe-track-au.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "qr-track-au.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "qy-track-au.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "qi-track-au.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "qt-track-au.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "qa-track-au.com",
-      "source": "OpenPhish: may target GCC users"
     },
     {
       "domain": "ae-emiratespost-login.live",
@@ -116,111 +84,39 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
+      "domain": "gwsncz.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "erlval-sas.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mpwjs.cc",
+      "source": "OpenPhish"
+    },
+    {
       "domain": "craftum.io",
       "source": "OpenPhish"
     },
     {
-      "domain": "pubgtoken.app",
+      "domain": "ceroaeroi.help",
       "source": "OpenPhish"
     },
     {
-      "domain": "typedream.app",
+      "domain": "amplify.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "mnclk.com",
+      "domain": "media-agency-manage.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.ss",
+      "domain": "36503888.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "visaototalecv.com.br",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "swiftmaxline-ltd.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.rw",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "transsoft.dk",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ly",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "robiox.com.gr",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "dkb-uberprufung.me",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "supportsite.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "climaself.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.sy",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rbcode.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "198651.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "misitiohostgator.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "institutoinfantil.com.br",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "summergames.online",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wasmer.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cavorilo.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "2704853.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "songguotongqu.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "linodeobjects.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.kz",
+      "domain": "0365tt.com",
       "source": "OpenPhish"
     },
     {
@@ -228,47 +124,123 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "verifycr.shop",
+      "domain": "6e960cfc01e049.de",
       "source": "OpenPhish"
     },
     {
-      "domain": "demontavi.pro",
+      "domain": "roblox.com.ss",
       "source": "OpenPhish"
     },
     {
-      "domain": "lnternacionalpersonasonline.site",
+      "domain": "lfdcs.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "dronbatelo.com",
+      "domain": "typedream.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "vpspotifyo.top",
+      "domain": "qrcodeveloper.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "awesine.com",
+      "domain": "id7365.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "wvvw--roblox.com",
+      "domain": "suzuki-seikei.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "auth-session-login.com",
+      "domain": "vodafone-dachau.de",
       "source": "OpenPhish"
     },
     {
-      "domain": "notjuststorys.com",
+      "domain": "0365oo.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "loginservice.cloud",
+      "domain": "flyn.im",
       "source": "OpenPhish"
     },
     {
-      "domain": "https-wvvw--roblox.co",
+      "domain": "eventshouse.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventzones.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "3011663.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mistechy.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "connecte-access.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rehost.page",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kntn.ly",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ceruxi.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "medicalneighbor.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "supportsite.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bumbudapurkita.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "viewcert.in",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "jcqscx.asia",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "madethis.website",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bet-maibaoma.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "surakshahospitals.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "deregenbooglievegem.be",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "toycompany.com.br",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "vwwv-roblox.co",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "epicgenetics.com",
       "source": "OpenPhish"
     }
   ],
@@ -400,6 +372,24 @@
   ],
   "news": [
     {
+      "title": "تحذير مصرفي: الذكاء الاصطناعي يضاعف فرص الاحتيال الإلكتروني",
+      "url": "https://24.ae/article/972464/تحذير-مصرفي-الذكاء-الاصطناعي-يضاعف-فرص-الاحتيال-الإلكتروني",
+      "image": "",
+      "source": "24.ae",
+      "ts": 1796313600,
+      "lang": "ar",
+      "summary": "حذر القطاع المصرفي الألماني من قدرة الذكاء الاصطناعي على منح المحتالين فرصاً أكبر لتطوير أساليبهم، وتنفيذ هجماتهم بسرعة، ما يزيد التحديات أمام حماية المستهلكين."
+    },
+    {
+      "title": "تحذير مصرفي: الذكاء الاصطناعي يضاعف فرص الاحتيال الالكتروني",
+      "url": "https://24.ae/article/972464/تحذير-مصرفي-الذكاء-الاصطناعي-يضاعف-فرص-الاحتيال-الالكتروني",
+      "image": "",
+      "source": "24.ae",
+      "ts": 1796313600,
+      "lang": "ar",
+      "summary": "حذر القطاع المصرفي الألماني من قدرة الذكاء الاصطناعي على منح المحتالين فرص أكبر لتطوير أساليبهم، وتنفيذ هجماتهم بسرعة، ما يزيد التحديات أمام حماية المستهلكين."
+    },
+    {
       "title": "Fake QR codes spotted on Abu Dhabi parking machines, Q Mobility warns",
       "url": "https://www.khaleejtimes.com/uae/fake-qr-codes-spotted-on-abu-dhabi-parking-machines-q-mobility-warns",
       "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-01/shihjai7/Mawaqif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=fill&fill=blur",
@@ -425,24 +415,6 @@
       "ts": 1796179500,
       "lang": "ar",
       "summary": "كشف البنك الوطني البلجيكي عن ارتفاع عمليات الاحتيال المصرفي في بلجيكا العام الماضي بنسبة 35% .وأوضح البنك أن الخسائر الناتجة عن هذه العمليات بلغت 369 مليون يورو مشيرا إلى أن العام الماضي شهد تسجيل نحو ..."
-    },
-    {
-      "title": "UAE doctor warns against social media scams targeting cancer patients",
-      "url": "https://www.gulftoday.ae/news/2026/11/30/uae-doctor-warns-against-social-media-scams-targeting-cancer-patients",
-      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/30/1130827.webp",
-      "source": "gulftoday.ae",
-      "ts": 1796047980,
-      "lang": "en",
-      "summary": "Professor Humaid Bin Harmal Al Shamsi, Head of Oncology Division at Emirates Medical Association and Professor of Oncology at Gulf Medical University, ..."
-    },
-    {
-      "title": "احتيال بـ «فلاتر خبيثة».. تطبيقات لتجميل الصور تسرق بيانات مستخدميها",
-      "url": "https://www.emaratalyoum.com/local-section/other/KFNSFBRI5ZJVPGHUNYG3ZWUPVI/",
-      "image": "https://www.emaratalyoum.com/resizer/v2/FWTDA7T6S5BPVCI533RIYQISCI.jpg?auth=b3f69dd69971394158b8f272087826496fd92de82b66e748cc66b60ec85e76d0&width=800&height=450&focal=542%2C428",
-      "source": "emaratalyoum.com",
-      "ts": 1795694760,
-      "lang": "ar",
-      "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
     }
   ],
   "bad_apps": [],
@@ -5444,13 +5416,13 @@
     }
   ],
   "app": {
-    "versionCode": 56,
-    "versionName": "2.25.2",
+    "versionCode": 57,
+    "versionName": "2.25.3",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "e209a2df84e27595c453702436a7b00b94fa8a82f8e0dcfbb3b5b79d9588e15e",
-    "notes_en": "Check a document now finds edits even when an app saved the whole file again: text written with an extra font copy (with \"Show where\"), removed parts and late changes. New: \"Compare with the original\".",
-    "notes_ar": "افحص مستندا يكشف الآن التعديل حتى عندما يحفظ التطبيق الملف كله من جديد: نص بنسخة خط إضافية (مع \"اعرض المكان\")، وأجزاء أزيلت، وتعديل متأخر. جديد: \"قارن مع النسخة الأصلية\".",
-    "notes_ur": "دستاویز چیک کریں اب ترمیم پکڑتا ہے چاہے ایپ نے پوری فائل دوبارہ محفوظ کی ہو: اضافی فونٹ کاپی سے لکھا متن (\"جگہ دکھائیں\" کے ساتھ)، ہٹائے گئے حصے اور بعد کی تبدیلی۔ نیا: \"اصل سے موازنہ کریں\"۔"
+    "sha256": "3663f0afdc5810e6151896bd5140e51824c690a805f2069ab61592612e27cac5",
+    "notes_en": "Fixed: the \"Don't share this code\" and banking-call warnings no longer appear without a real call, and calls from your saved contacts never trigger them.",
+    "notes_ar": "إصلاح: لم يعد تحذير \"لا تشارك هذا الرمز\" وتحذير مكالمات البنوك يظهران دون مكالمة حقيقية، ومكالمات جهات اتصالك المحفوظة لا تسببهما.",
+    "notes_ur": "درست: \"یہ کوڈ شیئر نہ کریں\" اور بینکنگ کال کی وارننگ اب بغیر اصل کال کے نہیں آتیں، اور آپ کے محفوظ رابطوں کی کالز پر بھی نہیں آتیں۔"
   },
   "contacts": [
     {
