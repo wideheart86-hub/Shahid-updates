@@ -1,6 +1,6 @@
 {
-  "version": 52,
-  "updated": "2026-12-04",
+  "version": 53,
+  "updated": "2026-12-05",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -376,27 +376,9 @@
       "url": "https://24.ae/article/972464/تحذير-مصرفي-الذكاء-الاصطناعي-يضاعف-فرص-الاحتيال-الإلكتروني",
       "image": "",
       "source": "24.ae",
-      "ts": 1796313600,
+      "ts": 1796361780,
       "lang": "ar",
       "summary": "حذر القطاع المصرفي الألماني من قدرة الذكاء الاصطناعي على منح المحتالين فرصاً أكبر لتطوير أساليبهم، وتنفيذ هجماتهم بسرعة، ما يزيد التحديات أمام حماية المستهلكين."
-    },
-    {
-      "title": "تحذير مصرفي: الذكاء الاصطناعي يضاعف فرص الاحتيال الالكتروني",
-      "url": "https://24.ae/article/972464/تحذير-مصرفي-الذكاء-الاصطناعي-يضاعف-فرص-الاحتيال-الالكتروني",
-      "image": "",
-      "source": "24.ae",
-      "ts": 1796313600,
-      "lang": "ar",
-      "summary": "حذر القطاع المصرفي الألماني من قدرة الذكاء الاصطناعي على منح المحتالين فرص أكبر لتطوير أساليبهم، وتنفيذ هجماتهم بسرعة، ما يزيد التحديات أمام حماية المستهلكين."
-    },
-    {
-      "title": "Fake QR codes spotted on Abu Dhabi parking machines, Q Mobility warns",
-      "url": "https://www.khaleejtimes.com/uae/fake-qr-codes-spotted-on-abu-dhabi-parking-machines-q-mobility-warns",
-      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-01/shihjai7/Mawaqif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=fill&fill=blur",
-      "source": "khaleejtimes.com",
-      "ts": 1796270760,
-      "lang": "en",
-      "summary": "The operator of Darb says unauthorised stickers attached to payment devices may send users to fraudulent websites that steal personal and banking data ..."
     },
     {
       "title": "369 مليون يورو خسائر احتيال بنكي في بلجيكا",
@@ -415,6 +397,24 @@
       "ts": 1796179500,
       "lang": "ar",
       "summary": "كشف البنك الوطني البلجيكي عن ارتفاع عمليات الاحتيال المصرفي في بلجيكا العام الماضي بنسبة 35% .وأوضح البنك أن الخسائر الناتجة عن هذه العمليات بلغت 369 مليون يورو مشيرا إلى أن العام الماضي شهد تسجيل نحو ..."
+    },
+    {
+      "title": "UAE doctor warns against social media scams targeting cancer patients",
+      "url": "https://www.gulftoday.ae/news/2026/11/30/uae-doctor-warns-against-social-media-scams-targeting-cancer-patients",
+      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/30/1130827.webp",
+      "source": "gulftoday.ae",
+      "ts": 1796047980,
+      "lang": "en",
+      "summary": "Professor Humaid Bin Harmal Al Shamsi, Head of Oncology Division at Emirates Medical Association and Professor of Oncology at Gulf Medical University, ..."
+    },
+    {
+      "title": "احتيال بـ «فلاتر خبيثة».. تطبيقات لتجميل الصور تسرق بيانات مستخدميها",
+      "url": "https://www.emaratalyoum.com/local-section/other/KFNSFBRI5ZJVPGHUNYG3ZWUPVI/",
+      "image": "https://www.emaratalyoum.com/resizer/v2/FWTDA7T6S5BPVCI533RIYQISCI.jpg?auth=b3f69dd69971394158b8f272087826496fd92de82b66e748cc66b60ec85e76d0&width=800&height=450&focal=542%2C428",
+      "source": "emaratalyoum.com",
+      "ts": 1795694760,
+      "lang": "ar",
+      "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
     }
   ],
   "bad_apps": [],
