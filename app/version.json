@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "2.25.3",
-  "notes_en": "Fixed: the \"Don't share this code\" and banking-call warnings no longer appear without a real call, and calls from your saved contacts never trigger them.",
-  "notes_ar": "إصلاح: لم يعد تحذير \"لا تشارك هذا الرمز\" وتحذير مكالمات البنوك يظهران دون مكالمة حقيقية، ومكالمات جهات اتصالك المحفوظة لا تسببهما.",
-  "notes_ur": "درست: \"یہ کوڈ شیئر نہ کریں\" اور بینکنگ کال کی وارننگ اب بغیر اصل کال کے نہیں آتیں، اور آپ کے محفوظ رابطوں کی کالز پر بھی نہیں آتیں۔"
+  "versionCode": 58,
+  "versionName": "2.25.4",
+  "notes_en": "New: SHAHID warns about forms, free websites and shared links where anyone can publish, checks when a website was created, and helps you fill in forms safely with a tracking email.",
+  "notes_ar": "جديد: يحذرك شاهد من النماذج والمواقع المجانية والروابط المشتركة التي يستطيع أي شخص النشر فيها، ويتحقق متى أنشئ الموقع، ويساعدك على تعبئة النماذج بأمان ببريد تتبع.",
+  "notes_ur": "نیا: شاہد ایسے فارمز، مفت ویب سائٹس اور شیئر لنکس سے خبردار کرتا ہے جہاں کوئی بھی شائع کر سکتا ہے، دیکھتا ہے کہ ویب سائٹ کب بنی، اور ٹریکنگ ای میل کے ساتھ فارم محفوظ طریقے سے بھرنے میں مدد کرتا ہے۔"
 }
