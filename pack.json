@@ -1,5 +1,5 @@
 {
-  "version": 53,
+  "version": 54,
   "updated": "2026-12-05",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -381,6 +381,15 @@
       "summary": "حذر القطاع المصرفي الألماني من قدرة الذكاء الاصطناعي على منح المحتالين فرصاً أكبر لتطوير أساليبهم، وتنفيذ هجماتهم بسرعة، ما يزيد التحديات أمام حماية المستهلكين."
     },
     {
+      "title": "Fake QR codes spotted on Abu Dhabi parking machines, Q Mobility warns",
+      "url": "https://www.khaleejtimes.com/uae/fake-qr-codes-spotted-on-abu-dhabi-parking-machines-q-mobility-warns",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-01/shihjai7/Mawaqif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=fill&fill=blur",
+      "source": "khaleejtimes.com",
+      "ts": 1796270760,
+      "lang": "en",
+      "summary": "The operator of Darb says unauthorised stickers attached to payment devices may send users to fraudulent websites that steal personal and banking data ..."
+    },
+    {
       "title": "369 مليون يورو خسائر احتيال بنكي في بلجيكا",
       "url": "https://www.emaratalyoum.com/business/local/NOZHDT7JBRLOVJGHHXAYTJH5MI/",
       "image": "https://www.emaratalyoum.com/pf/resources/logos/logo-2023-1200x630.png?d=24",
@@ -406,15 +415,6 @@
       "ts": 1796047980,
       "lang": "en",
       "summary": "Professor Humaid Bin Harmal Al Shamsi, Head of Oncology Division at Emirates Medical Association and Professor of Oncology at Gulf Medical University, ..."
-    },
-    {
-      "title": "احتيال بـ «فلاتر خبيثة».. تطبيقات لتجميل الصور تسرق بيانات مستخدميها",
-      "url": "https://www.emaratalyoum.com/local-section/other/KFNSFBRI5ZJVPGHUNYG3ZWUPVI/",
-      "image": "https://www.emaratalyoum.com/resizer/v2/FWTDA7T6S5BPVCI533RIYQISCI.jpg?auth=b3f69dd69971394158b8f272087826496fd92de82b66e748cc66b60ec85e76d0&width=800&height=450&focal=542%2C428",
-      "source": "emaratalyoum.com",
-      "ts": 1795694760,
-      "lang": "ar",
-      "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
     }
   ],
   "bad_apps": [],
@@ -5416,13 +5416,13 @@
     }
   ],
   "app": {
-    "versionCode": 57,
-    "versionName": "2.25.3",
+    "versionCode": 58,
+    "versionName": "2.25.4",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "3663f0afdc5810e6151896bd5140e51824c690a805f2069ab61592612e27cac5",
-    "notes_en": "Fixed: the \"Don't share this code\" and banking-call warnings no longer appear without a real call, and calls from your saved contacts never trigger them.",
-    "notes_ar": "إصلاح: لم يعد تحذير \"لا تشارك هذا الرمز\" وتحذير مكالمات البنوك يظهران دون مكالمة حقيقية، ومكالمات جهات اتصالك المحفوظة لا تسببهما.",
-    "notes_ur": "درست: \"یہ کوڈ شیئر نہ کریں\" اور بینکنگ کال کی وارننگ اب بغیر اصل کال کے نہیں آتیں، اور آپ کے محفوظ رابطوں کی کالز پر بھی نہیں آتیں۔"
+    "sha256": "0010e95207d24bd4f664651aa455d6d7b29566d21c01f98d2b72031340c618fe",
+    "notes_en": "New: SHAHID warns about forms, free websites and shared links where anyone can publish, checks when a website was created, and helps you fill in forms safely with a tracking email.",
+    "notes_ar": "جديد: يحذرك شاهد من النماذج والمواقع المجانية والروابط المشتركة التي يستطيع أي شخص النشر فيها، ويتحقق متى أنشئ الموقع، ويساعدك على تعبئة النماذج بأمان ببريد تتبع.",
+    "notes_ur": "نیا: شاہد ایسے فارمز، مفت ویب سائٹس اور شیئر لنکس سے خبردار کرتا ہے جہاں کوئی بھی شائع کر سکتا ہے، دیکھتا ہے کہ ویب سائٹ کب بنی، اور ٹریکنگ ای میل کے ساتھ فارم محفوظ طریقے سے بھرنے میں مدد کرتا ہے۔"
   },
   "contacts": [
     {
