@@ -1,8 +1,17 @@
 [
   {
-    "title": "تحذير مصرفي: الذكاء الاصطناعي يضاعف فرص الاحتيال الإلكتروني",
-    "url": "https://24.ae/article/972464/تحذير-مصرفي-الذكاء-الاصطناعي-يضاعف-فرص-الاحتيال-الإلكتروني",
+    "title": "تفكيك مركز للجرائم الإلكترونية في سريلانكا وتوقيف 120 شخصاً",
+    "url": "https://www.alkhaleej.ae/2026-12-06/منوعات/محطات/تفكيك-مركز-للجرائم-الإلكترونية-في-سريلانكا-وتوقيف-120-شخصا",
     "image": "",
+    "lang": "ar",
+    "summary": "أعلنت الشرطة السريلانكية، الأحد، توقيف 120 شخصاً، جميعهم من جنسيات أجنبية، خلال مداهمة مركز للاحتيال الإلكتروني في العاصمة كولومبو. وأوضحت الشرطة في بيان أن العملية نُفذت الجمعة، استناداً إلى معلومات ...",
+    "source": "alkhaleej.ae",
+    "ts": 1796497560
+  },
+  {
+    "title": "تحذير مصرفي: الذكاء الاصطناعي يضاعف فرص الاحتيال الإلكتروني",
+    "url": "https://24.ae/article/972464/",
+    "image": "https://24.ae/images/2026/12/202612415363498TG.jpg",
     "lang": "ar",
     "summary": "حذر القطاع المصرفي الألماني من قدرة الذكاء الاصطناعي على منح المحتالين فرصاً أكبر لتطوير أساليبهم، وتنفيذ هجماتهم بسرعة، ما يزيد التحديات أمام حماية المستهلكين.",
     "source": "24.ae",
@@ -34,14 +43,5 @@
     "summary": "كشف البنك الوطني البلجيكي عن ارتفاع عمليات الاحتيال المصرفي في بلجيكا العام الماضي بنسبة 35% .وأوضح البنك أن الخسائر الناتجة عن هذه العمليات بلغت 369 مليون يورو مشيرا إلى أن العام الماضي شهد تسجيل نحو ...",
     "source": "wam.ae",
     "ts": 1796179500
-  },
-  {
-    "title": "UAE doctor warns against social media scams targeting cancer patients",
-    "url": "https://www.gulftoday.ae/news/2026/11/30/uae-doctor-warns-against-social-media-scams-targeting-cancer-patients",
-    "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/30/1130827.webp",
-    "lang": "en",
-    "summary": "Professor Humaid Bin Harmal Al Shamsi, Head of Oncology Division at Emirates Medical Association and Professor of Oncology at Gulf Medical University, ...",
-    "source": "gulftoday.ae",
-    "ts": 1796047980
   }
 ]

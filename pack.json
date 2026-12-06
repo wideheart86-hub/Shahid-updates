@@ -1,6 +1,6 @@
 {
-  "version": 54,
-  "updated": "2026-12-05",
+  "version": 55,
+  "updated": "2026-12-06",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -10,6 +10,14 @@
     {
       "domain": "tcsz.top",
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
+    },
+    {
+      "domain": "qn-track-au.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "almasar-ksa.com",
+      "source": "OpenPhish: may target GCC users"
     },
     {
       "domain": "ae-emiratespost-login.live",
@@ -84,55 +92,63 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "gwsncz.top",
+      "domain": "tr.ee",
       "source": "OpenPhish"
     },
     {
-      "domain": "erlval-sas.com",
+      "domain": "477819.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "mpwjs.cc",
+      "domain": "u.gy",
       "source": "OpenPhish"
     },
     {
-      "domain": "craftum.io",
+      "domain": "hoteltodoincluido.org",
       "source": "OpenPhish"
     },
     {
-      "domain": "ceroaeroi.help",
+      "domain": "teaqwt.homes",
       "source": "OpenPhish"
     },
     {
-      "domain": "amplify.app",
+      "domain": "nightmirror.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "media-agency-manage.com",
+      "domain": "systeme.io",
       "source": "OpenPhish"
     },
     {
-      "domain": "36503888.com",
+      "domain": "briopl.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "0365tt.com",
+      "domain": "connectdappspro.live",
       "source": "OpenPhish"
     },
     {
-      "domain": "weeblysite.com",
+      "domain": "nextstepweb.org",
       "source": "OpenPhish"
     },
     {
-      "domain": "6e960cfc01e049.de",
+      "domain": "intiveo.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.ss",
+      "domain": "intv.io",
       "source": "OpenPhish"
     },
     {
-      "domain": "lfdcs.cc",
+      "domain": "basar-saint-ave.fr",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "l2w5e7r9t0y3u6i8.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "iglarchiv.de",
       "source": "OpenPhish"
     },
     {
@@ -140,31 +156,123 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "qrcodeveloper.com",
+      "domain": "lxi.be",
       "source": "OpenPhish"
     },
     {
-      "domain": "id7365.com",
+      "domain": "ibuypostoffices.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "suzuki-seikei.com",
+      "domain": "webuypostoffices.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "vodafone-dachau.de",
+      "domain": "orrofunlive.pro",
       "source": "OpenPhish"
     },
     {
-      "domain": "0365oo.com",
+      "domain": "robiox.com.gr",
       "source": "OpenPhish"
     },
     {
-      "domain": "flyn.im",
+      "domain": "roblox.rw",
       "source": "OpenPhish"
     },
     {
-      "domain": "eventshouse.app",
+      "domain": "weeblysite.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "whatsappbusinesscloud.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "g5.lu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fuzzyasteroid.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rialona.at",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rasmes.at",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "business-manage-agency.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "peoplehello.ru",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lhttps-www--roblox.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "imtokendly.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.kz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "webadorsite.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "amorevip.vip",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "itilupdates.com.au",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "certyis.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "5157444.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bet365bonus.it",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bet365-giochi.it",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bet365online.it",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bet365win.online",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "chtme.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bet365-slots.it",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mizuhoscfglobal.com",
       "source": "OpenPhish"
     },
     {
@@ -172,75 +280,111 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "3011663.com",
+      "domain": "codeandcanvas.io",
       "source": "OpenPhish"
     },
     {
-      "domain": "mistechy.com",
+      "domain": "nmdf.in",
       "source": "OpenPhish"
     },
     {
-      "domain": "connecte-access.com",
+      "domain": "ws-xzhatpp.my",
       "source": "OpenPhish"
     },
     {
-      "domain": "rehost.page",
+      "domain": "roblox.ly",
       "source": "OpenPhish"
     },
     {
-      "domain": "kntn.ly",
+      "domain": "framer.website",
       "source": "OpenPhish"
     },
     {
-      "domain": "ceruxi.top",
+      "domain": "bonoshub.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "medicalneighbor.com",
+      "domain": "zynthevarion.pro",
       "source": "OpenPhish"
     },
     {
-      "domain": "supportsite.help",
+      "domain": "cerboti.top",
       "source": "OpenPhish"
     },
     {
-      "domain": "bumbudapurkita.com",
+      "domain": "ceruos.top",
       "source": "OpenPhish"
     },
     {
-      "domain": "viewcert.in",
+      "domain": "websuites.io",
       "source": "OpenPhish"
     },
     {
-      "domain": "jcqscx.asia",
+      "domain": "kleinenzegen.de",
       "source": "OpenPhish"
     },
     {
-      "domain": "madethis.website",
+      "domain": "ws-saosaofapp.icu",
       "source": "OpenPhish"
     },
     {
-      "domain": "bet-maibaoma.cc",
+      "domain": "foroshgahma.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "surakshahospitals.com",
+      "domain": "nepbe.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "deregenbooglievegem.be",
+      "domain": "956473coinbase.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "toycompany.com.br",
+      "domain": "irarities.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "vwwv-roblox.co",
+      "domain": "wasmer.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "epicgenetics.com",
+      "domain": "consultaserasa.online",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "traxx.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bytrade.finance",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fontv.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "zooxy.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "gktechguvenlik.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "pstmrk.it",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mihugsub.shop",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "echalla.men",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hostel.town",
       "source": "OpenPhish"
     }
   ],
@@ -372,9 +516,18 @@
   ],
   "news": [
     {
-      "title": "تحذير مصرفي: الذكاء الاصطناعي يضاعف فرص الاحتيال الإلكتروني",
-      "url": "https://24.ae/article/972464/تحذير-مصرفي-الذكاء-الاصطناعي-يضاعف-فرص-الاحتيال-الإلكتروني",
+      "title": "تفكيك مركز للجرائم الإلكترونية في سريلانكا وتوقيف 120 شخصاً",
+      "url": "https://www.alkhaleej.ae/2026-12-06/منوعات/محطات/تفكيك-مركز-للجرائم-الإلكترونية-في-سريلانكا-وتوقيف-120-شخصا",
       "image": "",
+      "source": "alkhaleej.ae",
+      "ts": 1796497560,
+      "lang": "ar",
+      "summary": "أعلنت الشرطة السريلانكية، الأحد، توقيف 120 شخصاً، جميعهم من جنسيات أجنبية، خلال مداهمة مركز للاحتيال الإلكتروني في العاصمة كولومبو. وأوضحت الشرطة في بيان أن العملية نُفذت الجمعة، استناداً إلى معلومات ..."
+    },
+    {
+      "title": "تحذير مصرفي: الذكاء الاصطناعي يضاعف فرص الاحتيال الإلكتروني",
+      "url": "https://24.ae/article/972464/",
+      "image": "https://24.ae/images/2026/12/202612415363498TG.jpg",
       "source": "24.ae",
       "ts": 1796361780,
       "lang": "ar",
@@ -406,15 +559,6 @@
       "ts": 1796179500,
       "lang": "ar",
       "summary": "كشف البنك الوطني البلجيكي عن ارتفاع عمليات الاحتيال المصرفي في بلجيكا العام الماضي بنسبة 35% .وأوضح البنك أن الخسائر الناتجة عن هذه العمليات بلغت 369 مليون يورو مشيرا إلى أن العام الماضي شهد تسجيل نحو ..."
-    },
-    {
-      "title": "UAE doctor warns against social media scams targeting cancer patients",
-      "url": "https://www.gulftoday.ae/news/2026/11/30/uae-doctor-warns-against-social-media-scams-targeting-cancer-patients",
-      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/30/1130827.webp",
-      "source": "gulftoday.ae",
-      "ts": 1796047980,
-      "lang": "en",
-      "summary": "Professor Humaid Bin Harmal Al Shamsi, Head of Oncology Division at Emirates Medical Association and Professor of Oncology at Gulf Medical University, ..."
     }
   ],
   "bad_apps": [],
