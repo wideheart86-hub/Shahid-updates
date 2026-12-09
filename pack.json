@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "updated": "2026-12-09",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -377,15 +377,6 @@
       "summary": "The feature will pause suspicious chats and offer information, including the sender's location and whether the recipient shares any groups with them ..."
     },
     {
-      "title": "واتساب يحمي مستخدميه من الاحتيال.. كيف ذلك؟",
-      "url": "https://www.albayan.ae/technology/science-technology/software-saas/1570213",
-      "image": "https://www.albayan.ae/assets/images/2026/12/08/5447944.jpg",
-      "source": "albayan.ae",
-      "ts": 1796703540,
-      "lang": "ar",
-      "summary": "في خطوة جديدة لتعزيز حماية المستخدمين من عمليات الاحتيال الإلكتروني، بدأت شركة «ميتا» طرح ميزة أمنية جديدة في تطبيق «وات ..."
-    },
-    {
       "title": "شعر مستعار وفساتين في احتيال صحي بقيمة 730 مليون دولار.. اتهام 30 فنزويلياً في أميركا",
       "url": "https://www.emaratalyoum.com/politics/VQNGFFWBGREHZLOTNR62GMRXQI/",
       "image": "https://www.emaratalyoum.com/resizer/v2/3LWOJ5ILPRCKBB7YQNQHBSANSM.webp?auth=9c65d8bb6b46b7bda8429008e051ab7064a25d5972f45043f5be4acd339b2bff&width=800&height=450&smart=true",
@@ -411,6 +402,15 @@
       "ts": 1796270760,
       "lang": "en",
       "summary": "The operator of Darb says unauthorised stickers attached to payment devices may send users to fraudulent websites that steal personal and banking data ..."
+    },
+    {
+      "title": "احتيال بـ «فلاتر خبيثة».. تطبيقات لتجميل الصور تسرق بيانات مستخدميها",
+      "url": "https://www.emaratalyoum.com/local-section/other/KFNSFBRI5ZJVPGHUNYG3ZWUPVI/",
+      "image": "https://www.emaratalyoum.com/resizer/v2/FWTDA7T6S5BPVCI533RIYQISCI.jpg?auth=b3f69dd69971394158b8f272087826496fd92de82b66e748cc66b60ec85e76d0&width=800&height=450&focal=542%2C428",
+      "source": "emaratalyoum.com",
+      "ts": 1795694760,
+      "lang": "ar",
+      "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
     }
   ],
   "bad_apps": [],
@@ -5412,13 +5412,13 @@
     }
   ],
   "app": {
-    "versionCode": 58,
-    "versionName": "2.25.4",
+    "versionCode": 59,
+    "versionName": "2.25.5",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "0010e95207d24bd4f664651aa455d6d7b29566d21c01f98d2b72031340c618fe",
-    "notes_en": "New: SHAHID warns about forms, free websites and shared links where anyone can publish, checks when a website was created, and helps you fill in forms safely with a tracking email.",
-    "notes_ar": "جديد: يحذرك شاهد من النماذج والمواقع المجانية والروابط المشتركة التي يستطيع أي شخص النشر فيها، ويتحقق متى أنشئ الموقع، ويساعدك على تعبئة النماذج بأمان ببريد تتبع.",
-    "notes_ur": "نیا: شاہد ایسے فارمز، مفت ویب سائٹس اور شیئر لنکس سے خبردار کرتا ہے جہاں کوئی بھی شائع کر سکتا ہے، دیکھتا ہے کہ ویب سائٹ کب بنی، اور ٹریکنگ ای میل کے ساتھ فارم محفوظ طریقے سے بھرنے میں مدد کرتا ہے۔"
+    "sha256": "4ba02db252d48843026992301bebc314b969a8ca2bcfcb05623b9df30601b2c3",
+    "notes_en": "Fixed: after Continue, Back returns to the app the link came from. Links you mark as a false alarm now open straight away from the same app (Settings > Trusted links).",
+    "notes_ar": "إصلاح: بعد \"متابعة\" يعيدك زر الرجوع إلى التطبيق الذي جاء منه الرابط. والروابط التي تصفها بأنها إنذار خاطئ تفتح الآن مباشرة من التطبيق نفسه (الإعدادات > الروابط الموثوقة).",
+    "notes_ur": "درست: \"جاری رکھیں\" کے بعد بیک بٹن آپ کو اسی ایپ پر واپس لے جاتا ہے جہاں سے لنک آیا۔ جن لنکس کو آپ غلط انتباہ کہیں وہ اب اسی ایپ سے سیدھے کھلتے ہیں (ترتیبات > قابل اعتماد لنکس)۔"
   },
   "contacts": [
     {

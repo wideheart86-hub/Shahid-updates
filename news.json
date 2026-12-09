@@ -9,15 +9,6 @@
     "ts": 1796731200
   },
   {
-    "title": "واتساب يحمي مستخدميه من الاحتيال.. كيف ذلك؟",
-    "url": "https://www.albayan.ae/technology/science-technology/software-saas/1570213",
-    "image": "https://www.albayan.ae/assets/images/2026/12/08/5447944.jpg",
-    "lang": "ar",
-    "summary": "في خطوة جديدة لتعزيز حماية المستخدمين من عمليات الاحتيال الإلكتروني، بدأت شركة «ميتا» طرح ميزة أمنية جديدة في تطبيق «وات ...",
-    "source": "albayan.ae",
-    "ts": 1796703540
-  },
-  {
     "title": "شعر مستعار وفساتين في احتيال صحي بقيمة 730 مليون دولار.. اتهام 30 فنزويلياً في أميركا",
     "url": "https://www.emaratalyoum.com/politics/VQNGFFWBGREHZLOTNR62GMRXQI/",
     "image": "https://www.emaratalyoum.com/resizer/v2/3LWOJ5ILPRCKBB7YQNQHBSANSM.webp?auth=9c65d8bb6b46b7bda8429008e051ab7064a25d5972f45043f5be4acd339b2bff&width=800&height=450&smart=true",
@@ -43,5 +34,14 @@
     "summary": "The operator of Darb says unauthorised stickers attached to payment devices may send users to fraudulent websites that steal personal and banking data ...",
     "source": "khaleejtimes.com",
     "ts": 1796270760
+  },
+  {
+    "title": "احتيال بـ «فلاتر خبيثة».. تطبيقات لتجميل الصور تسرق بيانات مستخدميها",
+    "url": "https://www.emaratalyoum.com/local-section/other/KFNSFBRI5ZJVPGHUNYG3ZWUPVI/",
+    "image": "https://www.emaratalyoum.com/resizer/v2/FWTDA7T6S5BPVCI533RIYQISCI.jpg?auth=b3f69dd69971394158b8f272087826496fd92de82b66e748cc66b60ec85e76d0&width=800&height=450&focal=542%2C428",
+    "lang": "ar",
+    "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية.",
+    "source": "emaratalyoum.com",
+    "ts": 1795694760
   }
 ]
