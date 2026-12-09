@@ -559,6 +559,15 @@
    "url": "https://www.vara.ae/en/licenses-and-register/public-register/mantra-finance-fze/"
   },
   {
+   "name": "7TX FINTECH VIRTUAL ASSETS EXCHANGE SERVICES L.L.C",
+   "reg": "VARA",
+   "type": "VASP Licence",
+   "status": "Active",
+   "ref": "VL/24/12/002",
+   "site": "ofza.com",
+   "url": "https://www.vara.ae/en/licenses-and-register/public-register/7tx-fintech-virtual-assets-exchange-services-llc/"
+  },
+  {
    "name": "Tokinvest DMCC",
    "reg": "VARA",
    "type": "VASP Licence",
@@ -566,15 +575,6 @@
    "ref": "VL/2024/12/004",
    "site": "tokinvest.capital",
    "url": "https://www.vara.ae/en/licenses-and-register/public-register/tokinvest-dmcc/"
-  },
-  {
-   "name": "OFZA Fintech Virtual Asset Exchange Services LLC",
-   "reg": "VARA",
-   "type": "VASP Licence",
-   "status": "Active",
-   "ref": "VL/24/12/002",
-   "site": "ofza.com",
-   "url": "https://www.vara.ae/en/licenses-and-register/public-register/ofza-fintech-virtual-asset-exchange-services-llc/"
   },
   {
    "name": "Zand Bank P.J.S.C.",
@@ -1090,5 +1090,5 @@
    "url": "https://www.adgm.com/media/announcements/fsra-alerts-the-public-to-false-and-misleading-claims-made-by-nour-partners"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }

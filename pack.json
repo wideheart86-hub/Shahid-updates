@@ -1,6 +1,6 @@
 {
-  "version": 57,
-  "updated": "2026-12-08",
+  "version": 58,
+  "updated": "2026-12-09",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -10,18 +10,6 @@
     {
       "domain": "tcsz.top",
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
-    },
-    {
-      "domain": "wi-track-au.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "wo-track-au.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "wu-track-au.com",
-      "source": "OpenPhish: may target GCC users"
     },
     {
       "domain": "ae-emiratespost-login.live",
@@ -96,35 +84,19 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "computadorasbuenas.com.mx",
+      "domain": "roblox.com.pt",
       "source": "OpenPhish"
     },
     {
-      "domain": "media-agency-manage.com",
+      "domain": "wasmer.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "greenseedcare.com",
+      "domain": "anchoredgetechno.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "u.gy",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "tr.ee",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.ss",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "logil.my",
+      "domain": "pay-swisspost.com",
       "source": "OpenPhish"
     },
     {
@@ -132,183 +104,19 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "hostel.town",
+      "domain": "tcpea.help",
       "source": "OpenPhish"
     },
     {
-      "domain": "pundheq.top",
+      "domain": "updatearubaspidopt2.beer",
       "source": "OpenPhish"
     },
     {
-      "domain": "apple-w.top",
+      "domain": "xelasiz.at",
       "source": "OpenPhish"
     },
     {
-      "domain": "tailoper.at",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "notice-video7876.info",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "13367744.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "365etop4.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "assstewq.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bolt.host",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "lnk.sk",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "teaqwu.homes",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "galizoz.shop",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "frcpisco.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "dh-l-delivery.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "supportsite.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "flazio.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "dcprint.in",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "typedream.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.pt",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "labsetid.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "turborocks.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "solutiq.africa",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "sharemyhtml.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "business-manage-agency.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "goo.su",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "beget.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "iceiy.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "365e06.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "chtme.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "b35uu.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "winters-gifts.casa",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "diluxem.shop",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "serv00.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ly",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "robiox.com.gr",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "usps-reschedule-delivery.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "steam-achievments.site",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "getexodus.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "contabostorage.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "phonedoctorbiz.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ss",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whatsappfacebook.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mailstatusquo.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "safetysportswear.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "g5.lu",
+      "domain": "programme-my-video.com",
       "source": "OpenPhish"
     },
     {
@@ -316,27 +124,119 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "docs-mail.my",
+      "domain": "whf.bz",
       "source": "OpenPhish"
     },
     {
-      "domain": "amar777.net",
+      "domain": "bitfastdealfx.sbs",
       "source": "OpenPhish"
     },
     {
-      "domain": "bip-39.top",
+      "domain": "br-bet365.bet",
       "source": "OpenPhish"
     },
     {
-      "domain": "bip-39.xyz",
+      "domain": "media-agency-manage.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "3652vipf.com",
+      "domain": "oo365756.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "wasmer.app",
+      "domain": "25365y.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "diemengvip.club",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "contabostorage.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "jepebanget.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "aconchegov.world",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "illustror.ink",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rgcstr.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mktools.ink",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ionoscloud.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "allegro-cbec.shop",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "allegrocbec.shop",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "snmsd.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "apple-account-check.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rapiditltd.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hdm.com.vn",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "to.lk",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "brjyaghoot.ir",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "dbet3653.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.et",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "urlto.me",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cindercartwheel.shop",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "acemarketingsol.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "arroz.site",
       "source": "OpenPhish"
     }
   ],
@@ -468,6 +368,15 @@
   ],
   "news": [
     {
+      "title": "WhatsApp launches Scam Alert feature to help spot fraudulent messages",
+      "url": "https://www.khaleejtimes.com/business/tech/whatsapp-launches-scam-alert-spot-fraudulent-messages",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/zI2i3uZeiMb_kD2aufnoPtMDT5M.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,4800,3200",
+      "source": "khaleejtimes.com",
+      "ts": 1796731200,
+      "lang": "en",
+      "summary": "The feature will pause suspicious chats and offer information, including the sender's location and whether the recipient shares any groups with them ..."
+    },
+    {
       "title": "واتساب يحمي مستخدميه من الاحتيال.. كيف ذلك؟",
       "url": "https://www.albayan.ae/technology/science-technology/software-saas/1570213",
       "image": "https://www.albayan.ae/assets/images/2026/12/08/5447944.jpg",
@@ -486,31 +395,22 @@
       "summary": "يوجه مدعون عامون فيدراليون في أميركا اتهامات إلى 30 مواطناً فنزويلياً وشخص آخر بتسجيل أكثر من 536 ألف شخص وهمي في برامج تأمين صحي مدعومة فيدرالياً."
     },
     {
-      "title": "تفكيك مركز للجرائم الإلكترونية في سريلانكا وتوقيف 120 شخصاً",
-      "url": "https://www.alkhaleej.ae/2026-12-06/منوعات/محطات/تفكيك-مركز-للجرائم-الإلكترونية-في-سريلانكا-وتوقيف-120-شخصا",
-      "image": "",
-      "source": "alkhaleej.ae",
-      "ts": 1796548080,
+      "title": "تحذير مصرفي: الذكاء الاصطناعي يضاعف فرص الاحتيال الإلكتروني",
+      "url": "https://24.ae/article/972464/",
+      "image": "https://24.ae/images/2026/12/202612415363498TG.jpg",
+      "source": "24.ae",
+      "ts": 1796361780,
       "lang": "ar",
-      "summary": "أعلنت الشرطة السريلانكية، الأحد، توقيف 120 شخصاً، جميعهم من جنسيات أجنبية، خلال مداهمة مركز للاحتيال الإلكتروني في العاصمة كولومبو. وأوضحت الشرطة في بيان أن العملية نُفذت الجمعة، استناداً إلى معلومات ..."
+      "summary": "حذر القطاع المصرفي الألماني من قدرة الذكاء الاصطناعي على منح المحتالين فرصاً أكبر لتطوير أساليبهم، وتنفيذ هجماتهم بسرعة، ما يزيد التحديات أمام حماية المستهلكين."
     },
     {
-      "title": "369 مليون يورو عمليات احتيال بنكي في بلجيكا 2025",
-      "url": "https://www.wam.ae/ar/article/c3js4hg-369-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%8A%D9%88%D8%B1%D9%88-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%A8%D9%86%D9%83%D9%8A-%D8%A8%D9%84%D8%AC%D9%8A%D9%83%D8%A7-2025",
-      "image": "https://www.wam.ae/assets/images/logo/logo.png",
-      "source": "wam.ae",
-      "ts": 1796179500,
-      "lang": "ar",
-      "summary": "كشف البنك الوطني البلجيكي عن ارتفاع عمليات الاحتيال المصرفي في بلجيكا العام الماضي بنسبة 35% .وأوضح البنك أن الخسائر الناتجة عن هذه العمليات بلغت 369 مليون يورو مشيرا إلى أن العام الماضي شهد تسجيل نحو ..."
-    },
-    {
-      "title": "UAE doctor warns against social media scams targeting cancer patients",
-      "url": "https://www.gulftoday.ae/news/2026/11/30/uae-doctor-warns-against-social-media-scams-targeting-cancer-patients",
-      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/30/1130827.webp",
-      "source": "gulftoday.ae",
-      "ts": 1796047980,
+      "title": "Fake QR codes spotted on Abu Dhabi parking machines, Q Mobility warns",
+      "url": "https://www.khaleejtimes.com/uae/fake-qr-codes-spotted-on-abu-dhabi-parking-machines-q-mobility-warns",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-01/shihjai7/Mawaqif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=fill&fill=blur",
+      "source": "khaleejtimes.com",
+      "ts": 1796270760,
       "lang": "en",
-      "summary": "Professor Humaid Bin Harmal Al Shamsi, Head of Oncology Division at Emirates Medical Association and Professor of Oncology at Gulf Medical University, ..."
+      "summary": "The operator of Darb says unauthorised stickers attached to payment devices may send users to fraudulent websites that steal personal and banking data ..."
     }
   ],
   "bad_apps": [],
@@ -1086,6 +986,15 @@
       "url": "https://www.vara.ae/en/licenses-and-register/public-register/mantra-finance-fze/"
     },
     {
+      "name": "7TX FINTECH VIRTUAL ASSETS EXCHANGE SERVICES L.L.C",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/24/12/002",
+      "site": "ofza.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/7tx-fintech-virtual-assets-exchange-services-llc/"
+    },
+    {
       "name": "Tokinvest DMCC",
       "reg": "VARA",
       "type": "VASP Licence",
@@ -1093,15 +1002,6 @@
       "ref": "VL/2024/12/004",
       "site": "tokinvest.capital",
       "url": "https://www.vara.ae/en/licenses-and-register/public-register/tokinvest-dmcc/"
-    },
-    {
-      "name": "OFZA Fintech Virtual Asset Exchange Services LLC",
-      "reg": "VARA",
-      "type": "VASP Licence",
-      "status": "Active",
-      "ref": "VL/24/12/002",
-      "site": "ofza.com",
-      "url": "https://www.vara.ae/en/licenses-and-register/public-register/ofza-fintech-virtual-asset-exchange-services-llc/"
     },
     {
       "name": "Zand Bank P.J.S.C.",

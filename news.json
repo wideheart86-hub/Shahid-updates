@@ -1,5 +1,14 @@
 [
   {
+    "title": "WhatsApp launches Scam Alert feature to help spot fraudulent messages",
+    "url": "https://www.khaleejtimes.com/business/tech/whatsapp-launches-scam-alert-spot-fraudulent-messages",
+    "image": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/zI2i3uZeiMb_kD2aufnoPtMDT5M.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,4800,3200",
+    "lang": "en",
+    "summary": "The feature will pause suspicious chats and offer information, including the sender's location and whether the recipient shares any groups with them ...",
+    "source": "khaleejtimes.com",
+    "ts": 1796731200
+  },
+  {
     "title": "واتساب يحمي مستخدميه من الاحتيال.. كيف ذلك؟",
     "url": "https://www.albayan.ae/technology/science-technology/software-saas/1570213",
     "image": "https://www.albayan.ae/assets/images/2026/12/08/5447944.jpg",
@@ -18,30 +27,21 @@
     "ts": 1796635020
   },
   {
-    "title": "تفكيك مركز للجرائم الإلكترونية في سريلانكا وتوقيف 120 شخصاً",
-    "url": "https://www.alkhaleej.ae/2026-12-06/منوعات/محطات/تفكيك-مركز-للجرائم-الإلكترونية-في-سريلانكا-وتوقيف-120-شخصا",
-    "image": "",
+    "title": "تحذير مصرفي: الذكاء الاصطناعي يضاعف فرص الاحتيال الإلكتروني",
+    "url": "https://24.ae/article/972464/",
+    "image": "https://24.ae/images/2026/12/202612415363498TG.jpg",
     "lang": "ar",
-    "summary": "أعلنت الشرطة السريلانكية، الأحد، توقيف 120 شخصاً، جميعهم من جنسيات أجنبية، خلال مداهمة مركز للاحتيال الإلكتروني في العاصمة كولومبو. وأوضحت الشرطة في بيان أن العملية نُفذت الجمعة، استناداً إلى معلومات ...",
-    "source": "alkhaleej.ae",
-    "ts": 1796548080
+    "summary": "حذر القطاع المصرفي الألماني من قدرة الذكاء الاصطناعي على منح المحتالين فرصاً أكبر لتطوير أساليبهم، وتنفيذ هجماتهم بسرعة، ما يزيد التحديات أمام حماية المستهلكين.",
+    "source": "24.ae",
+    "ts": 1796361780
   },
   {
-    "title": "369 مليون يورو عمليات احتيال بنكي في بلجيكا 2025",
-    "url": "https://www.wam.ae/ar/article/c3js4hg-369-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%8A%D9%88%D8%B1%D9%88-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%A8%D9%86%D9%83%D9%8A-%D8%A8%D9%84%D8%AC%D9%8A%D9%83%D8%A7-2025",
-    "image": "https://www.wam.ae/assets/images/logo/logo.png",
-    "lang": "ar",
-    "summary": "كشف البنك الوطني البلجيكي عن ارتفاع عمليات الاحتيال المصرفي في بلجيكا العام الماضي بنسبة 35% .وأوضح البنك أن الخسائر الناتجة عن هذه العمليات بلغت 369 مليون يورو مشيرا إلى أن العام الماضي شهد تسجيل نحو ...",
-    "source": "wam.ae",
-    "ts": 1796179500
-  },
-  {
-    "title": "UAE doctor warns against social media scams targeting cancer patients",
-    "url": "https://www.gulftoday.ae/news/2026/11/30/uae-doctor-warns-against-social-media-scams-targeting-cancer-patients",
-    "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/30/1130827.webp",
+    "title": "Fake QR codes spotted on Abu Dhabi parking machines, Q Mobility warns",
+    "url": "https://www.khaleejtimes.com/uae/fake-qr-codes-spotted-on-abu-dhabi-parking-machines-q-mobility-warns",
+    "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-01/shihjai7/Mawaqif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=fill&fill=blur",
     "lang": "en",
-    "summary": "Professor Humaid Bin Harmal Al Shamsi, Head of Oncology Division at Emirates Medical Association and Professor of Oncology at Gulf Medical University, ...",
-    "source": "gulftoday.ae",
-    "ts": 1796047980
+    "summary": "The operator of Darb says unauthorised stickers attached to payment devices may send users to fraudulent websites that steal personal and banking data ...",
+    "source": "khaleejtimes.com",
+    "ts": 1796270760
   }
 ]
