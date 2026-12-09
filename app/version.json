@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "2.25.4",
-  "notes_en": "New: SHAHID warns about forms, free websites and shared links where anyone can publish, checks when a website was created, and helps you fill in forms safely with a tracking email.",
-  "notes_ar": "جديد: يحذرك شاهد من النماذج والمواقع المجانية والروابط المشتركة التي يستطيع أي شخص النشر فيها، ويتحقق متى أنشئ الموقع، ويساعدك على تعبئة النماذج بأمان ببريد تتبع.",
-  "notes_ur": "نیا: شاہد ایسے فارمز، مفت ویب سائٹس اور شیئر لنکس سے خبردار کرتا ہے جہاں کوئی بھی شائع کر سکتا ہے، دیکھتا ہے کہ ویب سائٹ کب بنی، اور ٹریکنگ ای میل کے ساتھ فارم محفوظ طریقے سے بھرنے میں مدد کرتا ہے۔"
+  "versionCode": 59,
+  "versionName": "2.25.5",
+  "notes_en": "Fixed: after Continue, Back returns to the app the link came from. Links you mark as a false alarm now open straight away from the same app (Settings > Trusted links).",
+  "notes_ar": "إصلاح: بعد \"متابعة\" يعيدك زر الرجوع إلى التطبيق الذي جاء منه الرابط. والروابط التي تصفها بأنها إنذار خاطئ تفتح الآن مباشرة من التطبيق نفسه (الإعدادات > الروابط الموثوقة).",
+  "notes_ur": "درست: \"جاری رکھیں\" کے بعد بیک بٹن آپ کو اسی ایپ پر واپس لے جاتا ہے جہاں سے لنک آیا۔ جن لنکس کو آپ غلط انتباہ کہیں وہ اب اسی ایپ سے سیدھے کھلتے ہیں (ترتیبات > قابل اعتماد لنکس)۔"
 }
