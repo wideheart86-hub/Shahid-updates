@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "updated": "2026-12-10",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -356,13 +356,13 @@
   ],
   "news": [
     {
-      "title": "WhatsApp launches Scam Alert feature to help spot fraudulent messages",
-      "url": "https://www.khaleejtimes.com/business/tech/whatsapp-launches-scam-alert-spot-fraudulent-messages",
-      "image": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/zI2i3uZeiMb_kD2aufnoPtMDT5M.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,4800,3200",
-      "source": "khaleejtimes.com",
-      "ts": 1796731200,
-      "lang": "en",
-      "summary": "The feature will pause suspicious chats and offer information, including the sender's location and whether the recipient shares any groups with them ..."
+      "title": "\"واتساب\" يطلق ميزة جديدة للتحذير من عمليات الاحتيال",
+      "url": "https://www.albayan.ae/technology/tech-radar/1570779",
+      "image": "https://www.albayan.ae/assets/images/2026/12/10/5451714.jpg",
+      "source": "albayan.ae",
+      "ts": 1796860200,
+      "lang": "ar",
+      "summary": "أعلنت شركة \"ميتا\" عن إطلاق ميزة \"التحذير من الاحتيال\" (Fraud warning) الجديدة في تطبيق التراسل الفوري \"واتساب\" الشهير، و ..."
     },
     {
       "title": "شعر مستعار وفساتين في احتيال صحي بقيمة 730 مليون دولار.. اتهام 30 فنزويلياً في أميركا",
@@ -392,13 +392,13 @@
       "summary": "The operator of Darb says unauthorised stickers attached to payment devices may send users to fraudulent websites that steal personal and banking data ..."
     },
     {
-      "title": "احتيال بـ «فلاتر خبيثة».. تطبيقات لتجميل الصور تسرق بيانات مستخدميها",
-      "url": "https://www.emaratalyoum.com/local-section/other/KFNSFBRI5ZJVPGHUNYG3ZWUPVI/",
-      "image": "https://www.emaratalyoum.com/resizer/v2/FWTDA7T6S5BPVCI533RIYQISCI.jpg?auth=b3f69dd69971394158b8f272087826496fd92de82b66e748cc66b60ec85e76d0&width=800&height=450&focal=542%2C428",
-      "source": "emaratalyoum.com",
-      "ts": 1795694760,
-      "lang": "ar",
-      "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
+      "title": "Dubai court jails, fines and orders deportation of two men in Dh22.9-million fraud",
+      "url": "https://www.khaleejtimes.com/uae/crime/dubai-2-men-jailed-fined-deported-dh22-million-fraud",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-30/ji2m08tb/Screenshot-2026-11-30-at-8.13.17-AM.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=7,0,657,438",
+      "source": "khaleejtimes.com",
+      "ts": 1795989660,
+      "lang": "en",
+      "summary": "The money was intended for real estate and vehicles, but the assets were registered under one defendant’s name instead of the man who funded the purchases ..."
     }
   ],
   "bad_apps": [],
@@ -5400,13 +5400,13 @@
     }
   ],
   "app": {
-    "versionCode": 59,
-    "versionName": "2.25.5",
+    "versionCode": 61,
+    "versionName": "3.0.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "4ba02db252d48843026992301bebc314b969a8ca2bcfcb05623b9df30601b2c3",
-    "notes_en": "Fixed: after Continue, Back returns to the app the link came from. Links you mark as a false alarm now open straight away from the same app (Settings > Trusted links).",
-    "notes_ar": "إصلاح: بعد \"متابعة\" يعيدك زر الرجوع إلى التطبيق الذي جاء منه الرابط. والروابط التي تصفها بأنها إنذار خاطئ تفتح الآن مباشرة من التطبيق نفسه (الإعدادات > الروابط الموثوقة).",
-    "notes_ur": "درست: \"جاری رکھیں\" کے بعد بیک بٹن آپ کو اسی ایپ پر واپس لے جاتا ہے جہاں سے لنک آیا۔ جن لنکس کو آپ غلط انتباہ کہیں وہ اب اسی ایپ سے سیدھے کھلتے ہیں (ترتیبات > قابل اعتماد لنکس)۔"
+    "sha256": "92e1b61f9ce44967ff6cc2fd80e479fd6680975b0dbadb3f7dcf19ed32214fa6",
+    "notes_en": "SHAHID 3.0: a clearer home screen, your protection report for the last 7 or 30 days, and a guided tour of what's new. Message protection now reconnects by itself after an update or a restart, and Arabic and Urdu notifications line up on the right.",
+    "notes_ar": "شاهد 3.0: صفحة رئيسية أوضح، وتقرير حمايتك لآخر 7 أيام أو 30 يوما، وجولة إرشادية في الجديد. تعيد حماية الرسائل الاتصال تلقائيا بعد تحديث أو إعادة تشغيل الهاتف، وتظهر الإشعارات العربية من اليمين.",
+    "notes_ur": "شاہد 3.0: زیادہ واضح ہوم اسکرین، پچھلے 7 یا 30 دنوں کی آپ کی تحفظ رپورٹ، اور نئی چیزوں کا رہنما دورہ۔ پیغامات کا تحفظ اب اپ ڈیٹ یا ری اسٹارٹ کے بعد خود دوبارہ جڑتا ہے، اور اردو نوٹیفکیشنز دائیں طرف سے شروع ہوتے ہیں۔"
   },
   "contacts": [
     {
