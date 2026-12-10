@@ -1,6 +1,6 @@
 {
-  "version": 59,
-  "updated": "2026-12-09",
+  "version": 60,
+  "updated": "2026-12-10",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -84,99 +84,79 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "roblox.com.pt",
+      "domain": "weeblysite.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "wasmer.app",
+      "domain": "topup-diamonds.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "anchoredgetechno.com",
+      "domain": "business-hub-agency.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "pay-swisspost.com",
+      "domain": "amplify.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "craftum.io",
+      "domain": "business-partner-page.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "tcpea.help",
+      "domain": "mypi.co",
       "source": "OpenPhish"
     },
     {
-      "domain": "updatearubaspidopt2.beer",
+      "domain": "evil-alt.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "xelasiz.at",
+      "domain": "logicfinancial.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "programme-my-video.com",
+      "domain": "eventshouse.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.gr",
+      "domain": "onlinesecureportal.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "whf.bz",
+      "domain": "business-manage-agency.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "bitfastdealfx.sbs",
+      "domain": "krakenexg.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "br-bet365.bet",
+      "domain": "premiosonline.click",
       "source": "OpenPhish"
     },
     {
-      "domain": "media-agency-manage.com",
+      "domain": "psce.pw",
       "source": "OpenPhish"
     },
     {
-      "domain": "oo365756.com",
+      "domain": "iforgotdevice-ubicated.cfd",
       "source": "OpenPhish"
     },
     {
-      "domain": "25365y.cc",
+      "domain": "desaperu.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "diemengvip.club",
+      "domain": "applemapsrecovery.ink",
       "source": "OpenPhish"
     },
     {
-      "domain": "contabostorage.com",
+      "domain": "credolifesciences.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.ss",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "jepebanget.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "aconchegov.world",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "illustror.ink",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rgcstr.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mktools.ink",
+      "domain": "id75234.shop",
       "source": "OpenPhish"
     },
     {
@@ -184,59 +164,67 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "allegro-cbec.shop",
+      "domain": "roblox.com.ss",
       "source": "OpenPhish"
     },
     {
-      "domain": "allegrocbec.shop",
+      "domain": "creditosdeconsumo.help",
       "source": "OpenPhish"
     },
     {
-      "domain": "snmsd.top",
+      "domain": "dalel.org",
       "source": "OpenPhish"
     },
     {
-      "domain": "apple-account-check.com",
+      "domain": "afiqz.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "rapiditltd.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hdm.com.vn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "to.lk",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "brjyaghoot.ir",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "dbet3653.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "urlto.me",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cindercartwheel.shop",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "acemarketingsol.com",
+      "domain": "ecorporationsas.com.co",
       "source": "OpenPhish"
     },
     {
       "domain": "arroz.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fotocolombo.icu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "zzsyfzs.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "banchdicon.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "promos.co.in",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cleverapps.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ueya.mx",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "assistance-ui.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "teknorit.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "aebimooki.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "heyitsmevpsbro.com",
       "source": "OpenPhish"
     }
   ],
