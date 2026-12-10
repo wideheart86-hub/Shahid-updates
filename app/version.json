@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "2.25.5",
-  "notes_en": "Fixed: after Continue, Back returns to the app the link came from. Links you mark as a false alarm now open straight away from the same app (Settings > Trusted links).",
-  "notes_ar": "إصلاح: بعد \"متابعة\" يعيدك زر الرجوع إلى التطبيق الذي جاء منه الرابط. والروابط التي تصفها بأنها إنذار خاطئ تفتح الآن مباشرة من التطبيق نفسه (الإعدادات > الروابط الموثوقة).",
-  "notes_ur": "درست: \"جاری رکھیں\" کے بعد بیک بٹن آپ کو اسی ایپ پر واپس لے جاتا ہے جہاں سے لنک آیا۔ جن لنکس کو آپ غلط انتباہ کہیں وہ اب اسی ایپ سے سیدھے کھلتے ہیں (ترتیبات > قابل اعتماد لنکس)۔"
+  "versionCode": 61,
+  "versionName": "3.0.0",
+  "notes_en": "SHAHID 3.0: a clearer home screen, your protection report for the last 7 or 30 days, and a guided tour of what's new. Message protection now reconnects by itself after an update or a restart, and Arabic and Urdu notifications line up on the right.",
+  "notes_ar": "شاهد 3.0: صفحة رئيسية أوضح، وتقرير حمايتك لآخر 7 أيام أو 30 يوما، وجولة إرشادية في الجديد. تعيد حماية الرسائل الاتصال تلقائيا بعد تحديث أو إعادة تشغيل الهاتف، وتظهر الإشعارات العربية من اليمين.",
+  "notes_ur": "شاہد 3.0: زیادہ واضح ہوم اسکرین، پچھلے 7 یا 30 دنوں کی آپ کی تحفظ رپورٹ، اور نئی چیزوں کا رہنما دورہ۔ پیغامات کا تحفظ اب اپ ڈیٹ یا ری اسٹارٹ کے بعد خود دوبارہ جڑتا ہے، اور اردو نوٹیفکیشنز دائیں طرف سے شروع ہوتے ہیں۔"
 }
