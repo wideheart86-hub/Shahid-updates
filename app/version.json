@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "3.0.0",
-  "notes_en": "SHAHID 3.0: a clearer home screen, your protection report for the last 7 or 30 days, and a guided tour of what's new. Message protection now reconnects by itself after an update or a restart, and Arabic and Urdu notifications line up on the right.",
-  "notes_ar": "شاهد 3.0: صفحة رئيسية أوضح، وتقرير حمايتك لآخر 7 أيام أو 30 يوما، وجولة إرشادية في الجديد. تعيد حماية الرسائل الاتصال تلقائيا بعد تحديث أو إعادة تشغيل الهاتف، وتظهر الإشعارات العربية من اليمين.",
-  "notes_ur": "شاہد 3.0: زیادہ واضح ہوم اسکرین، پچھلے 7 یا 30 دنوں کی آپ کی تحفظ رپورٹ، اور نئی چیزوں کا رہنما دورہ۔ پیغامات کا تحفظ اب اپ ڈیٹ یا ری اسٹارٹ کے بعد خود دوبارہ جڑتا ہے، اور اردو نوٹیفکیشنز دائیں طرف سے شروع ہوتے ہیں۔"
+  "versionCode": 62,
+  "versionName": "3.1.0",
+  "notes_en": "SHAHID 3.1: home-screen widgets in three sizes. See if you're protected, and check a message, copied text or a QR code in one tap. Your report now also shows your total since you installed SHAHID: messages checked, how many had no warning signs, and scams caught. Help to keep SHAHID running in the background now matches your phone's brand.",
+  "notes_ar": "شاهد 3.1: أدوات مصغرة للشاشة الرئيسية بثلاثة أحجام. اعرف إن كنت محميا، وافحص رسالة أو نصا منسوخا أو رمز QR بلمسة واحدة. ويعرض تقريرك الآن أيضا مجموعك منذ تثبيت شاهد: الرسائل التي فحصت، وكم منها دون علامات تحذير، والاحتيالات التي كشفت. ومساعدة إبقاء شاهد يعمل في الخلفية تناسب الآن نوع هاتفك.",
+  "notes_ur": "شاہد 3.1: ہوم اسکرین کے لیے تین سائز کے ویجٹس۔ دیکھیں کہ آپ محفوظ ہیں، اور ایک ٹیپ میں پیغام، کاپی شدہ متن یا QR کوڈ چیک کریں۔ آپ کی رپورٹ اب شاہد انسٹال کرنے سے آپ کا مجموعہ بھی دکھاتی ہے: چیک کیے گئے پیغامات، ان میں سے کتنوں میں کوئی انتباہی علامت نہیں تھی، اور پکڑے گئے فراڈ۔ شاہد کو پس منظر میں چلتا رکھنے کی مدد اب آپ کے فون کے برانڈ کے مطابق ہے۔"
 }
