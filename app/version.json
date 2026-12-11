@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "3.2.0",
-  "notes_en": "SHAHID 3.2.0: search every service from the home screen, in English, Arabic or Urdu. And a camera and microphone watch: one warning if either turns on while the screen is off, and which apps can use them.",
-  "notes_ar": "شاهد 3.2.0: ابحث في كل الخدمات من الشاشة الرئيسية، بالعربية أو الإنجليزية أو الأردية. ومراقبة الكاميرا والميكروفون: تحذير واحد إذا اشتغل أحدهما والشاشة مطفأة، والتطبيقات التي يمكنها استخدامهما.",
-  "notes_ur": "شاہد 3.2.0: ہوم اسکرین سے ہر سروس تلاش کریں، اردو، عربی یا انگریزی میں۔ اور کیمرا اور مائیکروفون کی نگرانی: اسکرین بند ہونے پر کسی کے آن ہونے پر ایک انتباہ، اور کون سی ایپس انہیں استعمال کر سکتی ہیں۔"
+  "versionCode": 65,
+  "versionName": "3.3.0",
+  "notes_en": "SHAHID 3.3.0: Spy watch names the app using your camera or microphone, warns when a popup opens over your bank app or an app is given control of your phone, and has its own round widget. Plus a QR scanner that checks the code before anything opens.",
+  "notes_ar": "شاهد 3.3.0: يسمي كاشف التجسس التطبيق الذي يستخدم الكاميرا أو الميكروفون، ويحذرك عندما تفتح نافذة فوق تطبيق البنك أو يعطى تطبيق تحكما بهاتفك، وله أداة دائرية خاصة. ومعه ماسح QR يفحص الرمز قبل أن يفتح أي شيء.",
+  "notes_ur": "شاہد 3.3.0: جاسوسی کی نگرانی کیمرا یا مائیکروفون استعمال کرنے والی ایپ کا نام بتاتی ہے، بینک ایپ کے اوپر پاپ اپ کھلنے یا کسی ایپ کو فون کا کنٹرول ملنے پر خبردار کرتی ہے، اور اس کا اپنا گول ویجیٹ ہے۔ ساتھ میں QR اسکینر جو کچھ کھلنے سے پہلے کوڈ چیک کرتا ہے۔"
 }
