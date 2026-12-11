@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "updated": "2026-12-11",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -464,13 +464,22 @@
   ],
   "news": [
     {
-      "title": "\"واتساب\" يطلق ميزة جديدة للتحذير من عمليات الاحتيال",
-      "url": "https://www.albayan.ae/technology/tech-radar/1570779",
-      "image": "https://www.albayan.ae/assets/images/2026/12/10/5451714.jpg",
-      "source": "albayan.ae",
-      "ts": 1796860200,
+      "title": "WhatsApp launches Scam Alert feature to help spot fraudulent messages",
+      "url": "https://www.khaleejtimes.com/business/tech/whatsapp-launches-scam-alert-spot-fraudulent-messages",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/zI2i3uZeiMb_kD2aufnoPtMDT5M.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,4800,3200",
+      "source": "khaleejtimes.com",
+      "ts": 1796731200,
+      "lang": "en",
+      "summary": "The feature will pause suspicious chats and offer information, including the sender's location and whether the recipient shares any groups with them ..."
+    },
+    {
+      "title": "شعر مستعار وفساتين في احتيال صحي بقيمة 730 مليون دولار.. اتهام 30 فنزويلياً في أميركا",
+      "url": "https://www.emaratalyoum.com/politics/VQNGFFWBGREHZLOTNR62GMRXQI/",
+      "image": "https://www.emaratalyoum.com/resizer/v2/3LWOJ5ILPRCKBB7YQNQHBSANSM.webp?auth=9c65d8bb6b46b7bda8429008e051ab7064a25d5972f45043f5be4acd339b2bff&width=800&height=450&smart=true",
+      "source": "emaratalyoum.com",
+      "ts": 1796635020,
       "lang": "ar",
-      "summary": "أعلنت شركة \"ميتا\" عن إطلاق ميزة \"التحذير من الاحتيال\" (Fraud warning) الجديدة في تطبيق التراسل الفوري \"واتساب\" الشهير، و ..."
+      "summary": "يوجه مدعون عامون فيدراليون في أميركا اتهامات إلى 30 مواطناً فنزويلياً وشخص آخر بتسجيل أكثر من 536 ألف شخص وهمي في برامج تأمين صحي مدعومة فيدرالياً."
     },
     {
       "title": "تحذير مصرفي: الذكاء الاصطناعي يضاعف فرص الاحتيال الإلكتروني",
@@ -491,22 +500,13 @@
       "summary": "The operator of Darb says unauthorised stickers attached to payment devices may send users to fraudulent websites that steal personal and banking data ..."
     },
     {
-      "title": "Dubai court jails, fines and orders deportation of two men in Dh22.9-million fraud",
-      "url": "https://www.khaleejtimes.com/uae/crime/dubai-2-men-jailed-fined-deported-dh22-million-fraud",
-      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-30/ji2m08tb/Screenshot-2026-11-30-at-8.13.17-AM.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=7,0,657,438",
-      "source": "khaleejtimes.com",
-      "ts": 1795989660,
+      "title": "Dubai Police bust investment fraud gang and warn residents over bank account scam",
+      "url": "https://www.arabianbusiness.com/abnews/dubai-police-bust-investment-fraud-gang",
+      "image": "",
+      "source": "arabianbusiness.com",
+      "ts": 1794650340,
       "lang": "en",
-      "summary": "The money was intended for real estate and vehicles, but the assets were registered under one defendant’s name instead of the man who funded the purchases ..."
-    },
-    {
-      "title": "احتيال بـ «فلاتر خبيثة».. تطبيقات لتجميل الصور تسرق بيانات مستخدميها",
-      "url": "https://www.emaratalyoum.com/local-section/other/KFNSFBRI5ZJVPGHUNYG3ZWUPVI/",
-      "image": "https://www.emaratalyoum.com/resizer/v2/FWTDA7T6S5BPVCI533RIYQISCI.jpg?auth=b3f69dd69971394158b8f272087826496fd92de82b66e748cc66b60ec85e76d0&width=800&height=450&focal=542%2C428",
-      "source": "emaratalyoum.com",
-      "ts": 1795694760,
-      "lang": "ar",
-      "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
+      "summary": "Dubai Police dismantle investment fraud gang that paid people to open bank accounts and digital wallets, warning residents of potential legal consequences ..."
     }
   ],
   "bad_apps": [],
