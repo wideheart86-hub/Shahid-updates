@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "3.1.0",
-  "notes_en": "SHAHID 3.1: home-screen widgets in three sizes. See if you're protected, and check a message, copied text or a QR code in one tap. Your report now also shows your total since you installed SHAHID: messages checked, how many had no warning signs, and scams caught. Help to keep SHAHID running in the background now matches your phone's brand.",
-  "notes_ar": "شاهد 3.1: أدوات مصغرة للشاشة الرئيسية بثلاثة أحجام. اعرف إن كنت محميا، وافحص رسالة أو نصا منسوخا أو رمز QR بلمسة واحدة. ويعرض تقريرك الآن أيضا مجموعك منذ تثبيت شاهد: الرسائل التي فحصت، وكم منها دون علامات تحذير، والاحتيالات التي كشفت. ومساعدة إبقاء شاهد يعمل في الخلفية تناسب الآن نوع هاتفك.",
-  "notes_ur": "شاہد 3.1: ہوم اسکرین کے لیے تین سائز کے ویجٹس۔ دیکھیں کہ آپ محفوظ ہیں، اور ایک ٹیپ میں پیغام، کاپی شدہ متن یا QR کوڈ چیک کریں۔ آپ کی رپورٹ اب شاہد انسٹال کرنے سے آپ کا مجموعہ بھی دکھاتی ہے: چیک کیے گئے پیغامات، ان میں سے کتنوں میں کوئی انتباہی علامت نہیں تھی، اور پکڑے گئے فراڈ۔ شاہد کو پس منظر میں چلتا رکھنے کی مدد اب آپ کے فون کے برانڈ کے مطابق ہے۔"
+  "versionCode": 63,
+  "versionName": "3.1.1",
+  "notes_en": "SHAHID 3.1.1: on Huawei and Honor phones, SHAHID's notifications show its icon again, and warnings show the time. Arabic and Urdu text stays right-to-left. Clearer Arabic wording for the number of protected apps.",
+  "notes_ar": "شاهد 3.1.1: على هواتف هواوي وهونر، تظهر أيقونة شاهد في إشعاراته من جديد، ويظهر وقت التحذيرات. يبقى النص العربي من اليمين إلى اليسار. وصياغة أوضح لعدد التطبيقات المحمية.",
+  "notes_ur": "شاہد 3.1.1: ہواوے اور آنر فونز پر شاہد کے نوٹیفکیشنز میں اس کا آئیکن پھر سے دکھتا ہے، اور انتباہات میں وقت۔ اردو اور عربی متن دائیں سے بائیں رہتا ہے۔ محفوظ ایپس کی تعداد کے لیے واضح عربی الفاظ۔"
 }
