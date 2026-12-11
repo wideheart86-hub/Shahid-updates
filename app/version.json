@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "3.1.1",
-  "notes_en": "SHAHID 3.1.1: on Huawei and Honor phones, SHAHID's notifications show its icon again, and warnings show the time. Arabic and Urdu text stays right-to-left. Clearer Arabic wording for the number of protected apps.",
-  "notes_ar": "شاهد 3.1.1: على هواتف هواوي وهونر، تظهر أيقونة شاهد في إشعاراته من جديد، ويظهر وقت التحذيرات. يبقى النص العربي من اليمين إلى اليسار. وصياغة أوضح لعدد التطبيقات المحمية.",
-  "notes_ur": "شاہد 3.1.1: ہواوے اور آنر فونز پر شاہد کے نوٹیفکیشنز میں اس کا آئیکن پھر سے دکھتا ہے، اور انتباہات میں وقت۔ اردو اور عربی متن دائیں سے بائیں رہتا ہے۔ محفوظ ایپس کی تعداد کے لیے واضح عربی الفاظ۔"
+  "versionCode": 64,
+  "versionName": "3.2.0",
+  "notes_en": "SHAHID 3.2.0: search every service from the home screen, in English, Arabic or Urdu. And a camera and microphone watch: one warning if either turns on while the screen is off, and which apps can use them.",
+  "notes_ar": "شاهد 3.2.0: ابحث في كل الخدمات من الشاشة الرئيسية، بالعربية أو الإنجليزية أو الأردية. ومراقبة الكاميرا والميكروفون: تحذير واحد إذا اشتغل أحدهما والشاشة مطفأة، والتطبيقات التي يمكنها استخدامهما.",
+  "notes_ur": "شاہد 3.2.0: ہوم اسکرین سے ہر سروس تلاش کریں، اردو، عربی یا انگریزی میں۔ اور کیمرا اور مائیکروفون کی نگرانی: اسکرین بند ہونے پر کسی کے آن ہونے پر ایک انتباہ، اور کون سی ایپس انہیں استعمال کر سکتی ہیں۔"
 }
