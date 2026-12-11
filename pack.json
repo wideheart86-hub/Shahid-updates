@@ -1,6 +1,6 @@
 {
-  "version": 62,
-  "updated": "2026-12-10",
+  "version": 63,
+  "updated": "2026-12-11",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -10,6 +10,14 @@
     {
       "domain": "tcsz.top",
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
+    },
+    {
+      "domain": "wd-track-au.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "wy-track-au.com",
+      "source": "OpenPhish: may target GCC users"
     },
     {
       "domain": "ae-emiratespost-login.live",
@@ -84,47 +92,7 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "weeblysite.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "topup-diamonds.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "business-hub-agency.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "amplify.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "business-partner-page.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mypi.co",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "evil-alt.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "logicfinancial.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "eventshouse.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "onlinesecureportal.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "business-manage-agency.com",
+      "domain": "nlpscience.ro",
       "source": "OpenPhish"
     },
     {
@@ -132,35 +100,15 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "premiosonline.click",
+      "domain": "roblox.com.gr",
       "source": "OpenPhish"
     },
     {
-      "domain": "psce.pw",
+      "domain": "re-apple.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "iforgotdevice-ubicated.cfd",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "desaperu.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "applemapsrecovery.ink",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "credolifesciences.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "id75234.shop",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ionoscloud.com",
+      "domain": "my.id",
       "source": "OpenPhish"
     },
     {
@@ -168,47 +116,111 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "creditosdeconsumo.help",
+      "domain": "snhobbies.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "dalel.org",
+      "domain": "meunomelimpo.org",
       "source": "OpenPhish"
     },
     {
-      "domain": "afiqz.com",
+      "domain": "digitalmaillane.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "ecorporationsas.com.co",
+      "domain": "roblox.com.et",
       "source": "OpenPhish"
     },
     {
-      "domain": "arroz.site",
+      "domain": "robloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrob.website",
       "source": "OpenPhish"
     },
     {
-      "domain": "fotocolombo.icu",
+      "domain": "roblox.ly",
       "source": "OpenPhish"
     },
     {
-      "domain": "zzsyfzs.com",
+      "domain": "fidelitynexlo.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "banchdicon.com",
+      "domain": "sdjnjy.cn",
       "source": "OpenPhish"
     },
     {
-      "domain": "promos.co.in",
+      "domain": "rialona.at",
       "source": "OpenPhish"
     },
     {
-      "domain": "cleverapps.io",
+      "domain": "vitirboy.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "ueya.mx",
+      "domain": "qrcodechimp.page",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "365fvg003x.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "iforg-mapslocalizar.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fidelitynexou.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "view1927393.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "location-fmidevice.cfd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "locationdeviceservice.shop",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.pt",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "8245x129n9.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "akalabar.com.br",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "twilightparadox.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "wasmer.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "grepalprem.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ritecode.ir",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "autokipinturas.com.br",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "empresarial-painel.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ifdh.com.br",
       "source": "OpenPhish"
     },
     {
@@ -216,15 +228,111 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "teknorit.com",
+      "domain": "daftloginauth.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "aebimooki.com",
+      "domain": "kwatareft.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "heyitsmevpsbro.com",
+      "domain": "js-yl.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "g5.lu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tlsblox.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "logincorporate.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "painel-empresarial.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eurebay.biz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bolt.host",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "securityawareness.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "limbrato.pro",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "trace-location.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "supportsite.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lsrzjd.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "edgeone.dev",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "goo.su",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "nolig.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "business-partner-page.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "pastehtml.dev",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "maplebear.kz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "business-manage-agency.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "weeblysite.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sharemyhtml.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "nordlockgroup.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "aliadocorporativo.co",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kcoin700.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "us.cc",
       "source": "OpenPhish"
     }
   ],
@@ -356,13 +464,13 @@
   ],
   "news": [
     {
-      "title": "WhatsApp launches Scam Alert feature to help spot fraudulent messages",
-      "url": "https://www.khaleejtimes.com/business/tech/whatsapp-launches-scam-alert-spot-fraudulent-messages",
-      "image": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/zI2i3uZeiMb_kD2aufnoPtMDT5M.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,4800,3200",
-      "source": "khaleejtimes.com",
-      "ts": 1796731200,
-      "lang": "en",
-      "summary": "The feature will pause suspicious chats and offer information, including the sender's location and whether the recipient shares any groups with them ..."
+      "title": "\"واتساب\" يطلق ميزة جديدة للتحذير من عمليات الاحتيال",
+      "url": "https://www.albayan.ae/technology/tech-radar/1570779",
+      "image": "https://www.albayan.ae/assets/images/2026/12/10/5451714.jpg",
+      "source": "albayan.ae",
+      "ts": 1796860200,
+      "lang": "ar",
+      "summary": "أعلنت شركة \"ميتا\" عن إطلاق ميزة \"التحذير من الاحتيال\" (Fraud warning) الجديدة في تطبيق التراسل الفوري \"واتساب\" الشهير، و ..."
     },
     {
       "title": "شعر مستعار وفساتين في احتيال صحي بقيمة 730 مليون دولار.. اتهام 30 فنزويلياً في أميركا",
@@ -392,13 +500,13 @@
       "summary": "The operator of Darb says unauthorised stickers attached to payment devices may send users to fraudulent websites that steal personal and banking data ..."
     },
     {
-      "title": "احتيال بـ «فلاتر خبيثة».. تطبيقات لتجميل الصور تسرق بيانات مستخدميها",
-      "url": "https://www.emaratalyoum.com/local-section/other/KFNSFBRI5ZJVPGHUNYG3ZWUPVI/",
-      "image": "https://www.emaratalyoum.com/resizer/v2/FWTDA7T6S5BPVCI533RIYQISCI.jpg?auth=b3f69dd69971394158b8f272087826496fd92de82b66e748cc66b60ec85e76d0&width=800&height=450&focal=542%2C428",
-      "source": "emaratalyoum.com",
-      "ts": 1795694760,
-      "lang": "ar",
-      "summary": "شرطة الشارقة تحذر من عمليات احتيال عبر فلاتر تجميل تسرق الصور وتبتز الضحايا، مستغلة الثقة بالخدمات الإلكترونية."
+      "title": "Dubai court jails, fines and orders deportation of two men in Dh22.9-million fraud",
+      "url": "https://www.khaleejtimes.com/uae/crime/dubai-2-men-jailed-fined-deported-dh22-million-fraud",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-30/ji2m08tb/Screenshot-2026-11-30-at-8.13.17-AM.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=7,0,657,438",
+      "source": "khaleejtimes.com",
+      "ts": 1795989660,
+      "lang": "en",
+      "summary": "The money was intended for real estate and vehicles, but the assets were registered under one defendant’s name instead of the man who funded the purchases ..."
     }
   ],
   "bad_apps": [],
@@ -5400,13 +5508,13 @@
     }
   ],
   "app": {
-    "versionCode": 62,
-    "versionName": "3.1.0",
+    "versionCode": 63,
+    "versionName": "3.1.1",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "fcfdab18cdbcaa9e0ac6c2fa8ff4db72103f3f7a5ee7f1026f4d206bf431f30d",
-    "notes_en": "SHAHID 3.1: home-screen widgets in three sizes. See if you're protected, and check a message, copied text or a QR code in one tap. Your report now also shows your total since you installed SHAHID: messages checked, how many had no warning signs, and scams caught. Help to keep SHAHID running in the background now matches your phone's brand.",
-    "notes_ar": "شاهد 3.1: أدوات مصغرة للشاشة الرئيسية بثلاثة أحجام. اعرف إن كنت محميا، وافحص رسالة أو نصا منسوخا أو رمز QR بلمسة واحدة. ويعرض تقريرك الآن أيضا مجموعك منذ تثبيت شاهد: الرسائل التي فحصت، وكم منها دون علامات تحذير، والاحتيالات التي كشفت. ومساعدة إبقاء شاهد يعمل في الخلفية تناسب الآن نوع هاتفك.",
-    "notes_ur": "شاہد 3.1: ہوم اسکرین کے لیے تین سائز کے ویجٹس۔ دیکھیں کہ آپ محفوظ ہیں، اور ایک ٹیپ میں پیغام، کاپی شدہ متن یا QR کوڈ چیک کریں۔ آپ کی رپورٹ اب شاہد انسٹال کرنے سے آپ کا مجموعہ بھی دکھاتی ہے: چیک کیے گئے پیغامات، ان میں سے کتنوں میں کوئی انتباہی علامت نہیں تھی، اور پکڑے گئے فراڈ۔ شاہد کو پس منظر میں چلتا رکھنے کی مدد اب آپ کے فون کے برانڈ کے مطابق ہے۔"
+    "sha256": "e22178055d32bd55ad7bdf72530974f41100ca14e09fabbc54e1783797f8d1db",
+    "notes_en": "SHAHID 3.1.1: on Huawei and Honor phones, SHAHID's notifications show its icon again, and warnings show the time. Arabic and Urdu text stays right-to-left. Clearer Arabic wording for the number of protected apps.",
+    "notes_ar": "شاهد 3.1.1: على هواتف هواوي وهونر، تظهر أيقونة شاهد في إشعاراته من جديد، ويظهر وقت التحذيرات. يبقى النص العربي من اليمين إلى اليسار. وصياغة أوضح لعدد التطبيقات المحمية.",
+    "notes_ur": "شاہد 3.1.1: ہواوے اور آنر فونز پر شاہد کے نوٹیفکیشنز میں اس کا آئیکن پھر سے دکھتا ہے، اور انتباہات میں وقت۔ اردو اور عربی متن دائیں سے بائیں رہتا ہے۔ محفوظ ایپس کی تعداد کے لیے واضح عربی الفاظ۔"
   },
   "contacts": [
     {
