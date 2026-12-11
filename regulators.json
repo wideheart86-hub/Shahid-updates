@@ -1,13 +1,22 @@
 {
  "licensed": [
   {
+   "name": "Triple-A Technologies FZCO",
+   "reg": "VARA",
+   "type": "VASP Licence",
+   "status": "Active",
+   "ref": "VL/26/12/001",
+   "site": "",
+   "url": "https://www.vara.ae/en/licenses-and-register/public-register/triple-a-technologies-fzco/"
+  },
+  {
    "name": "Davensi AM FZCO",
    "reg": "VARA",
    "type": "VASP Licence",
    "status": "Active",
    "ref": "VL/26/11/002",
    "site": "davensi.ae",
-   "url": "https://www.vara.ae/en/licenses-and-register/public-register/davensi-am-fzco-1/"
+   "url": "https://www.vara.ae/en/licenses-and-register/public-register/davensi-am-fzco/"
   },
   {
    "name": "Stake RWA FZE",
@@ -197,15 +206,6 @@
    "ref": "VL/26/07/002",
    "site": "flipster.io",
    "url": "https://www.vara.ae/en/licenses-and-register/public-register/flipster-fze/"
-  },
-  {
-   "name": "Triple A Technologies FZCO (\"Triple A\")",
-   "reg": "VARA",
-   "type": "In-Principle Approval (“IPA”)",
-   "status": "Issued",
-   "ref": "IPA/26/06/004",
-   "site": "",
-   "url": "https://www.vara.ae/en/licenses-and-register/public-register/triple-a-technologies-fzco-triple-a/"
   },
   {
    "name": "ARBEAT Group FZE",
@@ -1090,5 +1090,5 @@
    "url": "https://www.adgm.com/media/announcements/fsra-alerts-the-public-to-false-and-misleading-claims-made-by-nour-partners"
   }
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-11"
 }
