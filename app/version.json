@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "3.3.0",
-  "notes_en": "SHAHID 3.3.0: Spy watch names the app using your camera or microphone, warns when a popup opens over your bank app or an app is given control of your phone, and has its own round widget. Plus a QR scanner that checks the code before anything opens.",
-  "notes_ar": "شاهد 3.3.0: يسمي كاشف التجسس التطبيق الذي يستخدم الكاميرا أو الميكروفون، ويحذرك عندما تفتح نافذة فوق تطبيق البنك أو يعطى تطبيق تحكما بهاتفك، وله أداة دائرية خاصة. ومعه ماسح QR يفحص الرمز قبل أن يفتح أي شيء.",
-  "notes_ur": "شاہد 3.3.0: جاسوسی کی نگرانی کیمرا یا مائیکروفون استعمال کرنے والی ایپ کا نام بتاتی ہے، بینک ایپ کے اوپر پاپ اپ کھلنے یا کسی ایپ کو فون کا کنٹرول ملنے پر خبردار کرتی ہے، اور اس کا اپنا گول ویجیٹ ہے۔ ساتھ میں QR اسکینر جو کچھ کھلنے سے پہلے کوڈ چیک کرتا ہے۔"
+  "versionCode": 66,
+  "versionName": "3.4.0",
+  "notes_en": "SHAHID 3.4.0: A smarter assistant. Ask it what happened today, who used your camera or whether you're fully protected, and it answers from your phone's own records. It speaks first when something unusual happens, can send an evening summary, and remembers you, all on your phone only.",
+  "notes_ar": "شاهد 3.4.0: مساعد أذكى. اسأله ماذا حدث اليوم، أو من استخدم الكاميرا، أو هل حمايتك كاملة، فيجيبك من سجلات هاتفك نفسها. يبدأ الحديث عندما يحدث شيء غير عادي، ويمكنه إرسال ملخص مسائي، ويتذكرك، وكل ذلك على هاتفك فقط.",
+  "notes_ur": "شاہد 3.4.0: زیادہ سمجھدار اسسٹنٹ۔ اس سے پوچھیں آج کیا ہوا، کیمرا کس نے استعمال کیا یا کیا آپ کا تحفظ مکمل ہے، اور یہ آپ کے فون کے اپنے ریکارڈ سے جواب دیتا ہے۔ کچھ غیر معمولی ہو تو یہ خود بات شروع کرتا ہے، شام کا خلاصہ بھیج سکتا ہے، اور آپ کو یاد رکھتا ہے، سب کچھ صرف آپ کے فون پر۔"
 }
