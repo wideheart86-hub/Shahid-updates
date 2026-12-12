@@ -1,5 +1,5 @@
 {
-  "version": 68,
+  "version": 69,
   "updated": "2026-12-12",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -369,6 +369,15 @@
       "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ..."
     },
     {
+      "title": "Abu Dhabi Police recover $21.5m in international fraud case after freezing funds within three hours",
+      "url": "https://www.arabianbusiness.com/finance/abu-dhabi-police-recover-21-5m-in-international-fraud-case-after-freezing-funds-within-three-hours",
+      "image": "",
+      "source": "arabianbusiness.com",
+      "ts": 1797072360,
+      "lang": "en",
+      "summary": "Abu Dhabi Police recover AED78.9m ($21.5m) stolen from a Paris company in an international fraud case after freezing the funds within three hours ..."
+    },
+    {
       "title": "Abu Dhabi Police recover €19.7 million in international fraud case, freeze funds within three hours",
       "url": "https://www.wam.ae/en/article/c3pqouw-abu-dhabi-police-recover-€197-million",
       "image": "",
@@ -394,15 +403,6 @@
       "ts": 1797060960,
       "lang": "ar",
       "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد 19.7 مليون يورو (نحو 78.9 مليون درهم)، استولى عليها محتالون من إحدى الشركات في العاصمة الفرنسية باريس، بعدما ..."
-    },
-    {
-      "title": "Abu Dhabi Police recover over Dh78 million stolen from Paris-based firm in fraud scheme",
-      "url": "https://www.khaleejtimes.com/uae/crime/abu-dhabi-police-recover-over-dh78-million-stolen-from-paris-based-firm-in-fraud-scheme",
-      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-12/p0brp6v8/Screenshot-2026-12-12-at-3.30.09-pm.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,187,631,421",
-      "source": "khaleejtimes.com",
-      "ts": 1797059340,
-      "lang": "en",
-      "summary": "Abu Dhabi Police recovered €19.7 million (around Dh78.9 million) that had been fraudulently obtained from a company in Paris."
     }
   ],
   "bad_apps": [],
@@ -5404,13 +5404,13 @@
     }
   ],
   "app": {
-    "versionCode": 66,
-    "versionName": "3.4.0",
+    "versionCode": 67,
+    "versionName": "3.4.1",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "f5ac1e4241e7a3a7ae3478fe31e1688571dd038b24847a02a09fca783ac4e503",
-    "notes_en": "SHAHID 3.4.0: A smarter assistant. Ask it what happened today, who used your camera or whether you're fully protected, and it answers from your phone's own records. It speaks first when something unusual happens, can send an evening summary, and remembers you, all on your phone only.",
-    "notes_ar": "شاهد 3.4.0: مساعد أذكى. اسأله ماذا حدث اليوم، أو من استخدم الكاميرا، أو هل حمايتك كاملة، فيجيبك من سجلات هاتفك نفسها. يبدأ الحديث عندما يحدث شيء غير عادي، ويمكنه إرسال ملخص مسائي، ويتذكرك، وكل ذلك على هاتفك فقط.",
-    "notes_ur": "شاہد 3.4.0: زیادہ سمجھدار اسسٹنٹ۔ اس سے پوچھیں آج کیا ہوا، کیمرا کس نے استعمال کیا یا کیا آپ کا تحفظ مکمل ہے، اور یہ آپ کے فون کے اپنے ریکارڈ سے جواب دیتا ہے۔ کچھ غیر معمولی ہو تو یہ خود بات شروع کرتا ہے، شام کا خلاصہ بھیج سکتا ہے، اور آپ کو یاد رکھتا ہے، سب کچھ صرف آپ کے فون پر۔"
+    "sha256": "e093a8f4d7e9722157821083a936406b147cb61ca00e23f7061826385b2d13d0",
+    "notes_en": "SHAHID 3.4.1: The spy watch now keeps running, so a spy app using your camera or microphone is caught when it happens, not missed or late. It also warns about a photo taken in secret with the screen off and an app in the background turning on the camera or microphone, and every spy warning now makes a sound.",
+    "notes_ar": "شاهد 3.4.1: يبقى كاشف التجسس يعمل الآن، فيكشف تطبيق التجسس الذي يستخدم الكاميرا أو الميكروفون لحظة حدوثه، دون أن يفوته أو يتأخر. ويحذرك أيضا من صورة تلتقط سرا والشاشة مطفأة، ومن تطبيق في الخلفية يشغل الكاميرا أو الميكروفون، وأصبح كل تحذير تجسس يصدر صوتا.",
+    "notes_ur": "شاہد 3.4.1: جاسوسی کی نگرانی اب چلتی رہتی ہے، اس لیے کیمرا یا مائیکروفون استعمال کرنے والی جاسوس ایپ اسی وقت پکڑی جاتی ہے، نہ چھوٹتی ہے نہ دیر ہوتی ہے۔ یہ اسکرین بند ہونے پر چھپ کر لی گئی تصویر اور پس منظر میں کیمرا یا مائیکروفون آن کرنے والی ایپ پر بھی خبردار کرتی ہے، اور ہر جاسوسی انتباہ اب آواز دیتا ہے۔"
   },
   "contacts": [
     {
