@@ -1,7 +1,7 @@
 {
-  "versionCode": 66,
-  "versionName": "3.4.0",
-  "notes_en": "SHAHID 3.4.0: A smarter assistant. Ask it what happened today, who used your camera or whether you're fully protected, and it answers from your phone's own records. It speaks first when something unusual happens, can send an evening summary, and remembers you, all on your phone only.",
-  "notes_ar": "شاهد 3.4.0: مساعد أذكى. اسأله ماذا حدث اليوم، أو من استخدم الكاميرا، أو هل حمايتك كاملة، فيجيبك من سجلات هاتفك نفسها. يبدأ الحديث عندما يحدث شيء غير عادي، ويمكنه إرسال ملخص مسائي، ويتذكرك، وكل ذلك على هاتفك فقط.",
-  "notes_ur": "شاہد 3.4.0: زیادہ سمجھدار اسسٹنٹ۔ اس سے پوچھیں آج کیا ہوا، کیمرا کس نے استعمال کیا یا کیا آپ کا تحفظ مکمل ہے، اور یہ آپ کے فون کے اپنے ریکارڈ سے جواب دیتا ہے۔ کچھ غیر معمولی ہو تو یہ خود بات شروع کرتا ہے، شام کا خلاصہ بھیج سکتا ہے، اور آپ کو یاد رکھتا ہے، سب کچھ صرف آپ کے فون پر۔"
+  "versionCode": 67,
+  "versionName": "3.4.1",
+  "notes_en": "SHAHID 3.4.1: The spy watch now keeps running, so a spy app using your camera or microphone is caught when it happens, not missed or late. It also warns about a photo taken in secret with the screen off and an app in the background turning on the camera or microphone, and every spy warning now makes a sound.",
+  "notes_ar": "شاهد 3.4.1: يبقى كاشف التجسس يعمل الآن، فيكشف تطبيق التجسس الذي يستخدم الكاميرا أو الميكروفون لحظة حدوثه، دون أن يفوته أو يتأخر. ويحذرك أيضا من صورة تلتقط سرا والشاشة مطفأة، ومن تطبيق في الخلفية يشغل الكاميرا أو الميكروفون، وأصبح كل تحذير تجسس يصدر صوتا.",
+  "notes_ur": "شاہد 3.4.1: جاسوسی کی نگرانی اب چلتی رہتی ہے، اس لیے کیمرا یا مائیکروفون استعمال کرنے والی جاسوس ایپ اسی وقت پکڑی جاتی ہے، نہ چھوٹتی ہے نہ دیر ہوتی ہے۔ یہ اسکرین بند ہونے پر چھپ کر لی گئی تصویر اور پس منظر میں کیمرا یا مائیکروفون آن کرنے والی ایپ پر بھی خبردار کرتی ہے، اور ہر جاسوسی انتباہ اب آواز دیتا ہے۔"
 }
