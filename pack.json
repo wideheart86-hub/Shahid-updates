@@ -1,6 +1,6 @@
 {
-  "version": 66,
-  "updated": "2026-12-11",
+  "version": 67,
+  "updated": "2026-12-12",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -10,14 +10,6 @@
     {
       "domain": "tcsz.top",
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
-    },
-    {
-      "domain": "wd-track-au.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "wy-track-au.com",
-      "source": "OpenPhish: may target GCC users"
     },
     {
       "domain": "ae-emiratespost-login.live",
@@ -92,171 +84,11 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "nlpscience.ro",
+      "domain": "gamerstored.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "krakenexg.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.gr",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "re-apple.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "my.id",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.ss",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "snhobbies.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "meunomelimpo.org",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "digitalmaillane.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "robloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrob.website",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ly",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "fidelitynexlo.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "sdjnjy.cn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rialona.at",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "vitirboy.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "qrcodechimp.page",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "365fvg003x.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "iforg-mapslocalizar.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "fidelitynexou.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "view1927393.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "location-fmidevice.cfd",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "locationdeviceservice.shop",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.pt",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "8245x129n9.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "akalabar.com.br",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "twilightparadox.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wasmer.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "grepalprem.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ritecode.ir",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "autokipinturas.com.br",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "empresarial-painel.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ifdh.com.br",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "assistance-ui.info",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "daftloginauth.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kwatareft.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "js-yl.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "g5.lu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "tlsblox.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "logincorporate.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "painel-empresarial.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "eurebay.biz",
+      "domain": "business-hub-agency.com",
       "source": "OpenPhish"
     },
     {
@@ -264,35 +96,19 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "securityawareness.cc",
+      "domain": "qi.lv",
       "source": "OpenPhish"
     },
     {
-      "domain": "limbrato.pro",
+      "domain": "091276.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "trace-location.info",
+      "domain": "roblox.com.et",
       "source": "OpenPhish"
     },
     {
-      "domain": "supportsite.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "lsrzjd.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "edgeone.dev",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "goo.su",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "nolig.com",
+      "domain": "superlinha.app",
       "source": "OpenPhish"
     },
     {
@@ -300,39 +116,119 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "pastehtml.dev",
+      "domain": "digitalmaillane.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "maplebear.kz",
+      "domain": "imtaken.lat",
       "source": "OpenPhish"
     },
     {
-      "domain": "business-manage-agency.com",
+      "domain": "servidorweb7.com.br",
       "source": "OpenPhish"
     },
     {
-      "domain": "weeblysite.com",
+      "domain": "imbaken.study",
       "source": "OpenPhish"
     },
     {
-      "domain": "sharemyhtml.com",
+      "domain": "freepage.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "nordlockgroup.sbs",
+      "domain": "eg1xbet.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "aliadocorporativo.co",
+      "domain": "pivotino.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "kcoin700.com",
+      "domain": "kucoin522.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "us.cc",
+      "domain": "myrecoverids.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "findmyrecovery.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "settingdevice.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "notifydevice.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "help-istore.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "iforgcloudvs-mapagps.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mapsphonelocat.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "krakenexg.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hdm.com.vn",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hoferta.shop",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "htpps-robiox.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "assistance-ui.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.pt",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rbcode.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "pubgmobiletr.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventshouse.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "teamns.co",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "emilianocarmona.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "auth-secure.me",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lannoams.com",
       "source": "OpenPhish"
     }
   ],
@@ -464,49 +360,49 @@
   ],
   "news": [
     {
-      "title": "WhatsApp launches Scam Alert feature to help spot fraudulent messages",
-      "url": "https://www.khaleejtimes.com/business/tech/whatsapp-launches-scam-alert-spot-fraudulent-messages",
-      "image": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/zI2i3uZeiMb_kD2aufnoPtMDT5M.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,4800,3200",
-      "source": "khaleejtimes.com",
-      "ts": 1796731200,
-      "lang": "en",
-      "summary": "The feature will pause suspicious chats and offer information, including the sender's location and whether the recipient shares any groups with them ..."
-    },
-    {
-      "title": "شعر مستعار وفساتين في احتيال صحي بقيمة 730 مليون دولار.. اتهام 30 فنزويلياً في أميركا",
-      "url": "https://www.emaratalyoum.com/politics/VQNGFFWBGREHZLOTNR62GMRXQI/",
-      "image": "https://www.emaratalyoum.com/resizer/v2/3LWOJ5ILPRCKBB7YQNQHBSANSM.webp?auth=9c65d8bb6b46b7bda8429008e051ab7064a25d5972f45043f5be4acd339b2bff&width=800&height=450&smart=true",
+      "title": "شرطة أبوظبي تسترد 19.7 مليون يورو في عملية احتيال دولية",
+      "url": "https://www.emaratalyoum.com/local-section/2ZJD2HHLMBD77H7HN4MLEYZD3U/",
+      "image": "https://www.emaratalyoum.com/resizer/v2/WBZPMEMJNZA2NFYW4JNR3AAPPE.jpg?auth=f86979a3b4215e1a0a121439ad68a9144e3fb93bf2816dc2538844a1de3b7a0c&width=800&height=450&smart=true",
       "source": "emaratalyoum.com",
-      "ts": 1796635020,
+      "ts": 1797046980,
       "lang": "ar",
-      "summary": "يوجه مدعون عامون فيدراليون في أميركا اتهامات إلى 30 مواطناً فنزويلياً وشخص آخر بتسجيل أكثر من 536 ألف شخص وهمي في برامج تأمين صحي مدعومة فيدرالياً."
+      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78.9 مليون درهم)، تعرضت إحدى الشركات في العاصمة الفرنسية باريس للاحتيال والاستيلاء ..."
     },
     {
-      "title": "تحذير مصرفي: الذكاء الاصطناعي يضاعف فرص الاحتيال الإلكتروني",
-      "url": "https://24.ae/article/972464/",
-      "image": "https://24.ae/images/2026/12/202612415363498TG.jpg",
-      "source": "24.ae",
-      "ts": 1796361780,
+      "title": "شرطة أبوظبي تسترد 19.7 مليون يورو في عملية احتيال دولية خلال 3 ساعات",
+      "url": "https://www.albayan.ae/news/uae/abu-dhabi/1571324",
+      "image": "https://www.albayan.ae/assets/images/2026/12/12/5454948.jpg",
+      "source": "albayan.ae",
+      "ts": 1797023220,
       "lang": "ar",
-      "summary": "حذر القطاع المصرفي الألماني من قدرة الذكاء الاصطناعي على منح المحتالين فرصاً أكبر لتطوير أساليبهم، وتنفيذ هجماتهم بسرعة، ما يزيد التحديات أمام حماية المستهلكين."
+      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ..."
     },
     {
-      "title": "Fake QR codes spotted on Abu Dhabi parking machines, Q Mobility warns",
-      "url": "https://www.khaleejtimes.com/uae/fake-qr-codes-spotted-on-abu-dhabi-parking-machines-q-mobility-warns",
-      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-01/shihjai7/Mawaqif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=fill&fill=blur",
-      "source": "khaleejtimes.com",
-      "ts": 1796270760,
-      "lang": "en",
-      "summary": "The operator of Darb says unauthorised stickers attached to payment devices may send users to fraudulent websites that steal personal and banking data ..."
-    },
-    {
-      "title": "Dubai Police bust investment fraud gang and warn residents over bank account scam",
-      "url": "https://www.arabianbusiness.com/abnews/dubai-police-bust-investment-fraud-gang",
+      "title": "خلال 3 ساعات.. شرطة أبوظبي تسترد 78.9 مليون درهم في عملية احتيال دولية",
+      "url": "https://24.ae/article/973007/خلال-3-ساعات-شرطة-أبوظبي-تسترد-789-مليون-درهم-في-عملية-احتيال-دولية",
       "image": "",
-      "source": "arabianbusiness.com",
-      "ts": 1794650340,
+      "source": "24.ae",
+      "ts": 1797013620,
+      "lang": "ar",
+      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد 19.7 مليون يورو (نحو 78.9 مليون درهم)، استولى عليها محتالون من إحدى الشركات في العاصمة الفرنسية باريس، بعدما ..."
+    },
+    {
+      "title": "خلال 3 ساعات.. شرطة أبوظبي تتحفظ على 19.7 مليون يورو منهوبة من شركة فرنسية",
+      "url": "https://www.alkhaleej.ae/2026-12-12/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AE%D9%84%D8%A7%D9%84-3-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%AA%D8%AD%D9%81%D8%B8-%D8%B9%D9%84%D9%89-197-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%8A%D9%88%D8%B1%D9%88-%D9%85%D9%86%D9%87%D9%88%D8%A8%D8%A9-%D9%85%D9%86-%D8%B4%D8%B1%D9%83%D8%A9-%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9",
+      "image": "",
+      "source": "alkhaleej.ae",
+      "ts": 1797010560,
+      "lang": "ar",
+      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد 19.7 مليون يورو (نحو 78.9 مليون درهم)، استولى عليها محتالون من إحدى الشركات في العاصمة الفرنسية باريس، بعدما ..."
+    },
+    {
+      "title": "Abu Dhabi Police recover over Dh78 million stolen from Paris-based firm in fraud scheme",
+      "url": "https://www.khaleejtimes.com/uae/crime/abu-dhabi-police-recover-over-dh78-million-stolen-from-paris-based-firm-in-fraud-scheme",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-12/p0brp6v8/Screenshot-2026-12-12-at-3.30.09-pm.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,187,631,421",
+      "source": "khaleejtimes.com",
+      "ts": 1797008940,
       "lang": "en",
-      "summary": "Dubai Police dismantle investment fraud gang that paid people to open bank accounts and digital wallets, warning residents of potential legal consequences ..."
+      "summary": "Abu Dhabi Police recovered €19.7 million (around Dh78.9 million) that had been fraudulently obtained from a company in Paris."
     }
   ],
   "bad_apps": [],
@@ -5508,13 +5404,13 @@
     }
   ],
   "app": {
-    "versionCode": 65,
-    "versionName": "3.3.0",
+    "versionCode": 66,
+    "versionName": "3.4.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "e281b8c8f778d7bc2b5f899b25fdc25569be748c2ea5e075d89b74fb9eb6ad73",
-    "notes_en": "SHAHID 3.3.0: Spy watch names the app using your camera or microphone, warns when a popup opens over your bank app or an app is given control of your phone, and has its own round widget. Plus a QR scanner that checks the code before anything opens.",
-    "notes_ar": "شاهد 3.3.0: يسمي كاشف التجسس التطبيق الذي يستخدم الكاميرا أو الميكروفون، ويحذرك عندما تفتح نافذة فوق تطبيق البنك أو يعطى تطبيق تحكما بهاتفك، وله أداة دائرية خاصة. ومعه ماسح QR يفحص الرمز قبل أن يفتح أي شيء.",
-    "notes_ur": "شاہد 3.3.0: جاسوسی کی نگرانی کیمرا یا مائیکروفون استعمال کرنے والی ایپ کا نام بتاتی ہے، بینک ایپ کے اوپر پاپ اپ کھلنے یا کسی ایپ کو فون کا کنٹرول ملنے پر خبردار کرتی ہے، اور اس کا اپنا گول ویجیٹ ہے۔ ساتھ میں QR اسکینر جو کچھ کھلنے سے پہلے کوڈ چیک کرتا ہے۔"
+    "sha256": "f5ac1e4241e7a3a7ae3478fe31e1688571dd038b24847a02a09fca783ac4e503",
+    "notes_en": "SHAHID 3.4.0: A smarter assistant. Ask it what happened today, who used your camera or whether you're fully protected, and it answers from your phone's own records. It speaks first when something unusual happens, can send an evening summary, and remembers you, all on your phone only.",
+    "notes_ar": "شاهد 3.4.0: مساعد أذكى. اسأله ماذا حدث اليوم، أو من استخدم الكاميرا، أو هل حمايتك كاملة، فيجيبك من سجلات هاتفك نفسها. يبدأ الحديث عندما يحدث شيء غير عادي، ويمكنه إرسال ملخص مسائي، ويتذكرك، وكل ذلك على هاتفك فقط.",
+    "notes_ur": "شاہد 3.4.0: زیادہ سمجھدار اسسٹنٹ۔ اس سے پوچھیں آج کیا ہوا، کیمرا کس نے استعمال کیا یا کیا آپ کا تحفظ مکمل ہے، اور یہ آپ کے فون کے اپنے ریکارڈ سے جواب دیتا ہے۔ کچھ غیر معمولی ہو تو یہ خود بات شروع کرتا ہے، شام کا خلاصہ بھیج سکتا ہے، اور آپ کو یاد رکھتا ہے، سب کچھ صرف آپ کے فون پر۔"
   },
   "contacts": [
     {
