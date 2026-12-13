@@ -1,7 +1,7 @@
 {
-  "versionCode": 71,
-  "versionName": "3.5.1",
-  "notes_en": "SHAHID 3.5.1: Fixed: tapping Sign in with the email and password empty closed SHAHID. What's new now shows the new features of 3.5 and where to try each one: two-step sign-in, when each app last used the camera or microphone, and better account protection.",
-  "notes_ar": "شاهد 3.5.1: إصلاح: كان الضغط على تسجيل الدخول والبريد وكلمة المرور فارغان يغلق شاهد. يعرض الجديد الآن ميزات 3.5 ومكان تجربة كل منها: التحقق بخطوتين، وآخر مرة استخدم فيها كل تطبيق الكاميرا أو الميكروفون، وحماية أقوى للحساب.",
-  "notes_ur": "شاہد 3.5.1: درستگی: ای میل اور پاس ورڈ خالی ہوتے ہوئے سائن ان پر ٹیپ کرنے سے شاہد بند ہو جاتا تھا۔ نیا کیا ہے اب 3.5 کی نئی خصوصیات اور انہیں آزمانے کی جگہ دکھاتا ہے: دو مرحلہ سائن ان، ہر ایپ نے آخری بار کب کیمرا یا مائیکروفون استعمال کیا، اور اکاؤنٹ کی بہتر حفاظت۔"
+  "versionCode": 72,
+  "versionName": "3.6.0",
+  "notes_en": "SHAHID 3.6.0: Every time any app turns on the camera or microphone, SHAHID names it (Snapchat, TikTok, any app). The spy watch shows apps that can see where you are all the time, and the phone check-up spots tracking apps. A link marked as a false alarm now opens straight in your browser from any app. New: how to get SHAHID's alerts on your watch, with a test alert.",
+  "notes_ar": "شاهد 3.6.0: في كل مرة يشغل فيها أي تطبيق الكاميرا أو الميكروفون يذكر شاهد اسمه (Snapchat أو TikTok أو أي تطبيق). يعرض كاشف التجسس التطبيقات التي تستطيع معرفة مكانك طوال الوقت، ويكشف فحص الهاتف تطبيقات التتبع. الرابط المحدد كإنذار خاطئ يفتح الآن مباشرة في متصفحك من أي تطبيق. جديد: كيف تصل تنبيهات شاهد إلى ساعتك، مع تنبيه تجريبي.",
+  "notes_ur": "شاہد 3.6.0: جب بھی کوئی ایپ کیمرا یا مائیکروفون آن کرے، شاہد اس کا نام بتاتا ہے (Snapchat، TikTok، کوئی بھی ایپ)۔ جاسوسی کی نگرانی وہ ایپس دکھاتی ہے جو ہر وقت آپ کا مقام دیکھ سکتی ہیں، اور فون کی جانچ ٹریکنگ ایپس پہچانتی ہے۔ غلط انتباہ نشان زد لنک اب کسی بھی ایپ سے سیدھا آپ کے براؤزر میں کھلتا ہے۔ نیا: آپ کی گھڑی پر شاہد کے الرٹس کیسے لیں، آزمائشی الرٹ کے ساتھ۔"
 }
