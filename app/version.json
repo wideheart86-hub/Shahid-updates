@@ -1,7 +1,7 @@
 {
-  "versionCode": 67,
-  "versionName": "3.4.1",
-  "notes_en": "SHAHID 3.4.1: The spy watch now keeps running, so a spy app using your camera or microphone is caught when it happens, not missed or late. It also warns about a photo taken in secret with the screen off and an app in the background turning on the camera or microphone, and every spy warning now makes a sound.",
-  "notes_ar": "شاهد 3.4.1: يبقى كاشف التجسس يعمل الآن، فيكشف تطبيق التجسس الذي يستخدم الكاميرا أو الميكروفون لحظة حدوثه، دون أن يفوته أو يتأخر. ويحذرك أيضا من صورة تلتقط سرا والشاشة مطفأة، ومن تطبيق في الخلفية يشغل الكاميرا أو الميكروفون، وأصبح كل تحذير تجسس يصدر صوتا.",
-  "notes_ur": "شاہد 3.4.1: جاسوسی کی نگرانی اب چلتی رہتی ہے، اس لیے کیمرا یا مائیکروفون استعمال کرنے والی جاسوس ایپ اسی وقت پکڑی جاتی ہے، نہ چھوٹتی ہے نہ دیر ہوتی ہے۔ یہ اسکرین بند ہونے پر چھپ کر لی گئی تصویر اور پس منظر میں کیمرا یا مائیکروفون آن کرنے والی ایپ پر بھی خبردار کرتی ہے، اور ہر جاسوسی انتباہ اب آواز دیتا ہے۔"
+  "versionCode": 68,
+  "versionName": "3.4.2",
+  "notes_en": "SHAHID 3.4.2: Camera and microphone warnings now make a sound also when SHAHID isn't allowed to see which app is open, and tell you how to let SHAHID name the app (Allow usage access). SHAHID also warns when an app is newly allowed to show popups over other apps, also on Huawei phones.",
+  "notes_ar": "شاهد 3.4.2: تصدر تحذيرات الكاميرا والميكروفون الآن صوتا حتى عندما لا يسمح لشاهد برؤية التطبيق المفتوح، وتشرح كيف تسمح لشاهد بتسمية التطبيق (السماح بالوصول إلى الاستخدام). ويحذرك شاهد أيضا عندما يسمح لتطبيق بإظهار نوافذ فوق التطبيقات الأخرى، حتى على هواتف هواوي.",
+  "notes_ur": "شاہد 3.4.2: کیمرا اور مائیکروفون کے انتباہات اب اس وقت بھی آواز دیتے ہیں جب شاہد کو کھلی ایپ دیکھنے کی اجازت نہ ہو، اور بتاتے ہیں کہ شاہد ایپ کا نام کیسے بتا سکتا ہے (استعمال تک رسائی کی اجازت دیں)۔ جب کسی ایپ کو دوسری ایپس کے اوپر پاپ اپس دکھانے کی اجازت ملے تو شاہد خبردار بھی کرتا ہے، ہواوے فونز پر بھی۔"
 }
