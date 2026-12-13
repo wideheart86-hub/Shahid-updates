@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "3.4.2",
-  "notes_en": "SHAHID 3.4.2: Camera and microphone warnings now make a sound also when SHAHID isn't allowed to see which app is open, and tell you how to let SHAHID name the app (Allow usage access). SHAHID also warns when an app is newly allowed to show popups over other apps, also on Huawei phones.",
-  "notes_ar": "شاهد 3.4.2: تصدر تحذيرات الكاميرا والميكروفون الآن صوتا حتى عندما لا يسمح لشاهد برؤية التطبيق المفتوح، وتشرح كيف تسمح لشاهد بتسمية التطبيق (السماح بالوصول إلى الاستخدام). ويحذرك شاهد أيضا عندما يسمح لتطبيق بإظهار نوافذ فوق التطبيقات الأخرى، حتى على هواتف هواوي.",
-  "notes_ur": "شاہد 3.4.2: کیمرا اور مائیکروفون کے انتباہات اب اس وقت بھی آواز دیتے ہیں جب شاہد کو کھلی ایپ دیکھنے کی اجازت نہ ہو، اور بتاتے ہیں کہ شاہد ایپ کا نام کیسے بتا سکتا ہے (استعمال تک رسائی کی اجازت دیں)۔ جب کسی ایپ کو دوسری ایپس کے اوپر پاپ اپس دکھانے کی اجازت ملے تو شاہد خبردار بھی کرتا ہے، ہواوے فونز پر بھی۔"
+  "versionCode": 69,
+  "versionName": "3.4.3",
+  "notes_en": "SHAHID 3.4.3: Scam news is now clearly scam news. The home screen has its own Latest scam news section, and every story has a Scam news label, the news site and when it was reported. Fraud alerts are no longer folded into one line under the Protection is on notice.",
+  "notes_ar": "شاهد 3.4.3: أصبحت أخبار الاحتيال واضحة. للشاشة الرئيسية قسم خاص باسم آخر أخبار الاحتيال، وعلى كل خبر علامة خبر احتيال مع موقع الخبر ووقت نشره. ولم تعد تنبيهات الاحتيال تطوى في سطر واحد تحت إشعار حماية شاهد مفعلة.",
+  "notes_ur": "شاہد 3.4.3: دھوکوں کی خبریں اب صاف پہچانی جاتی ہیں۔ ہوم اسکرین پر دھوکوں کی تازہ خبریں کا الگ حصہ ہے، اور ہر خبر پر دھوکے کی خبر کا لیبل، نیوز سائٹ اور وقت درج ہے۔ دھوکے کی وارننگ اب حفاظت چالو ہے والے نوٹس کے نیچے ایک لائن میں نہیں چھپتی۔"
 }
