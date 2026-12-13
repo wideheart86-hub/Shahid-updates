@@ -1,5 +1,5 @@
 {
-  "version": 71,
+  "version": 72,
   "updated": "2026-12-13",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -528,7 +528,7 @@
       "url": "https://www.thenationalnews.com/news/uae/2026/12/13/abu-dhabi-police-recover-197-million-in-stolen-funds-hours-after-uae-bank-raises-alarm/",
       "image": "https://www.thenationalnews.com/resizer/v2/VTBBMKUHQ5DLTDT6PXSMAZ45JE.jpg?auth=f96e00df02b190a1f637eadf89f77b2752984981f3eb5046d1ed70c61cf551f2&smart=true&width=1200&height=630",
       "source": "thenationalnews.com",
-      "ts": 1797091440,
+      "ts": 1797099000,
       "lang": "en",
       "summary": "Abu Dhabi Police recovered €19.7 million (Dh78.9 million) stolen from a company in Paris in a cross-border financial fraud operation. The funds were traced and frozen within three hours after the ..."
     },
@@ -540,6 +540,15 @@
       "ts": 1797073620,
       "lang": "ar",
       "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ..."
+    },
+    {
+      "title": "Abu Dhabi Police recover $21.5m in international fraud case after freezing funds within three hours",
+      "url": "https://www.arabianbusiness.com/finance/abu-dhabi-police-recover-21-5m-in-international-fraud-case-after-freezing-funds-within-three-hours",
+      "image": "",
+      "source": "arabianbusiness.com",
+      "ts": 1797072360,
+      "lang": "en",
+      "summary": "Abu Dhabi Police recover AED78.9m ($21.5m) stolen from a Paris company in an international fraud case after freezing the funds within three hours ..."
     },
     {
       "title": "Abu Dhabi Police recover €19.7 million in international fraud case, freeze funds within three hours",
@@ -556,15 +565,6 @@
       "image": "https://24.ae/images/2026/12/20261212162740698UL.jpg",
       "source": "24.ae",
       "ts": 1797064020,
-      "lang": "ar",
-      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد 19.7 مليون يورو (نحو 78.9 مليون درهم)، استولى عليها محتالون من إحدى الشركات في العاصمة الفرنسية باريس، بعدما ..."
-    },
-    {
-      "title": "خلال 3 ساعات.. شرطة أبوظبي تتحفظ على 19.7 مليون يورو منهوبة من شركة فرنسية",
-      "url": "https://www.alkhaleej.ae/2026-12-12/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AE%D9%84%D8%A7%D9%84-3-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%AA%D8%AD%D9%81%D8%B8-%D8%B9%D9%84%D9%89-197-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%8A%D9%88%D8%B1%D9%88-%D9%85%D9%86%D9%87%D9%88%D8%A8%D8%A9-%D9%85%D9%86-%D8%B4%D8%B1%D9%83%D8%A9-%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9",
-      "image": "",
-      "source": "alkhaleej.ae",
-      "ts": 1797060960,
       "lang": "ar",
       "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد 19.7 مليون يورو (نحو 78.9 مليون درهم)، استولى عليها محتالون من إحدى الشركات في العاصمة الفرنسية باريس، بعدما ..."
     }
@@ -5568,13 +5568,13 @@
     }
   ],
   "app": {
-    "versionCode": 69,
-    "versionName": "3.4.3",
+    "versionCode": 70,
+    "versionName": "3.5.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "dc87aa1a443167a4badcc6d55234ee23402f3de3cee1030b3b788a565fb83b14",
-    "notes_en": "SHAHID 3.4.3: Scam news is now clearly scam news. The home screen has its own Latest scam news section, and every story has a Scam news label, the news site and when it was reported. Fraud alerts are no longer folded into one line under the Protection is on notice.",
-    "notes_ar": "شاهد 3.4.3: أصبحت أخبار الاحتيال واضحة. للشاشة الرئيسية قسم خاص باسم آخر أخبار الاحتيال، وعلى كل خبر علامة خبر احتيال مع موقع الخبر ووقت نشره. ولم تعد تنبيهات الاحتيال تطوى في سطر واحد تحت إشعار حماية شاهد مفعلة.",
-    "notes_ur": "شاہد 3.4.3: دھوکوں کی خبریں اب صاف پہچانی جاتی ہیں۔ ہوم اسکرین پر دھوکوں کی تازہ خبریں کا الگ حصہ ہے، اور ہر خبر پر دھوکے کی خبر کا لیبل، نیوز سائٹ اور وقت درج ہے۔ دھوکے کی وارننگ اب حفاظت چالو ہے والے نوٹس کے نیچے ایک لائن میں نہیں چھپتی۔"
+    "sha256": "45caff16c250036baecca3d95c667276a5e0950b1c7b321098a4de88eb1f36a7",
+    "notes_en": "SHAHID 3.5.0: Two-step sign-in with an authenticator app and recovery codes (Profile, Sign-in security). Sign-in security asks for your phone's screen lock. Stronger password protection. The spy watch shows when each app last used the camera or microphone. Fixes for very large photos and phone transfers.",
+    "notes_ar": "شاهد 3.5.0: التحقق بخطوتين عبر تطبيق مصادقة مع رموز استرداد (الملف الشخصي، أمان تسجيل الدخول). يطلب أمان تسجيل الدخول قفل شاشة هاتفك. حماية أقوى لكلمة المرور. يعرض كاشف التجسس آخر مرة استخدم فيها كل تطبيق الكاميرا أو الميكروفون. إصلاحات للصور الكبيرة جدا والنقل بين الهواتف.",
+    "notes_ur": "شاہد 3.5.0: تصدیقی ایپ اور بحالی کوڈز کے ساتھ دو مرحلہ سائن ان (پروفائل، سائن ان کی حفاظت)۔ سائن ان کی حفاظت فون کا اسکرین لاک مانگتی ہے۔ پاس ورڈ کی زیادہ مضبوط حفاظت۔ جاسوسی کی نگرانی دکھاتی ہے کہ ہر ایپ نے آخری بار کب کیمرا یا مائیکروفون استعمال کیا۔ بہت بڑی تصاویر اور فون کی منتقلی کے لیے اصلاحات۔"
   },
   "contacts": [
     {
