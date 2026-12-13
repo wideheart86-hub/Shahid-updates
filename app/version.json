@@ -1,7 +1,7 @@
 {
-  "versionCode": 70,
-  "versionName": "3.5.0",
-  "notes_en": "SHAHID 3.5.0: Two-step sign-in with an authenticator app and recovery codes (Profile, Sign-in security). Sign-in security asks for your phone's screen lock. Stronger password protection. The spy watch shows when each app last used the camera or microphone. Fixes for very large photos and phone transfers.",
-  "notes_ar": "شاهد 3.5.0: التحقق بخطوتين عبر تطبيق مصادقة مع رموز استرداد (الملف الشخصي، أمان تسجيل الدخول). يطلب أمان تسجيل الدخول قفل شاشة هاتفك. حماية أقوى لكلمة المرور. يعرض كاشف التجسس آخر مرة استخدم فيها كل تطبيق الكاميرا أو الميكروفون. إصلاحات للصور الكبيرة جدا والنقل بين الهواتف.",
-  "notes_ur": "شاہد 3.5.0: تصدیقی ایپ اور بحالی کوڈز کے ساتھ دو مرحلہ سائن ان (پروفائل، سائن ان کی حفاظت)۔ سائن ان کی حفاظت فون کا اسکرین لاک مانگتی ہے۔ پاس ورڈ کی زیادہ مضبوط حفاظت۔ جاسوسی کی نگرانی دکھاتی ہے کہ ہر ایپ نے آخری بار کب کیمرا یا مائیکروفون استعمال کیا۔ بہت بڑی تصاویر اور فون کی منتقلی کے لیے اصلاحات۔"
+  "versionCode": 71,
+  "versionName": "3.5.1",
+  "notes_en": "SHAHID 3.5.1: Fixed: tapping Sign in with the email and password empty closed SHAHID. What's new now shows the new features of 3.5 and where to try each one: two-step sign-in, when each app last used the camera or microphone, and better account protection.",
+  "notes_ar": "شاهد 3.5.1: إصلاح: كان الضغط على تسجيل الدخول والبريد وكلمة المرور فارغان يغلق شاهد. يعرض الجديد الآن ميزات 3.5 ومكان تجربة كل منها: التحقق بخطوتين، وآخر مرة استخدم فيها كل تطبيق الكاميرا أو الميكروفون، وحماية أقوى للحساب.",
+  "notes_ur": "شاہد 3.5.1: درستگی: ای میل اور پاس ورڈ خالی ہوتے ہوئے سائن ان پر ٹیپ کرنے سے شاہد بند ہو جاتا تھا۔ نیا کیا ہے اب 3.5 کی نئی خصوصیات اور انہیں آزمانے کی جگہ دکھاتا ہے: دو مرحلہ سائن ان، ہر ایپ نے آخری بار کب کیمرا یا مائیکروفون استعمال کیا، اور اکاؤنٹ کی بہتر حفاظت۔"
 }
