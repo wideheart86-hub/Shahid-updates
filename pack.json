@@ -1,5 +1,5 @@
 {
-  "version": 70,
+  "version": 71,
   "updated": "2026-12-13",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -10,6 +10,14 @@
     {
       "domain": "tcsz.top",
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
+    },
+    {
+      "domain": "b-track-au.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "v-track-au.com",
+      "source": "OpenPhish: may target GCC users"
     },
     {
       "domain": "ae-emiratespost-login.live",
@@ -84,6 +92,154 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
+      "domain": "dehoofdzaak.eu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "a2hosted.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.kz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.pt",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "supersrv.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tuzvc.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "trace-location.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "supportsite.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "imtolken.lol",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "assistance-ui.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "10959.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "it-support-desk.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kucoin799.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cerboti.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.mw",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cc.cd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "qbtoit.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "freepage.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "digitalmaillane.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "2bd.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "frostaltd.ru",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "digitalprogram.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "7uh4qt7q2cdu.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "themetrolensonline.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cersop.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.gr",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "weeblysite.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "framer.website",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "urlto.me",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "typedream.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventshouse.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "changjingstudio.no",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "17096209.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "utohuut.icu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cprapid.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cebcero.lat",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "krakenexg.cc",
+      "source": "OpenPhish"
+    },
+    {
       "domain": "microsoft-cloudplatform.com",
       "source": "OpenPhish"
     },
@@ -101,10 +257,6 @@
     },
     {
       "domain": "roblox.com.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "2bd.net",
       "source": "OpenPhish"
     },
     {
@@ -136,10 +288,6 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "assistance-ui.info",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "team-cs.com",
       "source": "OpenPhish"
     },
@@ -149,10 +297,6 @@
     },
     {
       "domain": "microsoft-serverinfra.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.pt",
       "source": "OpenPhish"
     },
     {
@@ -224,10 +368,6 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "eventshouse.app",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "vilenarios.com",
       "source": "OpenPhish"
     },
@@ -237,10 +377,6 @@
     },
     {
       "domain": "verify-tracker.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "weeblysite.com",
       "source": "OpenPhish"
     },
     {
@@ -256,91 +392,7 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "utohuut.icu",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "slplus.pro",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "krakenexg.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.gr",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ubpages.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ceroaeroi.lat",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bookholiyear.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "accountntflxclient-center.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wasmer.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "event-official.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ws-awqrafu.vip",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.kz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bet365-hr.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cathayrblx.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "addliwg.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "teamkl.co",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "imtokengo.cam",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hixo.dev",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "grhgz.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "tokeniam-cdn27-hk35.my",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "servidorweb7.com.br",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "exchange-pairs.live",
       "source": "OpenPhish"
     }
   ],
@@ -5516,13 +5568,13 @@
     }
   ],
   "app": {
-    "versionCode": 68,
-    "versionName": "3.4.2",
+    "versionCode": 69,
+    "versionName": "3.4.3",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "0697476e5e32c9631b8795fa76e30e55d65d6e6216ea31f1f162b9d3e139ef3e",
-    "notes_en": "SHAHID 3.4.2: Camera and microphone warnings now make a sound also when SHAHID isn't allowed to see which app is open, and tell you how to let SHAHID name the app (Allow usage access). SHAHID also warns when an app is newly allowed to show popups over other apps, also on Huawei phones.",
-    "notes_ar": "شاهد 3.4.2: تصدر تحذيرات الكاميرا والميكروفون الآن صوتا حتى عندما لا يسمح لشاهد برؤية التطبيق المفتوح، وتشرح كيف تسمح لشاهد بتسمية التطبيق (السماح بالوصول إلى الاستخدام). ويحذرك شاهد أيضا عندما يسمح لتطبيق بإظهار نوافذ فوق التطبيقات الأخرى، حتى على هواتف هواوي.",
-    "notes_ur": "شاہد 3.4.2: کیمرا اور مائیکروفون کے انتباہات اب اس وقت بھی آواز دیتے ہیں جب شاہد کو کھلی ایپ دیکھنے کی اجازت نہ ہو، اور بتاتے ہیں کہ شاہد ایپ کا نام کیسے بتا سکتا ہے (استعمال تک رسائی کی اجازت دیں)۔ جب کسی ایپ کو دوسری ایپس کے اوپر پاپ اپس دکھانے کی اجازت ملے تو شاہد خبردار بھی کرتا ہے، ہواوے فونز پر بھی۔"
+    "sha256": "dc87aa1a443167a4badcc6d55234ee23402f3de3cee1030b3b788a565fb83b14",
+    "notes_en": "SHAHID 3.4.3: Scam news is now clearly scam news. The home screen has its own Latest scam news section, and every story has a Scam news label, the news site and when it was reported. Fraud alerts are no longer folded into one line under the Protection is on notice.",
+    "notes_ar": "شاهد 3.4.3: أصبحت أخبار الاحتيال واضحة. للشاشة الرئيسية قسم خاص باسم آخر أخبار الاحتيال، وعلى كل خبر علامة خبر احتيال مع موقع الخبر ووقت نشره. ولم تعد تنبيهات الاحتيال تطوى في سطر واحد تحت إشعار حماية شاهد مفعلة.",
+    "notes_ur": "شاہد 3.4.3: دھوکوں کی خبریں اب صاف پہچانی جاتی ہیں۔ ہوم اسکرین پر دھوکوں کی تازہ خبریں کا الگ حصہ ہے، اور ہر خبر پر دھوکے کی خبر کا لیبل، نیوز سائٹ اور وقت درج ہے۔ دھوکے کی وارننگ اب حفاظت چالو ہے والے نوٹس کے نیچے ایک لائن میں نہیں چھپتی۔"
   },
   "contacts": [
     {

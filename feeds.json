@@ -1,5 +1,13 @@
 [
 {
+"domain": "b-track-au.com",
+"source": "OpenPhish: may target GCC users"
+},
+{
+"domain": "v-track-au.com",
+"source": "OpenPhish: may target GCC users"
+},
+{
 "domain": "ae-emiratespost-login.live",
 "source": "Phishing.Database: may target GCC users"
 },
@@ -72,6 +80,154 @@
 "source": "Phishing.Database: may target GCC users"
 },
 {
+"domain": "dehoofdzaak.eu",
+"source": "OpenPhish"
+},
+{
+"domain": "a2hosted.com",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.com.kz",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.com.pt",
+"source": "OpenPhish"
+},
+{
+"domain": "supersrv.de",
+"source": "OpenPhish"
+},
+{
+"domain": "tuzvc.xyz",
+"source": "OpenPhish"
+},
+{
+"domain": "trace-location.info",
+"source": "OpenPhish"
+},
+{
+"domain": "supportsite.help",
+"source": "OpenPhish"
+},
+{
+"domain": "imtolken.lol",
+"source": "OpenPhish"
+},
+{
+"domain": "assistance-ui.info",
+"source": "OpenPhish"
+},
+{
+"domain": "10959.cc",
+"source": "OpenPhish"
+},
+{
+"domain": "it-support-desk.com",
+"source": "OpenPhish"
+},
+{
+"domain": "kucoin799.com",
+"source": "OpenPhish"
+},
+{
+"domain": "cerboti.click",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.mw",
+"source": "OpenPhish"
+},
+{
+"domain": "cc.cd",
+"source": "OpenPhish"
+},
+{
+"domain": "qbtoit.site",
+"source": "OpenPhish"
+},
+{
+"domain": "freepage.cc",
+"source": "OpenPhish"
+},
+{
+"domain": "digitalmaillane.com",
+"source": "OpenPhish"
+},
+{
+"domain": "2bd.net",
+"source": "OpenPhish"
+},
+{
+"domain": "frostaltd.ru",
+"source": "OpenPhish"
+},
+{
+"domain": "digitalprogram.site",
+"source": "OpenPhish"
+},
+{
+"domain": "7uh4qt7q2cdu.com",
+"source": "OpenPhish"
+},
+{
+"domain": "themetrolensonline.com",
+"source": "OpenPhish"
+},
+{
+"domain": "cersop.help",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.com.gr",
+"source": "OpenPhish"
+},
+{
+"domain": "weeblysite.com",
+"source": "OpenPhish"
+},
+{
+"domain": "framer.website",
+"source": "OpenPhish"
+},
+{
+"domain": "urlto.me",
+"source": "OpenPhish"
+},
+{
+"domain": "typedream.app",
+"source": "OpenPhish"
+},
+{
+"domain": "eventshouse.app",
+"source": "OpenPhish"
+},
+{
+"domain": "changjingstudio.no",
+"source": "OpenPhish"
+},
+{
+"domain": "17096209.cc",
+"source": "OpenPhish"
+},
+{
+"domain": "utohuut.icu",
+"source": "OpenPhish"
+},
+{
+"domain": "cprapid.com",
+"source": "OpenPhish"
+},
+{
+"domain": "cebcero.lat",
+"source": "OpenPhish"
+},
+{
+"domain": "krakenexg.cc",
+"source": "OpenPhish"
+},
+{
 "domain": "microsoft-cloudplatform.com",
 "source": "OpenPhish"
 },
@@ -89,10 +245,6 @@
 },
 {
 "domain": "roblox.com.et",
-"source": "OpenPhish"
-},
-{
-"domain": "2bd.net",
 "source": "OpenPhish"
 },
 {
@@ -124,10 +276,6 @@
 "source": "OpenPhish"
 },
 {
-"domain": "assistance-ui.info",
-"source": "OpenPhish"
-},
-{
 "domain": "team-cs.com",
 "source": "OpenPhish"
 },
@@ -137,10 +285,6 @@
 },
 {
 "domain": "microsoft-serverinfra.com",
-"source": "OpenPhish"
-},
-{
-"domain": "roblox.com.pt",
 "source": "OpenPhish"
 },
 {
@@ -212,10 +356,6 @@
 "source": "OpenPhish"
 },
 {
-"domain": "eventshouse.app",
-"source": "OpenPhish"
-},
-{
 "domain": "vilenarios.com",
 "source": "OpenPhish"
 },
@@ -225,10 +365,6 @@
 },
 {
 "domain": "verify-tracker.com",
-"source": "OpenPhish"
-},
-{
-"domain": "weeblysite.com",
 "source": "OpenPhish"
 },
 {
@@ -244,91 +380,7 @@
 "source": "OpenPhish"
 },
 {
-"domain": "utohuut.icu",
-"source": "OpenPhish"
-},
-{
 "domain": "slplus.pro",
-"source": "OpenPhish"
-},
-{
-"domain": "krakenexg.cc",
-"source": "OpenPhish"
-},
-{
-"domain": "roblox.com.gr",
-"source": "OpenPhish"
-},
-{
-"domain": "ubpages.com",
-"source": "OpenPhish"
-},
-{
-"domain": "ceroaeroi.lat",
-"source": "OpenPhish"
-},
-{
-"domain": "bookholiyear.com",
-"source": "OpenPhish"
-},
-{
-"domain": "accountntflxclient-center.com",
-"source": "OpenPhish"
-},
-{
-"domain": "wasmer.app",
-"source": "OpenPhish"
-},
-{
-"domain": "event-official.com",
-"source": "OpenPhish"
-},
-{
-"domain": "ws-awqrafu.vip",
-"source": "OpenPhish"
-},
-{
-"domain": "roblox.com.kz",
-"source": "OpenPhish"
-},
-{
-"domain": "bet365-hr.net",
-"source": "OpenPhish"
-},
-{
-"domain": "cathayrblx.xyz",
-"source": "OpenPhish"
-},
-{
-"domain": "addliwg.com",
-"source": "OpenPhish"
-},
-{
-"domain": "teamkl.co",
-"source": "OpenPhish"
-},
-{
-"domain": "imtokengo.cam",
-"source": "OpenPhish"
-},
-{
-"domain": "hixo.dev",
-"source": "OpenPhish"
-},
-{
-"domain": "grhgz.top",
-"source": "OpenPhish"
-},
-{
-"domain": "tokeniam-cdn27-hk35.my",
-"source": "OpenPhish"
-},
-{
-"domain": "servidorweb7.com.br",
-"source": "OpenPhish"
-},
-{
-"domain": "exchange-pairs.live",
 "source": "OpenPhish"
 }
 ]
