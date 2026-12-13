@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "3.4.3",
-  "notes_en": "SHAHID 3.4.3: Scam news is now clearly scam news. The home screen has its own Latest scam news section, and every story has a Scam news label, the news site and when it was reported. Fraud alerts are no longer folded into one line under the Protection is on notice.",
-  "notes_ar": "شاهد 3.4.3: أصبحت أخبار الاحتيال واضحة. للشاشة الرئيسية قسم خاص باسم آخر أخبار الاحتيال، وعلى كل خبر علامة خبر احتيال مع موقع الخبر ووقت نشره. ولم تعد تنبيهات الاحتيال تطوى في سطر واحد تحت إشعار حماية شاهد مفعلة.",
-  "notes_ur": "شاہد 3.4.3: دھوکوں کی خبریں اب صاف پہچانی جاتی ہیں۔ ہوم اسکرین پر دھوکوں کی تازہ خبریں کا الگ حصہ ہے، اور ہر خبر پر دھوکے کی خبر کا لیبل، نیوز سائٹ اور وقت درج ہے۔ دھوکے کی وارننگ اب حفاظت چالو ہے والے نوٹس کے نیچے ایک لائن میں نہیں چھپتی۔"
+  "versionCode": 70,
+  "versionName": "3.5.0",
+  "notes_en": "SHAHID 3.5.0: Two-step sign-in with an authenticator app and recovery codes (Profile, Sign-in security). Sign-in security asks for your phone's screen lock. Stronger password protection. The spy watch shows when each app last used the camera or microphone. Fixes for very large photos and phone transfers.",
+  "notes_ar": "شاهد 3.5.0: التحقق بخطوتين عبر تطبيق مصادقة مع رموز استرداد (الملف الشخصي، أمان تسجيل الدخول). يطلب أمان تسجيل الدخول قفل شاشة هاتفك. حماية أقوى لكلمة المرور. يعرض كاشف التجسس آخر مرة استخدم فيها كل تطبيق الكاميرا أو الميكروفون. إصلاحات للصور الكبيرة جدا والنقل بين الهواتف.",
+  "notes_ur": "شاہد 3.5.0: تصدیقی ایپ اور بحالی کوڈز کے ساتھ دو مرحلہ سائن ان (پروفائل، سائن ان کی حفاظت)۔ سائن ان کی حفاظت فون کا اسکرین لاک مانگتی ہے۔ پاس ورڈ کی زیادہ مضبوط حفاظت۔ جاسوسی کی نگرانی دکھاتی ہے کہ ہر ایپ نے آخری بار کب کیمرا یا مائیکروفون استعمال کیا۔ بہت بڑی تصاویر اور فون کی منتقلی کے لیے اصلاحات۔"
 }
