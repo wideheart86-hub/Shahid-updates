@@ -1,6 +1,6 @@
 {
-  "version": 69,
-  "updated": "2026-12-12",
+  "version": 70,
+  "updated": "2026-12-13",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -84,95 +84,7 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "gamerstored.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "business-hub-agency.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bolt.host",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "qi.lv",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "091276.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "superlinha.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "business-partner-page.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "digitalmaillane.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "imtaken.lat",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "servidorweb7.com.br",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "imbaken.study",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "freepage.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "eg1xbet.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "pivotino.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kucoin522.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "myrecoverids.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "findmyrecovery.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "settingdevice.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "notifydevice.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "help-istore.info",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "iforgcloudvs-mapagps.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mapsphonelocat.sbs",
+      "domain": "microsoft-cloudplatform.com",
       "source": "OpenPhish"
     },
     {
@@ -180,19 +92,47 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "krakenexg.cc",
+      "domain": "teaqwh.homes",
       "source": "OpenPhish"
     },
     {
-      "domain": "hdm.com.vn",
+      "domain": "tyxdny.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "hoferta.shop",
+      "domain": "roblox.com.et",
       "source": "OpenPhish"
     },
     {
-      "domain": "htpps-robiox.com",
+      "domain": "2bd.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventzones.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "popstep.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "gpcl.cl",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "xelasiz.at",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kucoin598.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kucoin128.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sazivann.at",
       "source": "OpenPhish"
     },
     {
@@ -200,15 +140,87 @@
       "source": "OpenPhish"
     },
     {
+      "domain": "team-cs.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "orientethanol.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "microsoft-serverinfra.com",
+      "source": "OpenPhish"
+    },
+    {
       "domain": "roblox.com.pt",
       "source": "OpenPhish"
     },
     {
-      "domain": "rbcode.net",
+      "domain": "imtolken.biz",
       "source": "OpenPhish"
     },
     {
-      "domain": "pubgmobiletr.com",
+      "domain": "hyisybivip.icu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "g5.lu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hostel.town",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bet365101.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "luxurylifeconditions.cfd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cloudtahoe.cloud",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ly",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.et",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bolt.host",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "isencao.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "myrecoveryds.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lcloudsettinngs.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lcloudsettinng.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "workshopcommunitycreator.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "findmynotifycations.help",
       "source": "OpenPhish"
     },
     {
@@ -216,19 +228,119 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "teamns.co",
+      "domain": "vilenarios.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "emilianocarmona.com",
+      "domain": "bet63-76.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "auth-secure.me",
+      "domain": "verify-tracker.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "lannoams.com",
+      "domain": "weeblysite.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "page-testazertytest.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "goo.su",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "apkpure.co.in",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "utohuut.icu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "slplus.pro",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "krakenexg.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.gr",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ubpages.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ceroaeroi.lat",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bookholiyear.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "accountntflxclient-center.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "wasmer.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "event-official.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ws-awqrafu.vip",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.kz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bet365-hr.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cathayrblx.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "addliwg.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "teamkl.co",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "imtokengo.cam",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hixo.dev",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "grhgz.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tokeniam-cdn27-hk35.my",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "servidorweb7.com.br",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "exchange-pairs.live",
       "source": "OpenPhish"
     }
   ],
@@ -360,6 +472,15 @@
   ],
   "news": [
     {
+      "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/13/abu-dhabi-police-recover-197-million-in-stolen-funds-hours-after-uae-bank-raises-alarm/",
+      "image": "https://www.thenationalnews.com/resizer/v2/VTBBMKUHQ5DLTDT6PXSMAZ45JE.jpg?auth=f96e00df02b190a1f637eadf89f77b2752984981f3eb5046d1ed70c61cf551f2&smart=true&width=1200&height=630",
+      "source": "thenationalnews.com",
+      "ts": 1797091440,
+      "lang": "en",
+      "summary": "Abu Dhabi Police recovered €19.7 million (Dh78.9 million) stolen from a company in Paris in a cross-border financial fraud operation. The funds were traced and frozen within three hours after the ..."
+    },
+    {
       "title": "شرطة أبوظبي تسترد 19.7 مليون يورو في عملية احتيال دولية خلال 3 ساعات",
       "url": "https://www.albayan.ae/news/uae/abu-dhabi/1571324",
       "image": "https://www.albayan.ae/assets/images/2026/12/12/5454948.jpg",
@@ -369,18 +490,9 @@
       "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ..."
     },
     {
-      "title": "Abu Dhabi Police recover $21.5m in international fraud case after freezing funds within three hours",
-      "url": "https://www.arabianbusiness.com/finance/abu-dhabi-police-recover-21-5m-in-international-fraud-case-after-freezing-funds-within-three-hours",
-      "image": "",
-      "source": "arabianbusiness.com",
-      "ts": 1797072360,
-      "lang": "en",
-      "summary": "Abu Dhabi Police recover AED78.9m ($21.5m) stolen from a Paris company in an international fraud case after freezing the funds within three hours ..."
-    },
-    {
       "title": "Abu Dhabi Police recover €19.7 million in international fraud case, freeze funds within three hours",
-      "url": "https://www.wam.ae/en/article/c3pqouw-abu-dhabi-police-recover-€197-million",
-      "image": "",
+      "url": "https://www.wam.ae/en/article/c3pqouw-abu-dhabi-police-recover-%E2%82%AC197-million",
+      "image": "https://www.wam.ae/assets/images/logo/logo.png",
       "source": "wam.ae",
       "ts": 1797071100,
       "lang": "en",
@@ -5404,13 +5516,13 @@
     }
   ],
   "app": {
-    "versionCode": 67,
-    "versionName": "3.4.1",
+    "versionCode": 68,
+    "versionName": "3.4.2",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "e093a8f4d7e9722157821083a936406b147cb61ca00e23f7061826385b2d13d0",
-    "notes_en": "SHAHID 3.4.1: The spy watch now keeps running, so a spy app using your camera or microphone is caught when it happens, not missed or late. It also warns about a photo taken in secret with the screen off and an app in the background turning on the camera or microphone, and every spy warning now makes a sound.",
-    "notes_ar": "شاهد 3.4.1: يبقى كاشف التجسس يعمل الآن، فيكشف تطبيق التجسس الذي يستخدم الكاميرا أو الميكروفون لحظة حدوثه، دون أن يفوته أو يتأخر. ويحذرك أيضا من صورة تلتقط سرا والشاشة مطفأة، ومن تطبيق في الخلفية يشغل الكاميرا أو الميكروفون، وأصبح كل تحذير تجسس يصدر صوتا.",
-    "notes_ur": "شاہد 3.4.1: جاسوسی کی نگرانی اب چلتی رہتی ہے، اس لیے کیمرا یا مائیکروفون استعمال کرنے والی جاسوس ایپ اسی وقت پکڑی جاتی ہے، نہ چھوٹتی ہے نہ دیر ہوتی ہے۔ یہ اسکرین بند ہونے پر چھپ کر لی گئی تصویر اور پس منظر میں کیمرا یا مائیکروفون آن کرنے والی ایپ پر بھی خبردار کرتی ہے، اور ہر جاسوسی انتباہ اب آواز دیتا ہے۔"
+    "sha256": "0697476e5e32c9631b8795fa76e30e55d65d6e6216ea31f1f162b9d3e139ef3e",
+    "notes_en": "SHAHID 3.4.2: Camera and microphone warnings now make a sound also when SHAHID isn't allowed to see which app is open, and tell you how to let SHAHID name the app (Allow usage access). SHAHID also warns when an app is newly allowed to show popups over other apps, also on Huawei phones.",
+    "notes_ar": "شاهد 3.4.2: تصدر تحذيرات الكاميرا والميكروفون الآن صوتا حتى عندما لا يسمح لشاهد برؤية التطبيق المفتوح، وتشرح كيف تسمح لشاهد بتسمية التطبيق (السماح بالوصول إلى الاستخدام). ويحذرك شاهد أيضا عندما يسمح لتطبيق بإظهار نوافذ فوق التطبيقات الأخرى، حتى على هواتف هواوي.",
+    "notes_ur": "شاہد 3.4.2: کیمرا اور مائیکروفون کے انتباہات اب اس وقت بھی آواز دیتے ہیں جب شاہد کو کھلی ایپ دیکھنے کی اجازت نہ ہو، اور بتاتے ہیں کہ شاہد ایپ کا نام کیسے بتا سکتا ہے (استعمال تک رسائی کی اجازت دیں)۔ جب کسی ایپ کو دوسری ایپس کے اوپر پاپ اپس دکھانے کی اجازت ملے تو شاہد خبردار بھی کرتا ہے، ہواوے فونز پر بھی۔"
   },
   "contacts": [
     {
