@@ -1,6 +1,6 @@
 {
-  "version": 74,
-  "updated": "2026-12-13",
+  "version": 75,
+  "updated": "2026-12-14",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -12,11 +12,11 @@
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
     },
     {
-      "domain": "b-track-au.com",
+      "domain": "track-qw.com",
       "source": "OpenPhish: may target GCC users"
     },
     {
-      "domain": "v-track-au.com",
+      "domain": "qd-track-au.com",
       "source": "OpenPhish: may target GCC users"
     },
     {
@@ -92,139 +92,19 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "dehoofdzaak.eu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "a2hosted.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.kz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.pt",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "supersrv.de",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "tuzvc.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "trace-location.info",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "supportsite.help",
       "source": "OpenPhish"
     },
     {
-      "domain": "imtolken.lol",
+      "domain": "gt.tc",
       "source": "OpenPhish"
     },
     {
-      "domain": "assistance-ui.info",
+      "domain": "lolike.cyou",
       "source": "OpenPhish"
     },
     {
-      "domain": "10959.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "it-support-desk.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kucoin799.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cerboti.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.mw",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cc.cd",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "qbtoit.site",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "freepage.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "digitalmaillane.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "2bd.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "frostaltd.ru",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "digitalprogram.site",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "7uh4qt7q2cdu.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "themetrolensonline.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cersop.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.gr",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "weeblysite.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "framer.website",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "urlto.me",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "typedream.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "eventshouse.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "changjingstudio.no",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "17096209.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "utohuut.icu",
+      "domain": "romafitness.live",
       "source": "OpenPhish"
     },
     {
@@ -232,55 +112,35 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "cebcero.lat",
+      "domain": "cateringkoeln.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "krakenexg.cc",
+      "domain": "teambqi.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "microsoft-cloudplatform.com",
+      "domain": "atendimento-empresa.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.ss",
+      "domain": "pinme.dev",
       "source": "OpenPhish"
     },
     {
-      "domain": "teaqwh.homes",
+      "domain": "wdbjg.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "tyxdny.com",
+      "domain": "cbcci.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.et",
+      "domain": "saribasambiental.com.br",
       "source": "OpenPhish"
     },
     {
-      "domain": "eventzones.de",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "popstep.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "gpcl.cl",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "xelasiz.at",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kucoin598.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kucoin128.com",
+      "domain": "rasmes.at",
       "source": "OpenPhish"
     },
     {
@@ -288,55 +148,7 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "team-cs.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "orientethanol.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "microsoft-serverinfra.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "imtolken.biz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hyisybivip.icu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "g5.lu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hostel.town",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bet365101.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ss",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "luxurylifeconditions.cfd",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cloudtahoe.cloud",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ly",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.et",
+      "domain": "helpdesksso.com",
       "source": "OpenPhish"
     },
     {
@@ -344,31 +156,127 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "isencao.click",
+      "domain": "qwxbu.top",
       "source": "OpenPhish"
     },
     {
-      "domain": "myrecoveryds.help",
+      "domain": "level2otpsecurity.autos",
       "source": "OpenPhish"
     },
     {
-      "domain": "lcloudsettinngs.help",
+      "domain": "roblox.ss",
       "source": "OpenPhish"
     },
     {
-      "domain": "lcloudsettinng.help",
+      "domain": "trc4r.cam",
       "source": "OpenPhish"
     },
     {
-      "domain": "workshopcommunitycreator.com",
+      "domain": "flagofficials.org",
       "source": "OpenPhish"
     },
     {
-      "domain": "findmynotifycations.help",
+      "domain": "business-hub-agency.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "vilenarios.com",
+      "domain": "roblox.com.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "44433t.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "k2266.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "typedream.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "dgf-jp.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventshouse.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "nxuwo.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "buffetcrepesrequinte.com.br",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sdrschool.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "chpost-informations.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lyqub.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "2bd.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "postch-reprogrammation.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "craftum.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "changjingstudio.no",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "robiox.com.gr",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "oge.lol",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "framer.wiki",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "zzsyfzs.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "loginservice.cloud",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "pageshare.ai",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "oaklandpsychiatricfacility.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "whatstaqq.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "89786586.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "whtasaqq.com",
       "source": "OpenPhish"
     },
     {
@@ -376,23 +284,71 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "verify-tracker.com",
+      "domain": "viciflcw.vip",
       "source": "OpenPhish"
     },
     {
-      "domain": "page-testazertytest.info",
+      "domain": "schubert-kamphausen.de",
       "source": "OpenPhish"
     },
     {
-      "domain": "goo.su",
+      "domain": "fakinthefunk.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "apkpure.co.in",
+      "domain": "netllx.sbs",
       "source": "OpenPhish"
     },
     {
-      "domain": "slplus.pro",
+      "domain": "whstaqq.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventzones.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "veltrixanova47.pro",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "parcelledger.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "credolifesciences.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "support-info-renouvellementcom.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "jpmorganasset.in",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "coermi.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mybcgam.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "it-support-desk.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ceaopss.lat",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sclaree-cosmetic.ir",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tablondelancla.cl",
       "source": "OpenPhish"
     }
   ],
@@ -5568,13 +5524,13 @@
     }
   ],
   "app": {
-    "versionCode": 72,
-    "versionName": "3.6.0",
+    "versionCode": 73,
+    "versionName": "3.6.1",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "3a9c8b24f1b4e220c243b3bdcbe15b78ba0cc41645fbd888ed134fb7abb9da94",
-    "notes_en": "SHAHID 3.6.0: Every time any app turns on the camera or microphone, SHAHID names it (Snapchat, TikTok, any app). The spy watch shows apps that can see where you are all the time, and the phone check-up spots tracking apps. A link marked as a false alarm now opens straight in your browser from any app. New: how to get SHAHID's alerts on your watch, with a test alert.",
-    "notes_ar": "شاهد 3.6.0: في كل مرة يشغل فيها أي تطبيق الكاميرا أو الميكروفون يذكر شاهد اسمه (Snapchat أو TikTok أو أي تطبيق). يعرض كاشف التجسس التطبيقات التي تستطيع معرفة مكانك طوال الوقت، ويكشف فحص الهاتف تطبيقات التتبع. الرابط المحدد كإنذار خاطئ يفتح الآن مباشرة في متصفحك من أي تطبيق. جديد: كيف تصل تنبيهات شاهد إلى ساعتك، مع تنبيه تجريبي.",
-    "notes_ur": "شاہد 3.6.0: جب بھی کوئی ایپ کیمرا یا مائیکروفون آن کرے، شاہد اس کا نام بتاتا ہے (Snapchat، TikTok، کوئی بھی ایپ)۔ جاسوسی کی نگرانی وہ ایپس دکھاتی ہے جو ہر وقت آپ کا مقام دیکھ سکتی ہیں، اور فون کی جانچ ٹریکنگ ایپس پہچانتی ہے۔ غلط انتباہ نشان زد لنک اب کسی بھی ایپ سے سیدھا آپ کے براؤزر میں کھلتا ہے۔ نیا: آپ کی گھڑی پر شاہد کے الرٹس کیسے لیں، آزمائشی الرٹ کے ساتھ۔"
+    "sha256": "cfc8f93a59bbafdb7c88609fb90d8b0ac8555441aeb95ea544ace6d535bcd8c1",
+    "notes_en": "SHAHID 3.6.1: Let SHAHID run in the background now works on Huawei phones (no more empty Open with box). A family practice message now says whether it really went, and the other phone checks for family messages when SHAHID opens or the phone is unlocked. New: Check for family messages now. The UAE PASS test sign-in no longer closes SHAHID.",
+    "notes_ar": "شاهد 3.6.1: اسمح لشاهد بالعمل في الخلفية يعمل الآن في هواتف Huawei (بدون نافذة فتح باستخدام الفارغة). تمرين العائلة يخبرك الآن هل وصل فعلا، والهاتف الآخر يفحص رسائل العائلة عند فتح شاهد أو فتح قفل الهاتف. جديد: افحص رسائل العائلة الآن. تجربة الدخول بالهوية الرقمية لم تعد تغلق شاهد.",
+    "notes_ur": "شاہد 3.6.1: شاہد کو پس منظر میں چلنے دیں اب Huawei فونز پر کام کرتا ہے (خالی اس سے کھولیں باکس نہیں)۔ خاندان کی مشق کا پیغام اب بتاتا ہے کہ کیا وہ واقعی گیا، اور دوسرا فون شاہد کھولنے یا فون ان لاک کرنے پر خاندان کے پیغامات چیک کرتا ہے۔ نیا: خاندان کے پیغامات ابھی چیک کریں۔ یو اے ای پاس ٹیسٹ سائن ان اب شاہد کو بند نہیں کرتا۔"
   },
   "contacts": [
     {
