@@ -1,7 +1,7 @@
 {
-  "versionCode": 72,
-  "versionName": "3.6.0",
-  "notes_en": "SHAHID 3.6.0: Every time any app turns on the camera or microphone, SHAHID names it (Snapchat, TikTok, any app). The spy watch shows apps that can see where you are all the time, and the phone check-up spots tracking apps. A link marked as a false alarm now opens straight in your browser from any app. New: how to get SHAHID's alerts on your watch, with a test alert.",
-  "notes_ar": "شاهد 3.6.0: في كل مرة يشغل فيها أي تطبيق الكاميرا أو الميكروفون يذكر شاهد اسمه (Snapchat أو TikTok أو أي تطبيق). يعرض كاشف التجسس التطبيقات التي تستطيع معرفة مكانك طوال الوقت، ويكشف فحص الهاتف تطبيقات التتبع. الرابط المحدد كإنذار خاطئ يفتح الآن مباشرة في متصفحك من أي تطبيق. جديد: كيف تصل تنبيهات شاهد إلى ساعتك، مع تنبيه تجريبي.",
-  "notes_ur": "شاہد 3.6.0: جب بھی کوئی ایپ کیمرا یا مائیکروفون آن کرے، شاہد اس کا نام بتاتا ہے (Snapchat، TikTok، کوئی بھی ایپ)۔ جاسوسی کی نگرانی وہ ایپس دکھاتی ہے جو ہر وقت آپ کا مقام دیکھ سکتی ہیں، اور فون کی جانچ ٹریکنگ ایپس پہچانتی ہے۔ غلط انتباہ نشان زد لنک اب کسی بھی ایپ سے سیدھا آپ کے براؤزر میں کھلتا ہے۔ نیا: آپ کی گھڑی پر شاہد کے الرٹس کیسے لیں، آزمائشی الرٹ کے ساتھ۔"
+  "versionCode": 73,
+  "versionName": "3.6.1",
+  "notes_en": "SHAHID 3.6.1: Let SHAHID run in the background now works on Huawei phones (no more empty Open with box). A family practice message now says whether it really went, and the other phone checks for family messages when SHAHID opens or the phone is unlocked. New: Check for family messages now. The UAE PASS test sign-in no longer closes SHAHID.",
+  "notes_ar": "شاهد 3.6.1: اسمح لشاهد بالعمل في الخلفية يعمل الآن في هواتف Huawei (بدون نافذة فتح باستخدام الفارغة). تمرين العائلة يخبرك الآن هل وصل فعلا، والهاتف الآخر يفحص رسائل العائلة عند فتح شاهد أو فتح قفل الهاتف. جديد: افحص رسائل العائلة الآن. تجربة الدخول بالهوية الرقمية لم تعد تغلق شاهد.",
+  "notes_ur": "شاہد 3.6.1: شاہد کو پس منظر میں چلنے دیں اب Huawei فونز پر کام کرتا ہے (خالی اس سے کھولیں باکس نہیں)۔ خاندان کی مشق کا پیغام اب بتاتا ہے کہ کیا وہ واقعی گیا، اور دوسرا فون شاہد کھولنے یا فون ان لاک کرنے پر خاندان کے پیغامات چیک کرتا ہے۔ نیا: خاندان کے پیغامات ابھی چیک کریں۔ یو اے ای پاس ٹیسٹ سائن ان اب شاہد کو بند نہیں کرتا۔"
 }
