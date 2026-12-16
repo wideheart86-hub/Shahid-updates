@@ -1,6 +1,6 @@
 {
-  "version": 75,
-  "updated": "2026-12-14",
+  "version": 76,
+  "updated": "2026-12-16",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -12,11 +12,19 @@
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
     },
     {
-      "domain": "track-qw.com",
+      "domain": "track-qp.com",
       "source": "OpenPhish: may target GCC users"
     },
     {
-      "domain": "qd-track-au.com",
+      "domain": "track-qu.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-qo.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-qf.com",
       "source": "OpenPhish: may target GCC users"
     },
     {
@@ -92,243 +100,71 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "supportsite.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "gt.tc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "lolike.cyou",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "romafitness.live",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cprapid.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cateringkoeln.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "teambqi.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "atendimento-empresa.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "pinme.dev",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wdbjg.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cbcci.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "saribasambiental.com.br",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rasmes.at",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "sazivann.at",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "helpdesksso.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bolt.host",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "qwxbu.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "level2otpsecurity.autos",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ss",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "trc4r.cam",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "flagofficials.org",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "business-hub-agency.com",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "roblox.com.ss",
       "source": "OpenPhish"
     },
     {
-      "domain": "44433t.com",
+      "domain": "wvvwroblox.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "k2266.cc",
+      "domain": "u.gy",
       "source": "OpenPhish"
     },
     {
-      "domain": "typedream.app",
+      "domain": "citi0662.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "dgf-jp.com",
+      "domain": "hcap.wtf",
       "source": "OpenPhish"
     },
     {
-      "domain": "eventshouse.app",
+      "domain": "myvnc.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "nxuwo.xyz",
+      "domain": "roblox.et",
       "source": "OpenPhish"
     },
     {
-      "domain": "buffetcrepesrequinte.com.br",
+      "domain": "fidelitynexor.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "sdrschool.com",
+      "domain": "fixonget.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "chpost-informations.com",
+      "domain": "ext-openai.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "lyqub.cc",
+      "domain": "slimehub.dev",
       "source": "OpenPhish"
     },
     {
-      "domain": "2bd.net",
+      "domain": "ionoscloud.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "postch-reprogrammation.com",
+      "domain": "cabinder.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "craftum.io",
+      "domain": "one-axa.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "changjingstudio.no",
+      "domain": "m365-uni-jena.de",
       "source": "OpenPhish"
     },
     {
-      "domain": "robiox.com.gr",
+      "domain": "monstreamingsvideo.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "oge.lol",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "framer.wiki",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "zzsyfzs.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "loginservice.cloud",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "pageshare.ai",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "oaklandpsychiatricfacility.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whatstaqq.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "89786586.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whtasaqq.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bet63-76.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "viciflcw.vip",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "schubert-kamphausen.de",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "fakinthefunk.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "netllx.sbs",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whstaqq.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "eventzones.de",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "veltrixanova47.pro",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "parcelledger.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "credolifesciences.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "support-info-renouvellementcom.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "jpmorganasset.in",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "coermi.click",
+      "domain": "ukshma.org",
       "source": "OpenPhish"
     },
     {
@@ -336,19 +172,239 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "it-support-desk.com",
+      "domain": "bacofalbella.online",
       "source": "OpenPhish"
     },
     {
-      "domain": "ceaopss.lat",
+      "domain": "ihee.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "sclaree-cosmetic.ir",
+      "domain": "digitalmaillane.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "tablondelancla.cl",
+      "domain": "swatantradisha.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ly",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.et",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ithelptoday.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "b25-75.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "teaqwk.homes",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "loothubs.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "himalayaacuclinic.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.kz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "body0329-120.beer",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "canjear-ahora.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "advanced-site.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bl-s.me",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "multysensegroup.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.pt",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "craftum.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "960925.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "pressurepoints.com.au",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "413141.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "arthicasi.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sudoindustries.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "security2levelaruba.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "leveltwoarubaspid.store",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "suspick.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "exazmks.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "business-partner-page.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "qomirel.shop",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "avciemlak.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "exazmas.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "agent-all-the-smoke.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "iupouihb.icu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "icloud-photo.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "beneficiariosbhd-do.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "exmassjjjxxbbwx829jd.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "help-istore.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lc365-demo.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "beact.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "inqtube.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "teaqwl.homes",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "uyjtn.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "wasmer.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ceiling.cat",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ceropose.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "programy.net.pl",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventzones.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "maradonianosdelsur.ar",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "onlyonetechgilll.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cprapid.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "assistance-ui.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "dlsl.ch",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "trackcolispost.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fgxhf.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "izafk.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "spoo.me",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "att-bills.com",
       "source": "OpenPhish"
     }
   ],
@@ -480,6 +536,24 @@
   ],
   "news": [
     {
+      "title": "Price looks normal? It could still be a scam, Dubai residents warned",
+      "url": "https://www.khaleejtimes.com/business/price-looks-normal-it-could-still-be-a-scam-dubai-residents-warned",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-09-01/z1m6l1d3/Scam.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=35,0,813,542",
+      "source": "khaleejtimes.com",
+      "ts": 1797285600,
+      "lang": "en",
+      "summary": "Scammers now use believable prices to trap buyers. Dubai consumer protection chief explains the checks to make before paying for cars, holidays or tickets ..."
+    },
+    {
+      "title": "AI used in a third of all UAE online fraud, analysts find",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/15/ai-used-in-one-third-of-uae-online-fraud-analysts-find/",
+      "image": "https://www.thenationalnews.com/resizer/v2/U3KDYTZF45L3WJXQKKPN4TE2AA.jpg?auth=5262344c40751f7e69a316657cdc5bdac4ea4e9635fff0339c5d2d39ffa3d16e&smart=true&width=1200&height=630",
+      "source": "thenationalnews.com",
+      "ts": 1797274440,
+      "lang": "en",
+      "summary": "Almost one in three online frauds in the UAE uses artificial intelligence, with 59 per cent of all money lost through websites and mobile apps, a study has found."
+    },
+    {
       "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
       "url": "https://www.thenationalnews.com/news/uae/2026/12/13/abu-dhabi-police-recover-197-million-in-stolen-funds-hours-after-uae-bank-raises-alarm/",
       "image": "https://www.thenationalnews.com/resizer/v2/VTBBMKUHQ5DLTDT6PXSMAZ45JE.jpg?auth=f96e00df02b190a1f637eadf89f77b2752984981f3eb5046d1ed70c61cf551f2&smart=true&width=1200&height=630",
@@ -498,15 +572,6 @@
       "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ..."
     },
     {
-      "title": "Abu Dhabi Police recover $21.5m in international fraud case after freezing funds within three hours",
-      "url": "https://www.arabianbusiness.com/finance/abu-dhabi-police-recover-21-5m-in-international-fraud-case-after-freezing-funds-within-three-hours",
-      "image": "",
-      "source": "arabianbusiness.com",
-      "ts": 1797072360,
-      "lang": "en",
-      "summary": "Abu Dhabi Police recover AED78.9m ($21.5m) stolen from a Paris company in an international fraud case after freezing the funds within three hours ..."
-    },
-    {
       "title": "Abu Dhabi Police recover €19.7 million in international fraud case, freeze funds within three hours",
       "url": "https://www.wam.ae/en/article/c3pqouw-abu-dhabi-police-recover-%E2%82%AC197-million",
       "image": "https://www.wam.ae/assets/images/logo/logo.png",
@@ -514,15 +579,6 @@
       "ts": 1797071100,
       "lang": "en",
       "summary": "Abu Dhabi Police, in cooperation with the relevant authorities and partners, have recovered €19.7 million (approximately AED78.9 million) fraudulently obtained from a company in Paris, France, in an ..."
-    },
-    {
-      "title": "خلال 3 ساعات.. شرطة أبوظبي تسترد 78.9 مليون درهم في عملية احتيال دولية",
-      "url": "https://24.ae/article/973007/%D8%AE%D9%84%D8%A7%D9%84-3-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B3%D8%AA%D8%B1%D8%AF-789-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D8%B1%D9%87%D9%85-%D9%81%D9%8A-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
-      "image": "https://24.ae/images/2026/12/20261212162740698UL.jpg",
-      "source": "24.ae",
-      "ts": 1797064020,
-      "lang": "ar",
-      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد 19.7 مليون يورو (نحو 78.9 مليون درهم)، استولى عليها محتالون من إحدى الشركات في العاصمة الفرنسية باريس، بعدما ..."
     }
   ],
   "bad_apps": [],
