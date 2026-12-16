@@ -6,7 +6,7 @@
    "type": "VASP Licence",
    "status": "Active",
    "ref": "VL/26/12/001",
-   "site": "",
+   "site": "triple-a.io",
    "url": "https://www.vara.ae/en/licenses-and-register/public-register/triple-a-technologies-fzco/"
   },
   {
@@ -24,7 +24,7 @@
    "type": "VASP Licence",
    "status": "Active",
    "ref": "VL/26/11/001",
-   "site": "",
+   "site": "getstake.com",
    "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/"
   },
   {
@@ -1090,5 +1090,5 @@
    "url": "https://www.adgm.com/media/announcements/fsra-alerts-the-public-to-false-and-misleading-claims-made-by-nour-partners"
   }
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-16"
 }
