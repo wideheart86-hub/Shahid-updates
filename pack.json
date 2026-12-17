@@ -1,6 +1,6 @@
 {
-  "version": 77,
-  "updated": "2026-12-16",
+  "version": 78,
+  "updated": "2026-12-17",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -10,6 +10,30 @@
     {
       "domain": "tcsz.top",
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
+    },
+    {
+      "domain": "track-qg.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-qz.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-qs.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-qx.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-qd.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-qi.com",
+      "source": "OpenPhish: may target GCC users"
     },
     {
       "domain": "ae-emiratespost-login.live",
@@ -84,11 +108,283 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "id-id.net",
+      "domain": "ithelpbay.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fixonget.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "braventhornix.pro",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.pt",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "authentication.ms",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sazivann.at",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "01kk.vip",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "aniter65.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "zerodev.tools",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "spotifyapks.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "399202.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.in",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "exazmcs.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bywbit.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kucoinus.bar",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bysbit.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "zco.mx",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "livepackagetracking.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventshouse.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "typedream.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.et",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "weeblysite.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "my.id",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "events-game.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ezzzyy.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "robiox.com.gr",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ly",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.et",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "citrusfor.icu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventzones.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "craftum.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "brodinsplat.se",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "dmalldev.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cxkoda.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "web.id",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sprl.me",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "zdeals.vn",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fexlumis.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "2550983.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rbxcalculatorpro.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sharemyhtml.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "akalabar.com.br",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bet12121.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fidelitynexoe.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "systemsharbor.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "amwaheed.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tciekn.biz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "work.gd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mieten-4003156381.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "resourcer.club",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eprime-retrofacturation.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "beact.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "g5.lu",
       "source": "OpenPhish"
     },
     {
       "domain": "roblox.com.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lc365-demo.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sendfiend.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "business-partner-center.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "signmap.live",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "security-mailer.nl",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "digitalmaillane.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rasmes.at",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "thalvornexis.pro",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ventajadirecta.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mimagyarok.hu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "nexusqal.garden",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "workshopcommunitysharevote.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "us.ci",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.kg",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "software-ledger.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "id-id.net",
       "source": "OpenPhish"
     },
     {
@@ -105,190 +401,6 @@
     },
     {
       "domain": "sxmyvip.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bolt.host",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "gt.tc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "occasioneweb.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mydomain.zone",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mimagyarok.hu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "coloradoskitowns.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "digitalmaillane.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "journaltechnews.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "typedream.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "zahlen-swisspost.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "zwthy.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "reclamos-online.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "nasfilms.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "itdeskio.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "web.id",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "smbcapp.store",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "quintavernoxium.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bookwork.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "tciekn.co",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "solunastar.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "daftloginauth.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "winterhavenpoint.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rbcode.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ly",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "reservation-errore2041.info",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wasmer.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rehost.page",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "netfllixhappynewyear.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "sharemyhtml.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hoteltodoincluido.org",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "iupouihb.icu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "housingtour-ease-xo.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "steamcommunify.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "qbitship.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "annieavocate.info",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.gr",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "g5.lu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "34907436365.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "soporte-gps.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "localizado-ls.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "adrenalin.win",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "secure-scores.co",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.pt",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "fixonget.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "soporte-mp.com",
       "source": "OpenPhish"
     }
   ],
@@ -424,9 +536,18 @@
       "url": "https://www.gulftoday.ae/news/2026/12/16/uae-embassy-in-beirut-warns-against-fraudulent-messages-and-calls-seeking-financial-transfers",
       "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/16/1134592.webp",
       "source": "gulftoday.ae",
-      "ts": 1797364620,
+      "ts": 1797415020,
       "lang": "en",
       "summary": "The Embassy of the United Arab Emirates in Beirut has warned of suspicious messages and phone calls requesting financial transfers from individuals ..."
+    },
+    {
+      "title": "سفارة الإمارات في بيروت تحذّر من اتصالات احتيالية تطلب تحويلات مالية",
+      "url": "https://www.alkhaleej.ae/2026-12-16/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D8%A8-%D8%AA%D8%AD%D9%88%D9%8A%D9%84%D8%A7%D8%AA-%D9%85%D8%A7%D9%84%D9%8A%D8%A9",
+      "image": "",
+      "source": "alkhaleej.ae",
+      "ts": 1797413160,
+      "lang": "ar",
+      "summary": "حذّرت سفارة دولة الإمارات العربية المتحدة في بيروت من «مراسلات أو اتصالات هاتفية مشبوهة تطلب تحويلات مالية، وتدّعي صدورها عن السفارة أو أحد موظفيها». ودعت السفارة، في تنبيه نشرته أمس، جميع المتعاملين ..."
     },
     {
       "title": "Price looks normal? It could still be a scam, Dubai residents warned",
@@ -436,15 +557,6 @@
       "ts": 1797285600,
       "lang": "en",
       "summary": "Scammers now use believable prices to trap buyers. Dubai consumer protection chief explains the checks to make before paying for cars, holidays or tickets ..."
-    },
-    {
-      "title": "AI used in a third of all UAE online fraud, analysts find",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/15/ai-used-in-one-third-of-uae-online-fraud-analysts-find/",
-      "image": "https://www.thenationalnews.com/resizer/v2/U3KDYTZF45L3WJXQKKPN4TE2AA.jpg?auth=5262344c40751f7e69a316657cdc5bdac4ea4e9635fff0339c5d2d39ffa3d16e&smart=true&width=1200&height=630",
-      "source": "thenationalnews.com",
-      "ts": 1797274440,
-      "lang": "en",
-      "summary": "Almost one in three online frauds in the UAE uses artificial intelligence, with 59 per cent of all money lost through websites and mobile apps, a study has found."
     },
     {
       "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
@@ -480,6 +592,15 @@
   ],
   "licensed": [
     {
+      "name": "RedotX (Oasis) FZE",
+      "reg": "VARA",
+      "type": "In-Principle Approval (“IPA”)",
+      "status": "Issued",
+      "ref": "IPA/26/12/003",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/redotx-oasis-fze/"
+    },
+    {
       "name": "Triple-A Technologies FZCO",
       "reg": "VARA",
       "type": "VASP Licence",
@@ -487,6 +608,15 @@
       "ref": "VL/26/12/001",
       "site": "triple-a.io",
       "url": "https://www.vara.ae/en/licenses-and-register/public-register/triple-a-technologies-fzco/"
+    },
+    {
+      "name": "WB Fintech Development FZE (WhiteBIT)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/12/002",
+      "site": "",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/wb-fintech-development-fze-whitebit/"
     },
     {
       "name": "Davensi AM FZCO",
@@ -541,15 +671,6 @@
       "ref": "VL/26/10/001",
       "site": "rain.com",
       "url": "https://www.vara.ae/en/licenses-and-register/public-register/rain-mena-fze/"
-    },
-    {
-      "name": "WB Fintech Development FZE (WhiteBIT)",
-      "reg": "VARA",
-      "type": "In-Principle Approval (“IPA”)",
-      "status": "Issued",
-      "ref": "IPA/26/09/001",
-      "site": "",
-      "url": "https://www.vara.ae/en/licenses-and-register/public-register/wb-fintech-development-fze-whitebit/"
     },
     {
       "name": "CFIX VA Broker and Dealer Services LLC S.O.C",

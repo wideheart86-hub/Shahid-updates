@@ -1,6 +1,15 @@
 {
  "licensed": [
   {
+   "name": "RedotX (Oasis) FZE",
+   "reg": "VARA",
+   "type": "In-Principle Approval (“IPA”)",
+   "status": "Issued",
+   "ref": "IPA/26/12/003",
+   "site": "",
+   "url": "https://www.vara.ae/en/licenses-and-register/public-register/redotx-oasis-fze/"
+  },
+  {
    "name": "Triple-A Technologies FZCO",
    "reg": "VARA",
    "type": "VASP Licence",
@@ -8,6 +17,15 @@
    "ref": "VL/26/12/001",
    "site": "triple-a.io",
    "url": "https://www.vara.ae/en/licenses-and-register/public-register/triple-a-technologies-fzco/"
+  },
+  {
+   "name": "WB Fintech Development FZE (WhiteBIT)",
+   "reg": "VARA",
+   "type": "VASP Licence",
+   "status": "Active",
+   "ref": "VL/26/12/002",
+   "site": "",
+   "url": "https://www.vara.ae/en/licenses-and-register/public-register/wb-fintech-development-fze-whitebit/"
   },
   {
    "name": "Davensi AM FZCO",
@@ -62,15 +80,6 @@
    "ref": "VL/26/10/001",
    "site": "rain.com",
    "url": "https://www.vara.ae/en/licenses-and-register/public-register/rain-mena-fze/"
-  },
-  {
-   "name": "WB Fintech Development FZE (WhiteBIT)",
-   "reg": "VARA",
-   "type": "In-Principle Approval (“IPA”)",
-   "status": "Issued",
-   "ref": "IPA/26/09/001",
-   "site": "",
-   "url": "https://www.vara.ae/en/licenses-and-register/public-register/wb-fintech-development-fze-whitebit/"
   },
   {
    "name": "CFIX VA Broker and Dealer Services LLC S.O.C",
@@ -1090,5 +1099,5 @@
    "url": "https://www.adgm.com/media/announcements/fsra-alerts-the-public-to-false-and-misleading-claims-made-by-nour-partners"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
