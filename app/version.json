@@ -1,7 +1,7 @@
 {
-  "versionCode": 75,
-  "versionName": "3.6.3",
-  "notes_en": "SHAHID 3.6.3: The UAE PASS sign-in page inside SHAHID now scrolls with your finger and fills the screen, so you can see the number to pick in the UAE PASS app.",
-  "notes_ar": "شاهد 3.6.3: صفحة الدخول بالهوية الرقمية داخل شاهد تتحرك الآن بإصبعك وتملأ الشاشة، فترى الرقم الذي تختاره في تطبيق الهوية الرقمية.",
-  "notes_ur": "شاہد 3.6.3: شاہد کے اندر یو اے ای پاس سائن ان کا صفحہ اب انگلی سے اسکرول ہوتا ہے اور پوری اسکرین بھرتا ہے، تاکہ آپ یو اے ای پاس ایپ میں چننے والا نمبر دیکھ سکیں۔"
+  "versionCode": 76,
+  "versionName": "3.7.0",
+  "notes_en": "SHAHID 3.7.0: Your name now comes from UAE PASS. New, off unless you turn it on: approve big changes (like removing a family member or turning the parent lock off) with UAE PASS. Your family can see which phones are linked to UAE PASS, and you are warned if a family phone switches to a different UAE PASS.",
+  "notes_ar": "شاهد 3.7.0: اسمك يأتي الآن من الهوية الرقمية. جديد، ولا يعمل إلا إذا فعّلته: وافق على التغييرات الكبيرة (مثل إزالة فرد من العائلة أو إيقاف قفل الوالدين) بالهوية الرقمية. ترى عائلتك أي الهواتف مربوطة بالهوية الرقمية، ويصلك تنبيه إذا انتقل هاتف أحد أفراد العائلة إلى هوية رقمية أخرى.",
+  "notes_ur": "شاہد 3.7.0: آپ کا نام اب یو اے ای پاس سے آتا ہے۔ نیا، صرف اگر آپ آن کریں: بڑی تبدیلیوں (جیسے خاندان کے کسی فرد کو ہٹانا یا والدین کا لاک بند کرنا) کو یو اے ای پاس سے منظور کریں۔ آپ کا خاندان دیکھ سکتا ہے کون سے فون یو اے ای پاس سے جڑے ہیں، اور اگر خاندان کا کوئی فون کسی دوسرے یو اے ای پاس پر چلا جائے تو آپ کو خبردار کیا جاتا ہے۔"
 }
