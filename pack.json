@@ -1,5 +1,5 @@
 {
-  "version": 82,
+  "version": 83,
   "updated": "2026-12-18",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -469,13 +469,13 @@
       "summary": "From getting a loan approved in hours to competing with multinational companies, AI could unlock new opportunities for consumers and businesses ..."
     },
     {
-      "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/13/abu-dhabi-police-recover-197-million-in-stolen-funds-hours-after-uae-bank-raises-alarm/",
-      "image": "https://www.thenationalnews.com/resizer/v2/VTBBMKUHQ5DLTDT6PXSMAZ45JE.jpg?auth=f96e00df02b190a1f637eadf89f77b2752984981f3eb5046d1ed70c61cf551f2&smart=true&width=1200&height=630",
-      "source": "thenationalnews.com",
-      "ts": 1797099000,
-      "lang": "en",
-      "summary": "Abu Dhabi Police recovered €19.7 million (Dh78.9 million) stolen from a company in Paris in a cross-border financial fraud operation. The funds were traced and frozen within three hours after the ..."
+      "title": "سفارة الإمارات في بيروت تحذّر من اتصالات احتيالية تطلب تحويلات مالية",
+      "url": "https://www.alkhaleej.ae/2026-12-16/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D8%A8-%D8%AA%D8%AD%D9%88%D9%8A%D9%84%D8%A7%D8%AA-%D9%85%D8%A7%D9%84%D9%8A%D8%A9",
+      "image": "",
+      "source": "alkhaleej.ae",
+      "ts": 1797413160,
+      "lang": "ar",
+      "summary": "حذّرت سفارة دولة الإمارات العربية المتحدة في بيروت من «مراسلات أو اتصالات هاتفية مشبوهة تطلب تحويلات مالية، وتدّعي صدورها عن السفارة أو أحد موظفيها». ودعت السفارة، في تنبيه نشرته أمس، جميع المتعاملين ..."
     },
     {
       "title": "شرطة أبوظبي تسترد 19.7 مليون يورو في عملية احتيال دولية خلال 3 ساعات",
@@ -5513,13 +5513,13 @@
     }
   ],
   "app": {
-    "versionCode": 76,
-    "versionName": "3.7.0",
+    "versionCode": 77,
+    "versionName": "3.7.1",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "0a0a94415afaf9b88d1f509cfcc72fda154b4ce5858d6bfd15b3273da6864b34",
-    "notes_en": "SHAHID 3.7.0: Your name now comes from UAE PASS. New, off unless you turn it on: approve big changes (like removing a family member or turning the parent lock off) with UAE PASS. Your family can see which phones are linked to UAE PASS, and you are warned if a family phone switches to a different UAE PASS.",
-    "notes_ar": "شاهد 3.7.0: اسمك يأتي الآن من الهوية الرقمية. جديد، ولا يعمل إلا إذا فعّلته: وافق على التغييرات الكبيرة (مثل إزالة فرد من العائلة أو إيقاف قفل الوالدين) بالهوية الرقمية. ترى عائلتك أي الهواتف مربوطة بالهوية الرقمية، ويصلك تنبيه إذا انتقل هاتف أحد أفراد العائلة إلى هوية رقمية أخرى.",
-    "notes_ur": "شاہد 3.7.0: آپ کا نام اب یو اے ای پاس سے آتا ہے۔ نیا، صرف اگر آپ آن کریں: بڑی تبدیلیوں (جیسے خاندان کے کسی فرد کو ہٹانا یا والدین کا لاک بند کرنا) کو یو اے ای پاس سے منظور کریں۔ آپ کا خاندان دیکھ سکتا ہے کون سے فون یو اے ای پاس سے جڑے ہیں، اور اگر خاندان کا کوئی فون کسی دوسرے یو اے ای پاس پر چلا جائے تو آپ کو خبردار کیا جاتا ہے۔"
+    "sha256": "9fff7645f779f673c62ebf91597218f05ea4353beebfcec29d77dc01a1d59519",
+    "notes_en": "SHAHID 3.7.1: Removing a family member now removes the pairing on their phone too. Anyone in the family can mark an emergency alert as solved, and it clears for everyone. Your profile has your name in English and Arabic, and you can choose what SHAHID calls you.",
+    "notes_ar": "شاهد 3.7.1: إزالة أحد أفراد العائلة تزيل الربط من هاتفه أيضا. يستطيع أي فرد في العائلة وضع علامة تم الحل على تنبيه الطوارئ فيختفي عند الجميع. في ملفك اسمك بالإنجليزية والعربية، ويمكنك اختيار الاسم الذي يناديك به شاهد.",
+    "notes_ur": "شاہد 3.7.1: خاندان کے کسی فرد کو ہٹانے سے اب ان کے فون سے بھی جوڑ ہٹ جاتا ہے۔ خاندان کا کوئی بھی فرد ایمرجنسی انتباہ کو حل شدہ قرار دے سکتا ہے اور یہ سب کے لیے ہٹ جاتا ہے۔ آپ کی پروفائل میں انگریزی اور عربی میں نام ہے، اور آپ چن سکتے ہیں کہ شاہد آپ کو کس نام سے پکارے۔"
   },
   "contacts": [
     {
