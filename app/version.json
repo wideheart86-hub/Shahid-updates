@@ -1,7 +1,7 @@
 {
-  "versionCode": 73,
-  "versionName": "3.6.1",
-  "notes_en": "SHAHID 3.6.1: Let SHAHID run in the background now works on Huawei phones (no more empty Open with box). A family practice message now says whether it really went, and the other phone checks for family messages when SHAHID opens or the phone is unlocked. New: Check for family messages now. The UAE PASS test sign-in no longer closes SHAHID.",
-  "notes_ar": "شاهد 3.6.1: اسمح لشاهد بالعمل في الخلفية يعمل الآن في هواتف Huawei (بدون نافذة فتح باستخدام الفارغة). تمرين العائلة يخبرك الآن هل وصل فعلا، والهاتف الآخر يفحص رسائل العائلة عند فتح شاهد أو فتح قفل الهاتف. جديد: افحص رسائل العائلة الآن. تجربة الدخول بالهوية الرقمية لم تعد تغلق شاهد.",
-  "notes_ur": "شاہد 3.6.1: شاہد کو پس منظر میں چلنے دیں اب Huawei فونز پر کام کرتا ہے (خالی اس سے کھولیں باکس نہیں)۔ خاندان کی مشق کا پیغام اب بتاتا ہے کہ کیا وہ واقعی گیا، اور دوسرا فون شاہد کھولنے یا فون ان لاک کرنے پر خاندان کے پیغامات چیک کرتا ہے۔ نیا: خاندان کے پیغامات ابھی چیک کریں۔ یو اے ای پاس ٹیسٹ سائن ان اب شاہد کو بند نہیں کرتا۔"
+  "versionCode": 74,
+  "versionName": "3.6.2",
+  "notes_en": "SHAHID 3.6.2: Fixed on phones with Android 12 or older (many Huawei phones): Sign in with UAE PASS, Link UAE PASS and setting up two-step sign-in with an authenticator app stopped with an error. They work now.",
+  "notes_ar": "شاهد 3.6.2: إصلاح في الهواتف التي تعمل بنظام أندرويد 12 أو أقدم (كثير من هواتف Huawei): كان الدخول بالهوية الرقمية وربط الهوية الرقمية وإعداد التحقق بخطوتين بتطبيق المصادقة يتوقف بخطأ. تعمل الآن.",
+  "notes_ur": "شاہد 3.6.2: اینڈرائیڈ 12 یا پرانے فونز (کئی Huawei فونز) پر درستگی: یو اے ای پاس سے سائن ان، یو اے ای پاس منسلک کرنا اور تصدیقی ایپ کے ساتھ دو مرحلہ سائن ان ترتیب دینا خرابی کے ساتھ رک جاتا تھا۔ اب یہ کام کرتے ہیں۔"
 }
