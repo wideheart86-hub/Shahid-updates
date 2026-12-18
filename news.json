@@ -1,12 +1,12 @@
 [
   {
-    "title": "UAE Embassy in Beirut warns against fraudulent messages and calls seeking financial transfers",
-    "url": "https://www.gulftoday.ae/news/2026/12/16/uae-embassy-in-beirut-warns-against-fraudulent-messages-and-calls-seeking-financial-transfers",
-    "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/16/1134592.webp",
+    "title": "Cheaper loans, faster promotions and smarter scams: How AI could change your everyday life",
+    "url": "https://www.arabianbusiness.com/finance/ai-everyday-life-uae",
+    "image": "",
     "lang": "en",
-    "summary": "The Embassy of the United Arab Emirates in Beirut has warned of suspicious messages and phone calls requesting financial transfers from individuals ...",
-    "source": "gulftoday.ae",
-    "ts": 1797415020
+    "summary": "From getting a loan approved in hours to competing with multinational companies, AI could unlock new opportunities for consumers and businesses ...",
+    "source": "arabianbusiness.com",
+    "ts": 1797523200
   },
   {
     "title": "سفارة الإمارات في بيروت تحذّر من اتصالات احتيالية تطلب تحويلات مالية",
@@ -16,15 +16,6 @@
     "summary": "حذّرت سفارة دولة الإمارات العربية المتحدة في بيروت من «مراسلات أو اتصالات هاتفية مشبوهة تطلب تحويلات مالية، وتدّعي صدورها عن السفارة أو أحد موظفيها». ودعت السفارة، في تنبيه نشرته أمس، جميع المتعاملين ...",
     "source": "alkhaleej.ae",
     "ts": 1797413160
-  },
-  {
-    "title": "Price looks normal? It could still be a scam, Dubai residents warned",
-    "url": "https://www.khaleejtimes.com/business/price-looks-normal-it-could-still-be-a-scam-dubai-residents-warned",
-    "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-09-01/z1m6l1d3/Scam.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=35,0,813,542",
-    "lang": "en",
-    "summary": "Scammers now use believable prices to trap buyers. Dubai consumer protection chief explains the checks to make before paying for cars, holidays or tickets ...",
-    "source": "khaleejtimes.com",
-    "ts": 1797285600
   },
   {
     "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
@@ -43,5 +34,14 @@
     "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ...",
     "source": "albayan.ae",
     "ts": 1797073620
+  },
+  {
+    "title": "Abu Dhabi Police recover €19.7 million in international fraud case, freeze funds within three hours",
+    "url": "https://www.wam.ae/en/article/c3pqouw-abu-dhabi-police-recover-%E2%82%AC197-million",
+    "image": "https://www.wam.ae/assets/images/logo/logo.png",
+    "lang": "en",
+    "summary": "Abu Dhabi Police, in cooperation with the relevant authorities and partners, have recovered €19.7 million (approximately AED78.9 million) fraudulently obtained from a company in Paris, France, in an ...",
+    "source": "wam.ae",
+    "ts": 1797071100
   }
 ]

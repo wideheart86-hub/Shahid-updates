@@ -1,6 +1,15 @@
 {
  "licensed": [
   {
+   "name": "BTGT MENA FZE (Bitget)",
+   "reg": "VARA",
+   "type": "VASP Licence",
+   "status": "Active",
+   "ref": "VL/26/12/003",
+   "site": "bitget.com",
+   "url": "https://www.vara.ae/en/licenses-and-register/public-register/btgt-mena-fze-bitget/"
+  },
+  {
    "name": "RedotX (Oasis) FZE",
    "reg": "VARA",
    "type": "In-Principle Approval (“IPA”)",
@@ -89,15 +98,6 @@
    "ref": "IPA/26/09/007",
    "site": "",
    "url": "https://www.vara.ae/en/licenses-and-register/public-register/cfix-va-broker-and-dealer-services-llc-soc/"
-  },
-  {
-   "name": "BTGT MENA FZE",
-   "reg": "VARA",
-   "type": "In-Principle Approval (“IPA”)",
-   "status": "Issued",
-   "ref": "IPA/26/09/006",
-   "site": "",
-   "url": "https://www.vara.ae/en/licenses-and-register/public-register/btgt-mena-fze/"
   },
   {
    "name": "WEXID Exchange FZE",
@@ -1099,5 +1099,5 @@
    "url": "https://www.adgm.com/media/announcements/fsra-alerts-the-public-to-false-and-misleading-claims-made-by-nour-partners"
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }
