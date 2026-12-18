@@ -1,5 +1,5 @@
 {
-  "version": 81,
+  "version": 82,
   "updated": "2026-12-18",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -469,15 +469,6 @@
       "summary": "From getting a loan approved in hours to competing with multinational companies, AI could unlock new opportunities for consumers and businesses ..."
     },
     {
-      "title": "سفارة الإمارات في بيروت تحذّر من اتصالات احتيالية تطلب تحويلات مالية",
-      "url": "https://www.alkhaleej.ae/2026-12-16/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D8%A8-%D8%AA%D8%AD%D9%88%D9%8A%D9%84%D8%A7%D8%AA-%D9%85%D8%A7%D9%84%D9%8A%D8%A9",
-      "image": "",
-      "source": "alkhaleej.ae",
-      "ts": 1797413160,
-      "lang": "ar",
-      "summary": "حذّرت سفارة دولة الإمارات العربية المتحدة في بيروت من «مراسلات أو اتصالات هاتفية مشبوهة تطلب تحويلات مالية، وتدّعي صدورها عن السفارة أو أحد موظفيها». ودعت السفارة، في تنبيه نشرته أمس، جميع المتعاملين ..."
-    },
-    {
       "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
       "url": "https://www.thenationalnews.com/news/uae/2026/12/13/abu-dhabi-police-recover-197-million-in-stolen-funds-hours-after-uae-bank-raises-alarm/",
       "image": "https://www.thenationalnews.com/resizer/v2/VTBBMKUHQ5DLTDT6PXSMAZ45JE.jpg?auth=f96e00df02b190a1f637eadf89f77b2752984981f3eb5046d1ed70c61cf551f2&smart=true&width=1200&height=630",
@@ -503,6 +494,15 @@
       "ts": 1797071100,
       "lang": "en",
       "summary": "Abu Dhabi Police, in cooperation with the relevant authorities and partners, have recovered €19.7 million (approximately AED78.9 million) fraudulently obtained from a company in Paris, France, in an ..."
+    },
+    {
+      "title": "خلال 3 ساعات.. شرطة أبوظبي تسترد 78.9 مليون درهم في عملية احتيال دولية",
+      "url": "https://24.ae/article/973007/%D8%AE%D9%84%D8%A7%D9%84-3-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B3%D8%AA%D8%B1%D8%AF-789-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D8%B1%D9%87%D9%85-%D9%81%D9%8A-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
+      "image": "https://24.ae/images/2026/12/20261212162740698UL.jpg",
+      "source": "24.ae",
+      "ts": 1797064020,
+      "lang": "ar",
+      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد 19.7 مليون يورو (نحو 78.9 مليون درهم)، استولى عليها محتالون من إحدى الشركات في العاصمة الفرنسية باريس، بعدما ..."
     }
   ],
   "bad_apps": [],
@@ -5513,13 +5513,13 @@
     }
   ],
   "app": {
-    "versionCode": 75,
-    "versionName": "3.6.3",
+    "versionCode": 76,
+    "versionName": "3.7.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "7a8a12918b5591d7c958dc61c04e9db1d6bbe3934968923d6dfb25509f8d70d6",
-    "notes_en": "SHAHID 3.6.3: The UAE PASS sign-in page inside SHAHID now scrolls with your finger and fills the screen, so you can see the number to pick in the UAE PASS app.",
-    "notes_ar": "شاهد 3.6.3: صفحة الدخول بالهوية الرقمية داخل شاهد تتحرك الآن بإصبعك وتملأ الشاشة، فترى الرقم الذي تختاره في تطبيق الهوية الرقمية.",
-    "notes_ur": "شاہد 3.6.3: شاہد کے اندر یو اے ای پاس سائن ان کا صفحہ اب انگلی سے اسکرول ہوتا ہے اور پوری اسکرین بھرتا ہے، تاکہ آپ یو اے ای پاس ایپ میں چننے والا نمبر دیکھ سکیں۔"
+    "sha256": "0a0a94415afaf9b88d1f509cfcc72fda154b4ce5858d6bfd15b3273da6864b34",
+    "notes_en": "SHAHID 3.7.0: Your name now comes from UAE PASS. New, off unless you turn it on: approve big changes (like removing a family member or turning the parent lock off) with UAE PASS. Your family can see which phones are linked to UAE PASS, and you are warned if a family phone switches to a different UAE PASS.",
+    "notes_ar": "شاهد 3.7.0: اسمك يأتي الآن من الهوية الرقمية. جديد، ولا يعمل إلا إذا فعّلته: وافق على التغييرات الكبيرة (مثل إزالة فرد من العائلة أو إيقاف قفل الوالدين) بالهوية الرقمية. ترى عائلتك أي الهواتف مربوطة بالهوية الرقمية، ويصلك تنبيه إذا انتقل هاتف أحد أفراد العائلة إلى هوية رقمية أخرى.",
+    "notes_ur": "شاہد 3.7.0: آپ کا نام اب یو اے ای پاس سے آتا ہے۔ نیا، صرف اگر آپ آن کریں: بڑی تبدیلیوں (جیسے خاندان کے کسی فرد کو ہٹانا یا والدین کا لاک بند کرنا) کو یو اے ای پاس سے منظور کریں۔ آپ کا خاندان دیکھ سکتا ہے کون سے فون یو اے ای پاس سے جڑے ہیں، اور اگر خاندان کا کوئی فون کسی دوسرے یو اے ای پاس پر چلا جائے تو آپ کو خبردار کیا جاتا ہے۔"
   },
   "contacts": [
     {
