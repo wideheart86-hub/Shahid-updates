@@ -1,5 +1,5 @@
 {
-  "version": 79,
+  "version": 80,
   "updated": "2026-12-18",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -12,39 +12,7 @@
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
     },
     {
-      "domain": "er-track-au.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "track-qn.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "track-ql.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "track-qv.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "track-wt.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "track-qc.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "track-qm.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "track-qb.com",
-      "source": "OpenPhish: may target GCC users"
-    },
-    {
-      "domain": "track-wq.com",
+      "domain": "nr76832snb.lat",
       "source": "OpenPhish: may target GCC users"
     },
     {
@@ -120,6 +88,218 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
+      "domain": "customhousebaptist.org.uk",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lovenewham.org.uk",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "joyfulkids.org.uk",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "craftum.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rtshome.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "business-partner-center.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "steampoweredq.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sharemyhtml.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "webly.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "itcarehub.org",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.pt",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bogodukhov.com.ua",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "businesspartnerpage.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.et",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cc.cd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ly",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "atarimworker.dev",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "nl-preissturz.biz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "vezuviy.shop",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "vinted-order453.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "chellagenta.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hostel.town",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "proxima-group.us",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "typedream.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "supportsite.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "govtts.cfd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "papehket.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "verifies.co.in",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bncs.co.mz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "weeblysite.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "vinted-0ffer.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "gorilladesk.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "order4903.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "de5.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sale896.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sns-card.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "plat-forme.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "yltws.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cersop.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "img-hosting.org",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "amazon-slots.lol",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cpanel.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "jerman188.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "shopycii.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "pagescdn.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "stylviva.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "m7-event.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "altiosori.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "customercareassist.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "australterrenos.cl",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bolt.host",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "systeme.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "teams-hs-nordhausen.de",
+      "source": "OpenPhish"
+    },
+    {
       "domain": "hepislot88.co",
       "source": "OpenPhish"
     },
@@ -149,222 +329,6 @@
     },
     {
       "domain": "1stsaviourfinance.uk",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ss",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "nooma.org.uk",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cloudblu.vc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kokkaisecurity.ro",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rxpro1.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mondayoffm.cyou",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "xhfjw.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "tailoper.at",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ly",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.ss",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "byblt.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "betterhomeorganization.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cekskins.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "thesandagroup.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "docushares.com.au",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "biz.id",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "sharemyhtml.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "portail-expedenvoi.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "digitalmaillane.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "oblox.com.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "robiox.com.gr",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "business-partner-center.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "a0auth.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.in",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "portalscorp.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "tciekn.biz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "snipp.dev",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rialona.at",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "craftum.io",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "opalsha.cyou",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "framer.wiki",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "reegualvabr.online",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "gwtbo.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "lmtoken.download",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "businesspartnerpage.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "htt1p.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "italitocafe.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "sbspbd.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bolt.host",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "paypalmail.us",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "nekoex.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "findmynotice.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "delacion.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "akeed.com.kw",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "yinzhongkaisuo.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hostel.town",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "lcloudsignal.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "power-max.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "qfs-ledgerconnect.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "com-fmi.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cerxui.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cpanel.site",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "amplify.app",
       "source": "OpenPhish"
     }
   ],
@@ -514,6 +478,15 @@
       "summary": "حذّرت سفارة دولة الإمارات العربية المتحدة في بيروت من «مراسلات أو اتصالات هاتفية مشبوهة تطلب تحويلات مالية، وتدّعي صدورها عن السفارة أو أحد موظفيها». ودعت السفارة، في تنبيه نشرته أمس، جميع المتعاملين ..."
     },
     {
+      "title": "Price looks normal? It could still be a scam, Dubai residents warned",
+      "url": "https://www.khaleejtimes.com/business/price-looks-normal-it-could-still-be-a-scam-dubai-residents-warned",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-09-01/z1m6l1d3/Scam.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=35,0,813,542",
+      "source": "khaleejtimes.com",
+      "ts": 1797285600,
+      "lang": "en",
+      "summary": "Scammers now use believable prices to trap buyers. Dubai consumer protection chief explains the checks to make before paying for cars, holidays or tickets ..."
+    },
+    {
       "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
       "url": "https://www.thenationalnews.com/news/uae/2026/12/13/abu-dhabi-police-recover-197-million-in-stolen-funds-hours-after-uae-bank-raises-alarm/",
       "image": "https://www.thenationalnews.com/resizer/v2/VTBBMKUHQ5DLTDT6PXSMAZ45JE.jpg?auth=f96e00df02b190a1f637eadf89f77b2752984981f3eb5046d1ed70c61cf551f2&smart=true&width=1200&height=630",
@@ -530,15 +503,6 @@
       "ts": 1797073620,
       "lang": "ar",
       "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ..."
-    },
-    {
-      "title": "Abu Dhabi Police recover €19.7 million in international fraud case, freeze funds within three hours",
-      "url": "https://www.wam.ae/en/article/c3pqouw-abu-dhabi-police-recover-%E2%82%AC197-million",
-      "image": "https://www.wam.ae/assets/images/logo/logo.png",
-      "source": "wam.ae",
-      "ts": 1797071100,
-      "lang": "en",
-      "summary": "Abu Dhabi Police, in cooperation with the relevant authorities and partners, have recovered €19.7 million (approximately AED78.9 million) fraudulently obtained from a company in Paris, France, in an ..."
     }
   ],
   "bad_apps": [],
@@ -5549,13 +5513,13 @@
     }
   ],
   "app": {
-    "versionCode": 73,
-    "versionName": "3.6.1",
+    "versionCode": 74,
+    "versionName": "3.6.2",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "cfc8f93a59bbafdb7c88609fb90d8b0ac8555441aeb95ea544ace6d535bcd8c1",
-    "notes_en": "SHAHID 3.6.1: Let SHAHID run in the background now works on Huawei phones (no more empty Open with box). A family practice message now says whether it really went, and the other phone checks for family messages when SHAHID opens or the phone is unlocked. New: Check for family messages now. The UAE PASS test sign-in no longer closes SHAHID.",
-    "notes_ar": "شاهد 3.6.1: اسمح لشاهد بالعمل في الخلفية يعمل الآن في هواتف Huawei (بدون نافذة فتح باستخدام الفارغة). تمرين العائلة يخبرك الآن هل وصل فعلا، والهاتف الآخر يفحص رسائل العائلة عند فتح شاهد أو فتح قفل الهاتف. جديد: افحص رسائل العائلة الآن. تجربة الدخول بالهوية الرقمية لم تعد تغلق شاهد.",
-    "notes_ur": "شاہد 3.6.1: شاہد کو پس منظر میں چلنے دیں اب Huawei فونز پر کام کرتا ہے (خالی اس سے کھولیں باکس نہیں)۔ خاندان کی مشق کا پیغام اب بتاتا ہے کہ کیا وہ واقعی گیا، اور دوسرا فون شاہد کھولنے یا فون ان لاک کرنے پر خاندان کے پیغامات چیک کرتا ہے۔ نیا: خاندان کے پیغامات ابھی چیک کریں۔ یو اے ای پاس ٹیسٹ سائن ان اب شاہد کو بند نہیں کرتا۔"
+    "sha256": "fb744fef73cc2d10e56d6a00946b0740e52850ae34fa30d1a7ef9bfbea39abed",
+    "notes_en": "SHAHID 3.6.2: Fixed on phones with Android 12 or older (many Huawei phones): Sign in with UAE PASS, Link UAE PASS and setting up two-step sign-in with an authenticator app stopped with an error. They work now.",
+    "notes_ar": "شاهد 3.6.2: إصلاح في الهواتف التي تعمل بنظام أندرويد 12 أو أقدم (كثير من هواتف Huawei): كان الدخول بالهوية الرقمية وربط الهوية الرقمية وإعداد التحقق بخطوتين بتطبيق المصادقة يتوقف بخطأ. تعمل الآن.",
+    "notes_ur": "شاہد 3.6.2: اینڈرائیڈ 12 یا پرانے فونز (کئی Huawei فونز) پر درستگی: یو اے ای پاس سے سائن ان، یو اے ای پاس منسلک کرنا اور تصدیقی ایپ کے ساتھ دو مرحلہ سائن ان ترتیب دینا خرابی کے ساتھ رک جاتا تھا۔ اب یہ کام کرتے ہیں۔"
   },
   "contacts": [
     {
