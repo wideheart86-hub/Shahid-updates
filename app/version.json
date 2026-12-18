@@ -1,7 +1,7 @@
 {
-  "versionCode": 74,
-  "versionName": "3.6.2",
-  "notes_en": "SHAHID 3.6.2: Fixed on phones with Android 12 or older (many Huawei phones): Sign in with UAE PASS, Link UAE PASS and setting up two-step sign-in with an authenticator app stopped with an error. They work now.",
-  "notes_ar": "شاهد 3.6.2: إصلاح في الهواتف التي تعمل بنظام أندرويد 12 أو أقدم (كثير من هواتف Huawei): كان الدخول بالهوية الرقمية وربط الهوية الرقمية وإعداد التحقق بخطوتين بتطبيق المصادقة يتوقف بخطأ. تعمل الآن.",
-  "notes_ur": "شاہد 3.6.2: اینڈرائیڈ 12 یا پرانے فونز (کئی Huawei فونز) پر درستگی: یو اے ای پاس سے سائن ان، یو اے ای پاس منسلک کرنا اور تصدیقی ایپ کے ساتھ دو مرحلہ سائن ان ترتیب دینا خرابی کے ساتھ رک جاتا تھا۔ اب یہ کام کرتے ہیں۔"
+  "versionCode": 75,
+  "versionName": "3.6.3",
+  "notes_en": "SHAHID 3.6.3: The UAE PASS sign-in page inside SHAHID now scrolls with your finger and fills the screen, so you can see the number to pick in the UAE PASS app.",
+  "notes_ar": "شاهد 3.6.3: صفحة الدخول بالهوية الرقمية داخل شاهد تتحرك الآن بإصبعك وتملأ الشاشة، فترى الرقم الذي تختاره في تطبيق الهوية الرقمية.",
+  "notes_ur": "شاہد 3.6.3: شاہد کے اندر یو اے ای پاس سائن ان کا صفحہ اب انگلی سے اسکرول ہوتا ہے اور پوری اسکرین بھرتا ہے، تاکہ آپ یو اے ای پاس ایپ میں چننے والا نمبر دیکھ سکیں۔"
 }
