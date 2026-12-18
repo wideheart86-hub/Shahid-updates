@@ -1,5 +1,5 @@
 {
-  "version": 83,
+  "version": 84,
   "updated": "2026-12-18",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -478,6 +478,15 @@
       "summary": "حذّرت سفارة دولة الإمارات العربية المتحدة في بيروت من «مراسلات أو اتصالات هاتفية مشبوهة تطلب تحويلات مالية، وتدّعي صدورها عن السفارة أو أحد موظفيها». ودعت السفارة، في تنبيه نشرته أمس، جميع المتعاملين ..."
     },
     {
+      "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/13/abu-dhabi-police-recover-197-million-in-stolen-funds-hours-after-uae-bank-raises-alarm/",
+      "image": "https://www.thenationalnews.com/resizer/v2/VTBBMKUHQ5DLTDT6PXSMAZ45JE.jpg?auth=f96e00df02b190a1f637eadf89f77b2752984981f3eb5046d1ed70c61cf551f2&smart=true&width=1200&height=630",
+      "source": "thenationalnews.com",
+      "ts": 1797099000,
+      "lang": "en",
+      "summary": "Abu Dhabi Police recovered €19.7 million (Dh78.9 million) stolen from a company in Paris in a cross-border financial fraud operation. The funds were traced and frozen within three hours after the ..."
+    },
+    {
       "title": "شرطة أبوظبي تسترد 19.7 مليون يورو في عملية احتيال دولية خلال 3 ساعات",
       "url": "https://www.albayan.ae/news/uae/abu-dhabi/1571324",
       "image": "https://www.albayan.ae/assets/images/2026/12/12/5454948.jpg",
@@ -494,15 +503,6 @@
       "ts": 1797071100,
       "lang": "en",
       "summary": "Abu Dhabi Police, in cooperation with the relevant authorities and partners, have recovered €19.7 million (approximately AED78.9 million) fraudulently obtained from a company in Paris, France, in an ..."
-    },
-    {
-      "title": "خلال 3 ساعات.. شرطة أبوظبي تسترد 78.9 مليون درهم في عملية احتيال دولية",
-      "url": "https://24.ae/article/973007/%D8%AE%D9%84%D8%A7%D9%84-3-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B3%D8%AA%D8%B1%D8%AF-789-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D8%B1%D9%87%D9%85-%D9%81%D9%8A-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
-      "image": "https://24.ae/images/2026/12/20261212162740698UL.jpg",
-      "source": "24.ae",
-      "ts": 1797064020,
-      "lang": "ar",
-      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد 19.7 مليون يورو (نحو 78.9 مليون درهم)، استولى عليها محتالون من إحدى الشركات في العاصمة الفرنسية باريس، بعدما ..."
     }
   ],
   "bad_apps": [],
@@ -5513,13 +5513,13 @@
     }
   ],
   "app": {
-    "versionCode": 77,
-    "versionName": "3.7.1",
+    "versionCode": 78,
+    "versionName": "3.8.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "9fff7645f779f673c62ebf91597218f05ea4353beebfcec29d77dc01a1d59519",
-    "notes_en": "SHAHID 3.7.1: Removing a family member now removes the pairing on their phone too. Anyone in the family can mark an emergency alert as solved, and it clears for everyone. Your profile has your name in English and Arabic, and you can choose what SHAHID calls you.",
-    "notes_ar": "شاهد 3.7.1: إزالة أحد أفراد العائلة تزيل الربط من هاتفه أيضا. يستطيع أي فرد في العائلة وضع علامة تم الحل على تنبيه الطوارئ فيختفي عند الجميع. في ملفك اسمك بالإنجليزية والعربية، ويمكنك اختيار الاسم الذي يناديك به شاهد.",
-    "notes_ur": "شاہد 3.7.1: خاندان کے کسی فرد کو ہٹانے سے اب ان کے فون سے بھی جوڑ ہٹ جاتا ہے۔ خاندان کا کوئی بھی فرد ایمرجنسی انتباہ کو حل شدہ قرار دے سکتا ہے اور یہ سب کے لیے ہٹ جاتا ہے۔ آپ کی پروفائل میں انگریزی اور عربی میں نام ہے، اور آپ چن سکتے ہیں کہ شاہد آپ کو کس نام سے پکارے۔"
+    "sha256": "6d517697464330fa520764141bde8d53b426db9e68be4fa5e3e2bae7981e982f",
+    "notes_en": "SHAHID 3.8.0: Add a family member like UAE PASS: one phone shows a QR code and a code, the other scans or types it, and you pick the matching number. The Family page is tidier, with a Clear button for the activity. SHAHID calls you by the name you chose, and shows what's new after every update.",
+    "notes_ar": "شاهد 3.8.0: أضف فردا من العائلة مثل الهوية الرقمية: يعرض أحد الهاتفين رمز QR ورمزا، ويمسحه الآخر أو يكتبه، ثم تختار الرقم المطابق. صفحة العائلة أكثر ترتيبا مع زر لمسح السجل. يناديك شاهد بالاسم الذي اخترته، ويعرض الجديد بعد كل تحديث.",
+    "notes_ur": "شاہد 3.8.0: خاندان کا فرد یو اے ای پاس کی طرح شامل کریں: ایک فون QR کوڈ اور کوڈ دکھاتا ہے، دوسرا اسے اسکین کرتا یا لکھتا ہے، اور آپ ملتا ہوا نمبر چنتے ہیں۔ خاندان کا صفحہ زیادہ صاف ہے، سرگرمی صاف کرنے کے بٹن کے ساتھ۔ شاہد آپ کو آپ کے چنے ہوئے نام سے پکارتا ہے، اور ہر اپ ڈیٹ کے بعد نیا دکھاتا ہے۔"
   },
   "contacts": [
     {
