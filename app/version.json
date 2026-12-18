@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "3.7.1",
-  "notes_en": "SHAHID 3.7.1: Removing a family member now removes the pairing on their phone too. Anyone in the family can mark an emergency alert as solved, and it clears for everyone. Your profile has your name in English and Arabic, and you can choose what SHAHID calls you.",
-  "notes_ar": "شاهد 3.7.1: إزالة أحد أفراد العائلة تزيل الربط من هاتفه أيضا. يستطيع أي فرد في العائلة وضع علامة تم الحل على تنبيه الطوارئ فيختفي عند الجميع. في ملفك اسمك بالإنجليزية والعربية، ويمكنك اختيار الاسم الذي يناديك به شاهد.",
-  "notes_ur": "شاہد 3.7.1: خاندان کے کسی فرد کو ہٹانے سے اب ان کے فون سے بھی جوڑ ہٹ جاتا ہے۔ خاندان کا کوئی بھی فرد ایمرجنسی انتباہ کو حل شدہ قرار دے سکتا ہے اور یہ سب کے لیے ہٹ جاتا ہے۔ آپ کی پروفائل میں انگریزی اور عربی میں نام ہے، اور آپ چن سکتے ہیں کہ شاہد آپ کو کس نام سے پکارے۔"
+  "versionCode": 78,
+  "versionName": "3.8.0",
+  "notes_en": "SHAHID 3.8.0: Add a family member like UAE PASS: one phone shows a QR code and a code, the other scans or types it, and you pick the matching number. The Family page is tidier, with a Clear button for the activity. SHAHID calls you by the name you chose, and shows what's new after every update.",
+  "notes_ar": "شاهد 3.8.0: أضف فردا من العائلة مثل الهوية الرقمية: يعرض أحد الهاتفين رمز QR ورمزا، ويمسحه الآخر أو يكتبه، ثم تختار الرقم المطابق. صفحة العائلة أكثر ترتيبا مع زر لمسح السجل. يناديك شاهد بالاسم الذي اخترته، ويعرض الجديد بعد كل تحديث.",
+  "notes_ur": "شاہد 3.8.0: خاندان کا فرد یو اے ای پاس کی طرح شامل کریں: ایک فون QR کوڈ اور کوڈ دکھاتا ہے، دوسرا اسے اسکین کرتا یا لکھتا ہے، اور آپ ملتا ہوا نمبر چنتے ہیں۔ خاندان کا صفحہ زیادہ صاف ہے، سرگرمی صاف کرنے کے بٹن کے ساتھ۔ شاہد آپ کو آپ کے چنے ہوئے نام سے پکارتا ہے، اور ہر اپ ڈیٹ کے بعد نیا دکھاتا ہے۔"
 }
