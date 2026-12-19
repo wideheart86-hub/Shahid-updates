@@ -1,7 +1,7 @@
 {
-  "versionCode": 78,
-  "versionName": "3.8.0",
-  "notes_en": "SHAHID 3.8.0: Add a family member like UAE PASS: one phone shows a QR code and a code, the other scans or types it, and you pick the matching number. The Family page is tidier, with a Clear button for the activity. SHAHID calls you by the name you chose, and shows what's new after every update.",
-  "notes_ar": "شاهد 3.8.0: أضف فردا من العائلة مثل الهوية الرقمية: يعرض أحد الهاتفين رمز QR ورمزا، ويمسحه الآخر أو يكتبه، ثم تختار الرقم المطابق. صفحة العائلة أكثر ترتيبا مع زر لمسح السجل. يناديك شاهد بالاسم الذي اخترته، ويعرض الجديد بعد كل تحديث.",
-  "notes_ur": "شاہد 3.8.0: خاندان کا فرد یو اے ای پاس کی طرح شامل کریں: ایک فون QR کوڈ اور کوڈ دکھاتا ہے، دوسرا اسے اسکین کرتا یا لکھتا ہے، اور آپ ملتا ہوا نمبر چنتے ہیں۔ خاندان کا صفحہ زیادہ صاف ہے، سرگرمی صاف کرنے کے بٹن کے ساتھ۔ شاہد آپ کو آپ کے چنے ہوئے نام سے پکارتا ہے، اور ہر اپ ڈیٹ کے بعد نیا دکھاتا ہے۔"
+  "versionCode": 79,
+  "versionName": "3.9.0",
+  "notes_en": "SHAHID 3.9.0: Clearer switches in short groups, shorter pages and a simpler Family page. On a child's phone, new apps and purchases are told to the parent's phone, with a checklist to stop purchases unnoticed.",
+  "notes_ar": "شاهد 3.9.0: مفاتيح أوضح في مجموعات قصيرة، وصفحات أقصر، وصفحة عائلة أبسط. على هاتف الطفل تصل التطبيقات الجديدة والمشتريات إلى هاتف الوالدين، مع قائمة خطوات لمنع الشراء دون علمكم.",
+  "notes_ur": "شاہد 3.9.0: چھوٹے گروپوں میں واضح سوئچ، چھوٹے صفحات اور آسان خاندانی صفحہ۔ بچے کے فون پر نئی ایپس اور خریداریاں والدین کے فون تک پہنچتی ہیں، اور بلا اطلاع خریداری روکنے کی فہرست بھی ہے۔"
 }
