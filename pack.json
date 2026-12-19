@@ -1,6 +1,6 @@
 {
-  "version": 84,
-  "updated": "2026-12-18",
+  "version": 85,
+  "updated": "2026-12-19",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -10,10 +10,6 @@
     {
       "domain": "tcsz.top",
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
-    },
-    {
-      "domain": "nr76832snb.lat",
-      "source": "OpenPhish: may target GCC users"
     },
     {
       "domain": "ae-emiratespost-login.live",
@@ -88,15 +84,27 @@
       "source": "Phishing.Database: may target GCC users"
     },
     {
-      "domain": "customhousebaptist.org.uk",
+      "domain": "reviewonevent.shop",
       "source": "OpenPhish"
     },
     {
-      "domain": "lovenewham.org.uk",
+      "domain": "melaniemcallister.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "joyfulkids.org.uk",
+      "domain": "misaldodepuntos.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kmlfr.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "abholstatus-paket.com",
       "source": "OpenPhish"
     },
     {
@@ -104,103 +112,51 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "rtshome.com",
+      "domain": "ispot.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "business-partner-center.com",
+      "domain": "kiziltastur.com.tr",
       "source": "OpenPhish"
     },
     {
-      "domain": "steampoweredq.com",
+      "domain": "docs-advantech.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "sharemyhtml.com",
+      "domain": "validatucuenta.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "webly.site",
+      "domain": "roblox.com.gr",
       "source": "OpenPhish"
     },
     {
-      "domain": "itcarehub.org",
+      "domain": "rialona.at",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.pt",
+      "domain": "hawaiiprize.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "bogodukhov.com.ua",
+      "domain": "ciscogbbsizingtool.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "businesspartnerpage.com",
+      "domain": "mwananatz.co.tz",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.et",
+      "domain": "balashiha-potolok.ru",
       "source": "OpenPhish"
     },
     {
-      "domain": "cc.cd",
+      "domain": "addlij.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.ly",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "atarimworker.dev",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "nl-preissturz.biz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "vezuviy.shop",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "vinted-order453.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "chellagenta.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hostel.town",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "proxima-group.us",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "typedream.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "supportsite.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "govtts.cfd",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "papehket.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "verifies.co.in",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bncs.co.mz",
+      "domain": "lutzmaildepot.com",
       "source": "OpenPhish"
     },
     {
@@ -208,27 +164,155 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "vinted-0ffer.com",
+      "domain": "urbanprostage.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "gorilladesk.com",
+      "domain": "medicalneighbor.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "order4903.com",
+      "domain": "roblox.com.bo",
       "source": "OpenPhish"
     },
     {
-      "domain": "de5.net",
+      "domain": "robiox.com.af",
       "source": "OpenPhish"
     },
     {
-      "domain": "sale896.help",
+      "domain": "ttuuuuddomdomimio.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "sns-card.com",
+      "domain": "addliaw.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.mw",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "u.gy",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "digitalprogram.shop",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "addliqu.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "346234-google.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "addliio.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "grouptecpro.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "reported-location-apple.center",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "u.to",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "addliin.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "help-istore.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "vintedverliflcation.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "addllt.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cc.cd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "addliic.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "vinted-offer34.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "companynotice.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "business-partner-platform.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "business-partner-center.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "webly.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "oyerfda.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ready-whatsapp-8.com.cn",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "supportsite.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "word-whatsapp-8.com.cn",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventzones.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "addliit.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "addliih.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "qroblox.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "addliig.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kpoaiaikzikerk.forum",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cprapid.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "potencialdirecto.com",
       "source": "OpenPhish"
     },
     {
@@ -236,99 +320,151 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "yltws.com",
+      "domain": "smartelektronik.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "cersop.top",
+      "domain": "baseoptionstrad.top",
       "source": "OpenPhish"
     },
     {
-      "domain": "img-hosting.org",
+      "domain": "businesspartnerpage.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "amazon-slots.lol",
+      "domain": "whats-apps.cn",
       "source": "OpenPhish"
     },
     {
-      "domain": "cpanel.site",
+      "domain": "akalabar.com.br",
       "source": "OpenPhish"
     },
     {
-      "domain": "jerman188.com",
+      "domain": "addliae.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "shopycii.com",
+      "domain": "addliiw.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "pagescdn.com",
+      "domain": "addliar.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "stylviva.com",
+      "domain": "addlle.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "m7-event.com",
+      "domain": "quikrq.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "altiosori.click",
+      "domain": "fixonget.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "customercareassist.com",
+      "domain": "itpatches.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "australterrenos.cl",
+      "domain": "addllz.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "bolt.host",
+      "domain": "addlig.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "systeme.io",
+      "domain": "roblox.com.kz",
       "source": "OpenPhish"
     },
     {
-      "domain": "teams-hs-nordhausen.de",
+      "domain": "cyberfish.io",
       "source": "OpenPhish"
     },
     {
-      "domain": "hepislot88.co",
+      "domain": "addlis.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "4sytelending.uk",
+      "domain": "roblox.com.et",
       "source": "OpenPhish"
     },
     {
-      "domain": "achadinhosdablack.shop",
+      "domain": "pailinmassage.de",
       "source": "OpenPhish"
     },
     {
-      "domain": "399202.com",
+      "domain": "wasmer.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "ceratops.click",
+      "domain": "thaichoice.org",
       "source": "OpenPhish"
     },
     {
-      "domain": "mobiletierphysiotherapie-lualhati.de",
+      "domain": "win-gifts.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "cersop.click",
+      "domain": "roblox.mw",
       "source": "OpenPhish"
     },
     {
-      "domain": "1stsaviourfinance.uk",
+      "domain": "addliiy.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mufgvaluations.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "addliie.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "joinmycultmusic.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "typedream.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ly",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "shopifywash.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "iphoneverifys.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "thethallers.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "it-harting.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "humanres.co.uk",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "56tg.beer",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "weixincad.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "studiorovere.com.br",
       "source": "OpenPhish"
     }
   ],
@@ -5513,13 +5649,13 @@
     }
   ],
   "app": {
-    "versionCode": 78,
-    "versionName": "3.8.0",
+    "versionCode": 79,
+    "versionName": "3.9.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "6d517697464330fa520764141bde8d53b426db9e68be4fa5e3e2bae7981e982f",
-    "notes_en": "SHAHID 3.8.0: Add a family member like UAE PASS: one phone shows a QR code and a code, the other scans or types it, and you pick the matching number. The Family page is tidier, with a Clear button for the activity. SHAHID calls you by the name you chose, and shows what's new after every update.",
-    "notes_ar": "شاهد 3.8.0: أضف فردا من العائلة مثل الهوية الرقمية: يعرض أحد الهاتفين رمز QR ورمزا، ويمسحه الآخر أو يكتبه، ثم تختار الرقم المطابق. صفحة العائلة أكثر ترتيبا مع زر لمسح السجل. يناديك شاهد بالاسم الذي اخترته، ويعرض الجديد بعد كل تحديث.",
-    "notes_ur": "شاہد 3.8.0: خاندان کا فرد یو اے ای پاس کی طرح شامل کریں: ایک فون QR کوڈ اور کوڈ دکھاتا ہے، دوسرا اسے اسکین کرتا یا لکھتا ہے، اور آپ ملتا ہوا نمبر چنتے ہیں۔ خاندان کا صفحہ زیادہ صاف ہے، سرگرمی صاف کرنے کے بٹن کے ساتھ۔ شاہد آپ کو آپ کے چنے ہوئے نام سے پکارتا ہے، اور ہر اپ ڈیٹ کے بعد نیا دکھاتا ہے۔"
+    "sha256": "65c7977f700de4ba4069e5d4aa4128814f25b1c1a06e7e7540069c668ab699a3",
+    "notes_en": "SHAHID 3.9.0: Clearer switches in short groups, shorter pages and a simpler Family page. On a child's phone, new apps and purchases are told to the parent's phone, with a checklist to stop purchases unnoticed.",
+    "notes_ar": "شاهد 3.9.0: مفاتيح أوضح في مجموعات قصيرة، وصفحات أقصر، وصفحة عائلة أبسط. على هاتف الطفل تصل التطبيقات الجديدة والمشتريات إلى هاتف الوالدين، مع قائمة خطوات لمنع الشراء دون علمكم.",
+    "notes_ur": "شاہد 3.9.0: چھوٹے گروپوں میں واضح سوئچ، چھوٹے صفحات اور آسان خاندانی صفحہ۔ بچے کے فون پر نئی ایپس اور خریداریاں والدین کے فون تک پہنچتی ہیں، اور بلا اطلاع خریداری روکنے کی فہرست بھی ہے۔"
   },
   "contacts": [
     {
