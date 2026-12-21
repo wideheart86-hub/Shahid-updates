@@ -1,5 +1,5 @@
 {
-  "version": 90,
+  "version": 91,
   "updated": "2026-12-21",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -524,13 +524,13 @@
       "summary": "حذّرت سفارة دولة الإمارات العربية المتحدة في بيروت من «مراسلات أو اتصالات هاتفية مشبوهة تطلب تحويلات مالية، وتدّعي صدورها عن السفارة أو أحد موظفيها». ودعت السفارة، في تنبيه نشرته أمس، جميع المتعاملين ..."
     },
     {
-      "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/13/abu-dhabi-police-recover-197-million-in-stolen-funds-hours-after-uae-bank-raises-alarm/",
-      "image": "https://www.thenationalnews.com/resizer/v2/VTBBMKUHQ5DLTDT6PXSMAZ45JE.jpg?auth=f96e00df02b190a1f637eadf89f77b2752984981f3eb5046d1ed70c61cf551f2&smart=true&width=1200&height=630",
-      "source": "thenationalnews.com",
-      "ts": 1797175800,
+      "title": "Price looks normal? It could still be a scam, Dubai residents warned",
+      "url": "https://www.khaleejtimes.com/business/price-looks-normal-it-could-still-be-a-scam-dubai-residents-warned",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-09-01/z1m6l1d3/Scam.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=35,0,813,542",
+      "source": "khaleejtimes.com",
+      "ts": 1797285600,
       "lang": "en",
-      "summary": "Abu Dhabi Police recovered €19.7 million (Dh78.9 million) stolen from a company in Paris in a cross-border financial fraud operation. The funds were traced and frozen within three hours after the ..."
+      "summary": "Scammers now use believable prices to trap buyers. Dubai consumer protection chief explains the checks to make before paying for cars, holidays or tickets ..."
     }
   ],
   "bad_apps": [],
@@ -5541,13 +5541,13 @@
     }
   ],
   "app": {
-    "versionCode": 82,
-    "versionName": "3.11.0",
+    "versionCode": 83,
+    "versionName": "3.12.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "74605dd698967571d90c62e11a7dbda624f5e94078a86b301737877999de6b2b",
-    "notes_en": "SHAHID 3.11.0: Smarter checks read the whole story across a sender's messages and see through disguised words, with fewer false alarms. Doubtful websites are checked for age by name only. Dangerous websites found on one phone now warn other SHAHID users, by name only.",
-    "notes_ar": "شاهد 3.11.0: فحص أذكى يقرأ القصة كاملة عبر رسائل المرسل ويكشف الكلمات المموهة، مع تنبيهات خاطئة أقل. يفحص عمر المواقع المشكوك فيها بالاسم فقط. والمواقع الخطرة التي تكتشف على هاتف تنبه الآن مستخدمي شاهد الآخرين، بالاسم فقط.",
-    "notes_ur": "شاہد 3.11.0: زیادہ سمجھدار جانچ بھیجنے والے کے پیغامات میں پوری کہانی پڑھتی ہے اور چھپائے گئے الفاظ پہچانتی ہے، کم غلط الرٹس کے ساتھ۔ مشکوک ویب سائٹس کی عمر صرف نام سے جانچی جاتی ہے۔ ایک فون پر ملنے والی خطرناک ویب سائٹس اب دوسرے شاہد صارفین کو صرف نام سے خبردار کرتی ہیں۔"
+    "sha256": "92d4c7a65decb8123f7e200007e7e76c6d402e194aef15c1b8c538f1b8411ac4",
+    "notes_en": "SHAHID 3.12.0: Scam-looking links are spotted on your phone (look-alike letters, brand words, risky endings), and a list of hundreds of thousands of reported scam websites is kept and checked on your phone. No link is sent anywhere.",
+    "notes_ar": "شاهد 3.12.0: يكتشف شاهد الروابط التي تشبه الاحتيال على هاتفك (حروف متشابهة وأسماء علامات تجارية ونهايات خطرة)، وقائمة بمئات الآلاف من مواقع الاحتيال المبلغ عنها محفوظة على هاتفك وتفحص هناك. لا يرسل أي رابط إلى أي جهة.",
+    "notes_ur": "شاہد 3.12.0: فراڈ جیسے لنکس آپ کے فون پر پہچانے جاتے ہیں (ملتے جلتے حروف، برانڈ کے الفاظ، خطرناک اختتام)، اور لاکھوں رپورٹ شدہ فراڈ ویب سائٹس کی فہرست آپ کے فون پر رکھی اور وہیں چیک کی جاتی ہے۔ کوئی لنک کہیں نہیں بھیجا جاتا۔"
   },
   "contacts": [
     {
@@ -5790,5 +5790,11 @@
       "show": "800 1222",
       "site": "moec.gov.ae"
     }
-  ]
+  ],
+  "sites": {
+    "url": "https://github.com/wideheart86-hub/Shahid-updates/releases/download/sites/sites.bin",
+    "sha256": "880b7edbee2040e1d6f593aa39646089cf6bd20337aa4f0d4868dc8abcf52fd7",
+    "count": 318516,
+    "bytes": 1592589
+  }
 }
