@@ -1,5 +1,5 @@
 {
-  "version": 87,
+  "version": 88,
   "updated": "2026-12-21",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -10,6 +10,22 @@
     {
       "domain": "tcsz.top",
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
+    },
+    {
+      "domain": "track-wg.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-wh.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-ws.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-wd.com",
+      "source": "OpenPhish: may target GCC users"
     },
     {
       "domain": "ae-emiratespost-login.live",
@@ -88,43 +104,7 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "1561airway.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bride-whatsapp.com.cn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "seohost.com.pl",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "team-kf.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bet365361.vip",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "suivienlignech.info",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "muncha.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "weeblysite.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.pt",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "i-instagram.pl",
+      "domain": "cebcero.top",
       "source": "OpenPhish"
     },
     {
@@ -132,155 +112,59 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "webadorsite.com",
+      "domain": "riconvention2016.org",
       "source": "OpenPhish"
     },
     {
-      "domain": "wwwrobloxcom.sbs",
+      "domain": "ecoin.sg",
       "source": "OpenPhish"
     },
     {
-      "domain": "lhttps-www-roblox.co",
+      "domain": "dynv6.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "libreriavidalatam.tech",
+      "domain": "v6.rocks",
       "source": "OpenPhish"
     },
     {
-      "domain": "nuvellarkon37.pro",
+      "domain": "roblox.com.pt",
       "source": "OpenPhish"
     },
     {
-      "domain": "2m83h33.cc",
+      "domain": "evmi-paslaugos.lat",
       "source": "OpenPhish"
     },
     {
-      "domain": "whsatsapp.my",
+      "domain": "frankpatch.top",
       "source": "OpenPhish"
     },
     {
-      "domain": "mgsginvestments.com",
+      "domain": "wasmer.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "itdeskhub.com",
+      "domain": "so866.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "digital-sending.com",
+      "domain": "application-coinbase.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.et",
+      "domain": "yjuyz.biz",
       "source": "OpenPhish"
     },
     {
-      "domain": "robiox.com.gr",
+      "domain": "rxffx.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.et",
+      "domain": "facebook-new.shop",
       "source": "OpenPhish"
     },
     {
-      "domain": "auth.re",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "lembagaonline.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cpanel.site",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "fivestarpf.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "climaself.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "g5.lu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "riddastore.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "zapier.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "eventzones.de",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "business-partner-center.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "freehosting.dev",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "paypal-sicherheits-check.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "vpn-service.ch",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "plane-whatsapp-8.com.cn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rialona.at",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "pnc-online-verify.sbs",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "en-e.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "disc-whatsapp.com.cn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "recipesprotocol.club",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "centraldasconsultasonline.space",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "claims-secure-esl.sbs",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "gercel.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "help-center.cv",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "serve-whatsapp-8.com.cn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.tl",
+      "domain": "inhote18.com",
       "source": "OpenPhish"
     },
     {
@@ -288,19 +172,191 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "secured-voting.com",
+      "domain": "roblox.ly",
       "source": "OpenPhish"
     },
     {
-      "domain": "scnem2.com",
+      "domain": "g5.lu",
       "source": "OpenPhish"
     },
     {
-      "domain": "rakuview.trade",
+      "domain": "accessnexa.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "to.lk",
+      "domain": "rehost.page",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "projecttristar.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "micrsoftalerts.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "altiosori.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "staemccmnunlty.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "espace-orange.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "teaqwf.homes",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fakebookalerts.live",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "xaxassusssxs.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ssosecuresantaonline.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.et",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "app-hyperliquid.ch",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "com-login.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rsvproperileslecmuvailprp.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "recover-assistance.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "help-istore.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "serverluar.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "freepage.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "teaqwg.homes",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "trezorsecurityreport.live",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "keltwyn.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "business-partner-center.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lhttps-www-roblox.co",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cpanel.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "team-ej.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "delacion.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "myvds.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bluewinggallery.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "endomedik.com.ar",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "koreasa.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.kz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "index-help.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "jamsonwin9.pro",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mmaedge.live",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "biz.id",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lembagaonline.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "telmoravo-luckylavender.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roshift.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tecptysv.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rbxtensions.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sobet188.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "gamesrobloxstore.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ceorsber.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "systemsharbor.com",
       "source": "OpenPhish"
     }
   ],
@@ -450,6 +506,15 @@
       "summary": "حذّرت سفارة دولة الإمارات العربية المتحدة في بيروت من «مراسلات أو اتصالات هاتفية مشبوهة تطلب تحويلات مالية، وتدّعي صدورها عن السفارة أو أحد موظفيها». ودعت السفارة، في تنبيه نشرته أمس، جميع المتعاملين ..."
     },
     {
+      "title": "Price looks normal? It could still be a scam, Dubai residents warned",
+      "url": "https://www.khaleejtimes.com/business/price-looks-normal-it-could-still-be-a-scam-dubai-residents-warned",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-09-01/z1m6l1d3/Scam.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=35,0,813,542",
+      "source": "khaleejtimes.com",
+      "ts": 1797285600,
+      "lang": "en",
+      "summary": "Scammers now use believable prices to trap buyers. Dubai consumer protection chief explains the checks to make before paying for cars, holidays or tickets ..."
+    },
+    {
       "title": "شرطة أبوظبي تسترد 19.7 مليون يورو في عملية احتيال دولية خلال 3 ساعات",
       "url": "https://www.albayan.ae/news/uae/abu-dhabi/1571324",
       "image": "https://www.albayan.ae/assets/images/2026/12/12/5454948.jpg",
@@ -466,15 +531,6 @@
       "ts": 1797071100,
       "lang": "en",
       "summary": "Abu Dhabi Police, in cooperation with the relevant authorities and partners, have recovered €19.7 million (approximately AED78.9 million) fraudulently obtained from a company in Paris, France, in an ..."
-    },
-    {
-      "title": "خلال 3 ساعات.. شرطة أبوظبي تسترد 78.9 مليون درهم في عملية احتيال دولية",
-      "url": "https://24.ae/article/973007/%D8%AE%D9%84%D8%A7%D9%84-3-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B3%D8%AA%D8%B1%D8%AF-789-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D8%B1%D9%87%D9%85-%D9%81%D9%8A-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
-      "image": "https://24.ae/images/2026/12/20261212162740698UL.jpg",
-      "source": "24.ae",
-      "ts": 1797064020,
-      "lang": "ar",
-      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد 19.7 مليون يورو (نحو 78.9 مليون درهم)، استولى عليها محتالون من إحدى الشركات في العاصمة الفرنسية باريس، بعدما ..."
     }
   ],
   "bad_apps": [],
@@ -5485,13 +5541,13 @@
     }
   ],
   "app": {
-    "versionCode": 79,
-    "versionName": "3.9.0",
+    "versionCode": 80,
+    "versionName": "3.9.1",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "65c7977f700de4ba4069e5d4aa4128814f25b1c1a06e7e7540069c668ab699a3",
-    "notes_en": "SHAHID 3.9.0: Clearer switches in short groups, shorter pages and a simpler Family page. On a child's phone, new apps and purchases are told to the parent's phone, with a checklist to stop purchases unnoticed.",
-    "notes_ar": "شاهد 3.9.0: مفاتيح أوضح في مجموعات قصيرة، وصفحات أقصر، وصفحة عائلة أبسط. على هاتف الطفل تصل التطبيقات الجديدة والمشتريات إلى هاتف الوالدين، مع قائمة خطوات لمنع الشراء دون علمكم.",
-    "notes_ur": "شاہد 3.9.0: چھوٹے گروپوں میں واضح سوئچ، چھوٹے صفحات اور آسان خاندانی صفحہ۔ بچے کے فون پر نئی ایپس اور خریداریاں والدین کے فون تک پہنچتی ہیں، اور بلا اطلاع خریداری روکنے کی فہرست بھی ہے۔"
+    "sha256": "4805f28de21a7a6e9d5e81572e1f2c51940cbc4d147cf27dff542d7195bd06ab",
+    "notes_en": "SHAHID 3.9.1: On a child's phone, one payment told by SMS and email now counts once, at the time of the message. Card payments and app store purchases are shown apart, labelled, with a total for each. The money check goes straight to the person's phone.",
+    "notes_ar": "شاهد 3.9.1: على هاتف الطفل، العملية الواحدة التي تصل برسالة نصية وبريد إلكتروني تحسب الآن مرة واحدة، بوقت الرسالة. يظهر الدفع بالبطاقة ومشتريات متاجر التطبيقات منفصلين، مع مجموع لكل نوع. والتحقق المالي يصل مباشرة إلى هاتف الشخص.",
+    "notes_ur": "شاہد 3.9.1: بچے کے فون پر ایک ادائیگی جو SMS اور ای میل دونوں سے آئے، اب پیغام کے وقت کے ساتھ ایک بار گنی جاتی ہے۔ کارڈ کی ادائیگیاں اور ایپ اسٹور کی خریداریاں الگ، ہر ایک کے کل کے ساتھ دکھتی ہیں۔ رقم کی تصدیق سیدھی اس شخص کے فون پر جاتی ہے۔"
   },
   "contacts": [
     {

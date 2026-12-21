@@ -1,5 +1,21 @@
 [
 {
+"domain": "track-wg.com",
+"source": "OpenPhish: may target GCC users"
+},
+{
+"domain": "track-wh.com",
+"source": "OpenPhish: may target GCC users"
+},
+{
+"domain": "track-ws.com",
+"source": "OpenPhish: may target GCC users"
+},
+{
+"domain": "track-wd.com",
+"source": "OpenPhish: may target GCC users"
+},
+{
 "domain": "ae-emiratespost-login.live",
 "source": "Phishing.Database: may target GCC users"
 },
@@ -76,43 +92,7 @@
 "source": "OpenPhish"
 },
 {
-"domain": "1561airway.com",
-"source": "OpenPhish"
-},
-{
-"domain": "bride-whatsapp.com.cn",
-"source": "OpenPhish"
-},
-{
-"domain": "seohost.com.pl",
-"source": "OpenPhish"
-},
-{
-"domain": "team-kf.cc",
-"source": "OpenPhish"
-},
-{
-"domain": "bet365361.vip",
-"source": "OpenPhish"
-},
-{
-"domain": "suivienlignech.info",
-"source": "OpenPhish"
-},
-{
-"domain": "muncha.com",
-"source": "OpenPhish"
-},
-{
-"domain": "weeblysite.com",
-"source": "OpenPhish"
-},
-{
-"domain": "roblox.com.pt",
-"source": "OpenPhish"
-},
-{
-"domain": "i-instagram.pl",
+"domain": "cebcero.top",
 "source": "OpenPhish"
 },
 {
@@ -120,155 +100,59 @@
 "source": "OpenPhish"
 },
 {
-"domain": "webadorsite.com",
+"domain": "riconvention2016.org",
 "source": "OpenPhish"
 },
 {
-"domain": "wwwrobloxcom.sbs",
+"domain": "ecoin.sg",
 "source": "OpenPhish"
 },
 {
-"domain": "lhttps-www-roblox.co",
+"domain": "dynv6.net",
 "source": "OpenPhish"
 },
 {
-"domain": "libreriavidalatam.tech",
+"domain": "v6.rocks",
 "source": "OpenPhish"
 },
 {
-"domain": "nuvellarkon37.pro",
+"domain": "roblox.com.pt",
 "source": "OpenPhish"
 },
 {
-"domain": "2m83h33.cc",
+"domain": "evmi-paslaugos.lat",
 "source": "OpenPhish"
 },
 {
-"domain": "whsatsapp.my",
+"domain": "frankpatch.top",
 "source": "OpenPhish"
 },
 {
-"domain": "mgsginvestments.com",
+"domain": "wasmer.app",
 "source": "OpenPhish"
 },
 {
-"domain": "itdeskhub.com",
+"domain": "so866.com",
 "source": "OpenPhish"
 },
 {
-"domain": "digital-sending.com",
+"domain": "application-coinbase.com",
 "source": "OpenPhish"
 },
 {
-"domain": "roblox.et",
+"domain": "yjuyz.biz",
 "source": "OpenPhish"
 },
 {
-"domain": "robiox.com.gr",
+"domain": "rxffx.cc",
 "source": "OpenPhish"
 },
 {
-"domain": "roblox.com.et",
+"domain": "facebook-new.shop",
 "source": "OpenPhish"
 },
 {
-"domain": "auth.re",
-"source": "OpenPhish"
-},
-{
-"domain": "lembagaonline.top",
-"source": "OpenPhish"
-},
-{
-"domain": "cpanel.site",
-"source": "OpenPhish"
-},
-{
-"domain": "fivestarpf.com",
-"source": "OpenPhish"
-},
-{
-"domain": "climaself.com",
-"source": "OpenPhish"
-},
-{
-"domain": "g5.lu",
-"source": "OpenPhish"
-},
-{
-"domain": "riddastore.com",
-"source": "OpenPhish"
-},
-{
-"domain": "zapier.app",
-"source": "OpenPhish"
-},
-{
-"domain": "eventzones.de",
-"source": "OpenPhish"
-},
-{
-"domain": "business-partner-center.com",
-"source": "OpenPhish"
-},
-{
-"domain": "freehosting.dev",
-"source": "OpenPhish"
-},
-{
-"domain": "paypal-sicherheits-check.com",
-"source": "OpenPhish"
-},
-{
-"domain": "vpn-service.ch",
-"source": "OpenPhish"
-},
-{
-"domain": "plane-whatsapp-8.com.cn",
-"source": "OpenPhish"
-},
-{
-"domain": "rialona.at",
-"source": "OpenPhish"
-},
-{
-"domain": "pnc-online-verify.sbs",
-"source": "OpenPhish"
-},
-{
-"domain": "en-e.cc",
-"source": "OpenPhish"
-},
-{
-"domain": "disc-whatsapp.com.cn",
-"source": "OpenPhish"
-},
-{
-"domain": "recipesprotocol.club",
-"source": "OpenPhish"
-},
-{
-"domain": "centraldasconsultasonline.space",
-"source": "OpenPhish"
-},
-{
-"domain": "claims-secure-esl.sbs",
-"source": "OpenPhish"
-},
-{
-"domain": "gercel.app",
-"source": "OpenPhish"
-},
-{
-"domain": "help-center.cv",
-"source": "OpenPhish"
-},
-{
-"domain": "serve-whatsapp-8.com.cn",
-"source": "OpenPhish"
-},
-{
-"domain": "roblox.com.tl",
+"domain": "inhote18.com",
 "source": "OpenPhish"
 },
 {
@@ -276,19 +160,191 @@
 "source": "OpenPhish"
 },
 {
-"domain": "secured-voting.com",
+"domain": "roblox.ly",
 "source": "OpenPhish"
 },
 {
-"domain": "scnem2.com",
+"domain": "g5.lu",
 "source": "OpenPhish"
 },
 {
-"domain": "rakuview.trade",
+"domain": "accessnexa.com",
 "source": "OpenPhish"
 },
 {
-"domain": "to.lk",
+"domain": "rehost.page",
+"source": "OpenPhish"
+},
+{
+"domain": "projecttristar.net",
+"source": "OpenPhish"
+},
+{
+"domain": "micrsoftalerts.com",
+"source": "OpenPhish"
+},
+{
+"domain": "altiosori.sbs",
+"source": "OpenPhish"
+},
+{
+"domain": "staemccmnunlty.com",
+"source": "OpenPhish"
+},
+{
+"domain": "espace-orange.app",
+"source": "OpenPhish"
+},
+{
+"domain": "teaqwf.homes",
+"source": "OpenPhish"
+},
+{
+"domain": "fakebookalerts.live",
+"source": "OpenPhish"
+},
+{
+"domain": "xaxassusssxs.com",
+"source": "OpenPhish"
+},
+{
+"domain": "ssosecuresantaonline.com",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.com.et",
+"source": "OpenPhish"
+},
+{
+"domain": "app-hyperliquid.ch",
+"source": "OpenPhish"
+},
+{
+"domain": "com-login.cc",
+"source": "OpenPhish"
+},
+{
+"domain": "rsvproperileslecmuvailprp.com",
+"source": "OpenPhish"
+},
+{
+"domain": "recover-assistance.com",
+"source": "OpenPhish"
+},
+{
+"domain": "help-istore.info",
+"source": "OpenPhish"
+},
+{
+"domain": "serverluar.com",
+"source": "OpenPhish"
+},
+{
+"domain": "freepage.cc",
+"source": "OpenPhish"
+},
+{
+"domain": "teaqwg.homes",
+"source": "OpenPhish"
+},
+{
+"domain": "trezorsecurityreport.live",
+"source": "OpenPhish"
+},
+{
+"domain": "keltwyn.com",
+"source": "OpenPhish"
+},
+{
+"domain": "business-partner-center.com",
+"source": "OpenPhish"
+},
+{
+"domain": "lhttps-www-roblox.co",
+"source": "OpenPhish"
+},
+{
+"domain": "cpanel.site",
+"source": "OpenPhish"
+},
+{
+"domain": "team-ej.com",
+"source": "OpenPhish"
+},
+{
+"domain": "delacion.com",
+"source": "OpenPhish"
+},
+{
+"domain": "myvds.top",
+"source": "OpenPhish"
+},
+{
+"domain": "bluewinggallery.com",
+"source": "OpenPhish"
+},
+{
+"domain": "endomedik.com.ar",
+"source": "OpenPhish"
+},
+{
+"domain": "koreasa.sbs",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.com.kz",
+"source": "OpenPhish"
+},
+{
+"domain": "index-help.top",
+"source": "OpenPhish"
+},
+{
+"domain": "jamsonwin9.pro",
+"source": "OpenPhish"
+},
+{
+"domain": "mmaedge.live",
+"source": "OpenPhish"
+},
+{
+"domain": "biz.id",
+"source": "OpenPhish"
+},
+{
+"domain": "lembagaonline.top",
+"source": "OpenPhish"
+},
+{
+"domain": "telmoravo-luckylavender.click",
+"source": "OpenPhish"
+},
+{
+"domain": "roshift.com",
+"source": "OpenPhish"
+},
+{
+"domain": "tecptysv.com",
+"source": "OpenPhish"
+},
+{
+"domain": "rbxtensions.com",
+"source": "OpenPhish"
+},
+{
+"domain": "sobet188.com",
+"source": "OpenPhish"
+},
+{
+"domain": "gamesrobloxstore.com",
+"source": "OpenPhish"
+},
+{
+"domain": "ceorsber.click",
+"source": "OpenPhish"
+},
+{
+"domain": "systemsharbor.com",
 "source": "OpenPhish"
 }
 ]
