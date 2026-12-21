@@ -1,5 +1,5 @@
 {
-  "version": 92,
+  "version": 93,
   "updated": "2026-12-21",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -488,15 +488,6 @@
   ],
   "news": [
     {
-      "title": "Abu Dhabi Police warn against scams linked to Liwa Festival",
-      "url": "https://www.gulftoday.ae/news/2026/12/21/abu-dhabi-police-warn-against-scams-linked-to-liwa-festival",
-      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/21/1135781.webp",
-      "source": "gulftoday.ae",
-      "ts": 1797846900,
-      "lang": "en",
-      "summary": "The Abu Dhabi Police General Headquarters has warned the public about online scams exploiting the Liwa International Festival. Fraudsters are posting ..."
-    },
-    {
       "title": "Abu Dhabi Police warn Liwa International Festival visitors of online scams",
       "url": "https://www.thenationalnews.com/news/uae/2026/12/21/abu-dhabi-police-warn-liwa-international-festival-visitors-of-online-scams/",
       "image": "https://www.thenationalnews.com/resizer/v2/RHFHK7F4JVBZBKO2XAISHQ3WFQ.jpg?auth=d23479b6ab7588f5a356870bbc1622e39558d45eb0a9ae1fe83c7ab3175e42fd&smart=true&width=1200&height=630",
@@ -504,6 +495,15 @@
       "ts": 1797805980,
       "lang": "en",
       "summary": "Authorities urge public to verify service providers and avoid clicking on suspicious links or sharing personal data ..."
+    },
+    {
+      "title": "Al Ain court orders 3 individuals to compensate a victim of real estate marketing job scam",
+      "url": "https://www.gulftoday.ae/news/2026/12/19/al-ain-court-orders-3-individuals-to-compensate-a-victim-of-real-estate-marketing-job-scam",
+      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/19/1135248.webp",
+      "source": "gulftoday.ae",
+      "ts": 1797672000,
+      "lang": "en",
+      "summary": "The Al Ain Court for Civil, Commercial, and Administrative Claims has ordered three individuals to repay Dhs30,121 to the victim of an online scam and ..."
     },
     {
       "title": "Six suspected gang members arrested in Dubai over bank card fraud",
@@ -524,13 +524,13 @@
       "summary": "حذّرت سفارة دولة الإمارات العربية المتحدة في بيروت من «مراسلات أو اتصالات هاتفية مشبوهة تطلب تحويلات مالية، وتدّعي صدورها عن السفارة أو أحد موظفيها». ودعت السفارة، في تنبيه نشرته أمس، جميع المتعاملين ..."
     },
     {
-      "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/13/abu-dhabi-police-recover-197-million-in-stolen-funds-hours-after-uae-bank-raises-alarm/",
-      "image": "https://www.thenationalnews.com/resizer/v2/VTBBMKUHQ5DLTDT6PXSMAZ45JE.jpg?auth=f96e00df02b190a1f637eadf89f77b2752984981f3eb5046d1ed70c61cf551f2&smart=true&width=1200&height=630",
-      "source": "thenationalnews.com",
-      "ts": 1797175800,
+      "title": "Price looks normal? It could still be a scam, Dubai residents warned",
+      "url": "https://www.khaleejtimes.com/business/price-looks-normal-it-could-still-be-a-scam-dubai-residents-warned",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-09-01/z1m6l1d3/Scam.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=35,0,813,542",
+      "source": "khaleejtimes.com",
+      "ts": 1797285600,
       "lang": "en",
-      "summary": "Abu Dhabi Police recovered €19.7 million (Dh78.9 million) stolen from a company in Paris in a cross-border financial fraud operation. The funds were traced and frozen within three hours after the ..."
+      "summary": "Scammers now use believable prices to trap buyers. Dubai consumer protection chief explains the checks to make before paying for cars, holidays or tickets ..."
     }
   ],
   "bad_apps": [],
@@ -5541,13 +5541,13 @@
     }
   ],
   "app": {
-    "versionCode": 83,
-    "versionName": "3.12.0",
+    "versionCode": 84,
+    "versionName": "3.13.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "92d4c7a65decb8123f7e200007e7e76c6d402e194aef15c1b8c538f1b8411ac4",
-    "notes_en": "SHAHID 3.12.0: Scam-looking links are spotted on your phone (look-alike letters, brand words, risky endings), and a list of hundreds of thousands of reported scam websites is kept and checked on your phone. No link is sent anywhere.",
-    "notes_ar": "شاهد 3.12.0: يكتشف شاهد الروابط التي تشبه الاحتيال على هاتفك (حروف متشابهة وأسماء علامات تجارية ونهايات خطرة)، وقائمة بمئات الآلاف من مواقع الاحتيال المبلغ عنها محفوظة على هاتفك وتفحص هناك. لا يرسل أي رابط إلى أي جهة.",
-    "notes_ur": "شاہد 3.12.0: فراڈ جیسے لنکس آپ کے فون پر پہچانے جاتے ہیں (ملتے جلتے حروف، برانڈ کے الفاظ، خطرناک اختتام)، اور لاکھوں رپورٹ شدہ فراڈ ویب سائٹس کی فہرست آپ کے فون پر رکھی اور وہیں چیک کی جاتی ہے۔ کوئی لنک کہیں نہیں بھیجا جاتا۔"
+    "sha256": "2ed63fdf9e880e8ebad8e8fd8c375f4175b8269dd95ed77eeea1fa73dbd6319a",
+    "notes_en": "SHAHID 3.13.0: A message from an unsaved number that says it's someone you know is checked against your saved contacts on your phone, and a money or code request gets a clear warning with a button to call their saved number. Codes, bank messages and screen-sharing apps soon after a call from an unknown number get a short warning. New: Learn how AI fakes of voices, faces and messages work.",
+    "notes_ar": "شاهد 3.13.0: الرسالة من رقم غير محفوظ تقول إنها من شخص تعرفه تفحص مقابل جهات اتصالك على هاتفك، وإذا طلبت مالا أو رمزا يظهر تحذير واضح وزر للاتصال برقمه المحفوظ. الرموز ورسائل البنك وتطبيقات مشاركة الشاشة بعد مكالمة من رقم غير معروف يظهر معها تحذير قصير. جديد: تعلم كيف يعمل تزييف الأصوات والوجوه والرسائل بالذكاء الاصطناعي.",
+    "notes_ur": "شاہد 3.13.0: غیر محفوظ نمبر کا پیغام جو کہے کہ وہ آپ کا جاننے والا ہے، آپ کے فون پر محفوظ کانٹیکٹس سے چیک ہوتا ہے، اور پیسے یا کوڈ مانگنے پر واضح وارننگ اور ان کے محفوظ نمبر پر کال کا بٹن ملتا ہے۔ نامعلوم نمبر کی کال کے فورا بعد کوڈ، بینک پیغام یا اسکرین شیئرنگ ایپ پر مختصر وارننگ ملتی ہے۔ نیا: سیکھیں کہ AI سے آواز، چہرے اور پیغامات کی نقل کیسے بنتی ہے۔"
   },
   "contacts": [
     {

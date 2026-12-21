@@ -1,14 +1,5 @@
 [
   {
-    "title": "Abu Dhabi Police warn against scams linked to Liwa Festival",
-    "url": "https://www.gulftoday.ae/news/2026/12/21/abu-dhabi-police-warn-against-scams-linked-to-liwa-festival",
-    "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/21/1135781.webp",
-    "lang": "en",
-    "summary": "The Abu Dhabi Police General Headquarters has warned the public about online scams exploiting the Liwa International Festival. Fraudsters are posting ...",
-    "source": "gulftoday.ae",
-    "ts": 1797846900
-  },
-  {
     "title": "Abu Dhabi Police warn Liwa International Festival visitors of online scams",
     "url": "https://www.thenationalnews.com/news/uae/2026/12/21/abu-dhabi-police-warn-liwa-international-festival-visitors-of-online-scams/",
     "image": "https://www.thenationalnews.com/resizer/v2/RHFHK7F4JVBZBKO2XAISHQ3WFQ.jpg?auth=d23479b6ab7588f5a356870bbc1622e39558d45eb0a9ae1fe83c7ab3175e42fd&smart=true&width=1200&height=630",
@@ -16,6 +7,15 @@
     "summary": "Authorities urge public to verify service providers and avoid clicking on suspicious links or sharing personal data ...",
     "source": "thenationalnews.com",
     "ts": 1797805980
+  },
+  {
+    "title": "Al Ain court orders 3 individuals to compensate a victim of real estate marketing job scam",
+    "url": "https://www.gulftoday.ae/news/2026/12/19/al-ain-court-orders-3-individuals-to-compensate-a-victim-of-real-estate-marketing-job-scam",
+    "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/19/1135248.webp",
+    "lang": "en",
+    "summary": "The Al Ain Court for Civil, Commercial, and Administrative Claims has ordered three individuals to repay Dhs30,121 to the victim of an online scam and ...",
+    "source": "gulftoday.ae",
+    "ts": 1797672000
   },
   {
     "title": "Six suspected gang members arrested in Dubai over bank card fraud",
@@ -36,12 +36,12 @@
     "ts": 1797413160
   },
   {
-    "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
-    "url": "https://www.thenationalnews.com/news/uae/2026/12/13/abu-dhabi-police-recover-197-million-in-stolen-funds-hours-after-uae-bank-raises-alarm/",
-    "image": "https://www.thenationalnews.com/resizer/v2/VTBBMKUHQ5DLTDT6PXSMAZ45JE.jpg?auth=f96e00df02b190a1f637eadf89f77b2752984981f3eb5046d1ed70c61cf551f2&smart=true&width=1200&height=630",
+    "title": "Price looks normal? It could still be a scam, Dubai residents warned",
+    "url": "https://www.khaleejtimes.com/business/price-looks-normal-it-could-still-be-a-scam-dubai-residents-warned",
+    "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-09-01/z1m6l1d3/Scam.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=35,0,813,542",
     "lang": "en",
-    "summary": "Abu Dhabi Police recovered €19.7 million (Dh78.9 million) stolen from a company in Paris in a cross-border financial fraud operation. The funds were traced and frozen within three hours after the ...",
-    "source": "thenationalnews.com",
-    "ts": 1797175800
+    "summary": "Scammers now use believable prices to trap buyers. Dubai consumer protection chief explains the checks to make before paying for cars, holidays or tickets ...",
+    "source": "khaleejtimes.com",
+    "ts": 1797285600
   }
 ]
