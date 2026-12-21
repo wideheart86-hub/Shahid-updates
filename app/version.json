@@ -1,7 +1,7 @@
 {
-  "versionCode": 79,
-  "versionName": "3.9.0",
-  "notes_en": "SHAHID 3.9.0: Clearer switches in short groups, shorter pages and a simpler Family page. On a child's phone, new apps and purchases are told to the parent's phone, with a checklist to stop purchases unnoticed.",
-  "notes_ar": "شاهد 3.9.0: مفاتيح أوضح في مجموعات قصيرة، وصفحات أقصر، وصفحة عائلة أبسط. على هاتف الطفل تصل التطبيقات الجديدة والمشتريات إلى هاتف الوالدين، مع قائمة خطوات لمنع الشراء دون علمكم.",
-  "notes_ur": "شاہد 3.9.0: چھوٹے گروپوں میں واضح سوئچ، چھوٹے صفحات اور آسان خاندانی صفحہ۔ بچے کے فون پر نئی ایپس اور خریداریاں والدین کے فون تک پہنچتی ہیں، اور بلا اطلاع خریداری روکنے کی فہرست بھی ہے۔"
+  "versionCode": 80,
+  "versionName": "3.9.1",
+  "notes_en": "SHAHID 3.9.1: On a child's phone, one payment told by SMS and email now counts once, at the time of the message. Card payments and app store purchases are shown apart, labelled, with a total for each. The money check goes straight to the person's phone.",
+  "notes_ar": "شاهد 3.9.1: على هاتف الطفل، العملية الواحدة التي تصل برسالة نصية وبريد إلكتروني تحسب الآن مرة واحدة، بوقت الرسالة. يظهر الدفع بالبطاقة ومشتريات متاجر التطبيقات منفصلين، مع مجموع لكل نوع. والتحقق المالي يصل مباشرة إلى هاتف الشخص.",
+  "notes_ur": "شاہد 3.9.1: بچے کے فون پر ایک ادائیگی جو SMS اور ای میل دونوں سے آئے، اب پیغام کے وقت کے ساتھ ایک بار گنی جاتی ہے۔ کارڈ کی ادائیگیاں اور ایپ اسٹور کی خریداریاں الگ، ہر ایک کے کل کے ساتھ دکھتی ہیں۔ رقم کی تصدیق سیدھی اس شخص کے فون پر جاتی ہے۔"
 }
