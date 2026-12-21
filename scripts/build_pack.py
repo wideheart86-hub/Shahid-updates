@@ -130,6 +130,14 @@ def main():
                "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
                "sha256": hashlib.sha256(open(apk, "rb").read()).hexdigest(),
                **{k: v.get(k, "") for k in ("notes_en", "notes_ar", "notes_ur")}}
+    site_list = None  # the offline scam-site list (scripts/build_sites.py): phones download it only if its SHA-256 matches
+    sites_path = os.path.join(ROOT, "sites.json")
+    if os.path.exists(sites_path):
+        sj = json.load(open(sites_path, encoding="utf-8"))
+        if re.fullmatch(r"[0-9a-f]{64}", str(sj.get("sha256", ""))) and str(sj.get("url", "")).startswith("https://github.com/") \
+                and int(sj.get("count", 0)) > 0 and 0 < int(sj.get("bytes", 0)) <= 16_000_000:
+            site_list = {k: sj[k] for k in ("url", "sha256", "count", "bytes")}
+        else: errors.append("sites.json: invalid")
     feeds_path = os.path.join(ROOT, "feeds.json")
     if os.path.exists(feeds_path):
         mine = {d["domain"] for d in blocked_domains}
@@ -142,7 +150,7 @@ def main():
 
     pack_path = os.path.join(ROOT, "pack.json")
     old = json.load(open(pack_path, encoding="utf-8")) if os.path.exists(pack_path) else {"version": 0}
-    body = {"blocked_domains": blocked_domains, "phrases": phrase_list, "blocked_numbers": blocked_numbers, "top": top, "news": news, "bad_apps": bad_apps, "bank_apps": bank_apps, "licensed": licensed, "firm_warnings": firm_warnings, "firm_impersonated": firm_impersonated, "vault": vault, "app": app, "contacts": contacts}
+    body = {"blocked_domains": blocked_domains, "phrases": phrase_list, "blocked_numbers": blocked_numbers, "top": top, "news": news, "bad_apps": bad_apps, "bank_apps": bank_apps, "licensed": licensed, "firm_warnings": firm_warnings, "firm_impersonated": firm_impersonated, "vault": vault, "app": app, "contacts": contacts, "sites": site_list}
     same = all(old.get(k) == v for k, v in body.items())
     if same and os.path.exists(pack_path + ".sig"):
         print("No changes; version stays", old.get("version")); return
@@ -158,7 +166,7 @@ def main():
     sig = key.sign(data, ec.ECDSA(hashes.SHA256()))
     open(pack_path, "wb").write(data)
     open(pack_path + ".sig", "w").write(base64.b64encode(sig).decode() + "\n")
-    print(f"Published version {pack['version']}: {len(blocked_numbers)} numbers, {len(blocked_domains)} websites, {len(phrase_list)} phrases, {len(top)} top scams, {len(news)} news, {len(bad_apps)} harmful apps, {len(vault)} vault items, app {app and app['versionName']}")
+    print(f"Published version {pack['version']}: {len(blocked_numbers)} numbers, {len(blocked_domains)} websites, {len(phrase_list)} phrases, {len(top)} top scams, {len(news)} news, {len(bad_apps)} harmful apps, {len(vault)} vault items, app {app and app['versionName']}, scam-site list {site_list and site_list['count']}")
 
 if __name__ == "__main__":
     main()
