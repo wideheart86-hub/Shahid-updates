@@ -29,8 +29,12 @@ No user data is ever uploaded here.
   The phone check-up flags them immediately.
 - **vault.json** — the Scam Vault's scam types and methods (Arabic, English, Urdu). Edit a text or add an item
   (same `id` replaces the built-in one) and it reaches every phone with the next daily update. No tanween in Arabic.
-- **app/shahid.apk + app/version.json** — publishing a new SHAHID version. The signed update carries its SHA-256,
-  and the app installs it only if the file matches and is signed with the same release key.
+- **app/shahid-unsigned.apk + app/version.json** — publishing a new SHAHID version. Upload the unsigned build; the
+  workflow signs it into `app/shahid.apk` with the release key kept in this repository's secrets
+  (`SHAHID_APK_KEYSTORE`, `SHAHID_APK_KEYSTORE_PASSWORD`) and refuses to publish unless its certificate is SHAHID's
+  (`f96963b8…cb874`). The signed update carries its SHA-256, and the app installs it only if the file matches and is
+  signed with the same release key. Keep an offline copy of the key and its password: without them, phones can never
+  be updated again.
 
 ## Worldwide and GCC scam websites (automatic)
 Every day `scripts/fetch_feeds.py` reads open security feeds (OpenPhish, URLhaus by abuse.ch, Phishing.Database) and
