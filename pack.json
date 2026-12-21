@@ -1,5 +1,5 @@
 {
-  "version": 91,
+  "version": 92,
   "updated": "2026-12-21",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -524,13 +524,13 @@
       "summary": "حذّرت سفارة دولة الإمارات العربية المتحدة في بيروت من «مراسلات أو اتصالات هاتفية مشبوهة تطلب تحويلات مالية، وتدّعي صدورها عن السفارة أو أحد موظفيها». ودعت السفارة، في تنبيه نشرته أمس، جميع المتعاملين ..."
     },
     {
-      "title": "Price looks normal? It could still be a scam, Dubai residents warned",
-      "url": "https://www.khaleejtimes.com/business/price-looks-normal-it-could-still-be-a-scam-dubai-residents-warned",
-      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-09-01/z1m6l1d3/Scam.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=35,0,813,542",
-      "source": "khaleejtimes.com",
-      "ts": 1797285600,
+      "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/13/abu-dhabi-police-recover-197-million-in-stolen-funds-hours-after-uae-bank-raises-alarm/",
+      "image": "https://www.thenationalnews.com/resizer/v2/VTBBMKUHQ5DLTDT6PXSMAZ45JE.jpg?auth=f96e00df02b190a1f637eadf89f77b2752984981f3eb5046d1ed70c61cf551f2&smart=true&width=1200&height=630",
+      "source": "thenationalnews.com",
+      "ts": 1797175800,
       "lang": "en",
-      "summary": "Scammers now use believable prices to trap buyers. Dubai consumer protection chief explains the checks to make before paying for cars, holidays or tickets ..."
+      "summary": "Abu Dhabi Police recovered €19.7 million (Dh78.9 million) stolen from a company in Paris in a cross-border financial fraud operation. The funds were traced and frozen within three hours after the ..."
     }
   ],
   "bad_apps": [],
@@ -5793,8 +5793,8 @@
   ],
   "sites": {
     "url": "https://github.com/wideheart86-hub/Shahid-updates/releases/download/sites/sites.bin",
-    "sha256": "880b7edbee2040e1d6f593aa39646089cf6bd20337aa4f0d4868dc8abcf52fd7",
-    "count": 318516,
-    "bytes": 1592589
+    "sha256": "0ac6a7b652d71768bb384ab7fec8d1173681673eea936a7f1024a0b5e56f69db",
+    "count": 318515,
+    "bytes": 1592584
   }
 }
