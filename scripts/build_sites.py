@@ -33,7 +33,8 @@ SOURCES = [
 PATH_BASED = {"google.com", "googleusercontent.com", "github.com", "githubusercontent.com", "dropbox.com", "box.com",
               "live.com", "onedrive.com", "medium.com", "typeform.com", "jotform.com", "forms.gle", "t.me", "wa.me",
               "linktr.ee", "telegra.ph", "bit.ly", "tiny.cc", "tinyurl.com", "is.gd", "cutt.ly", "rebrand.ly",
-              "shorturl.at", "qrco.de", "s3.amazonaws.com", "translate.goog", "sharepoint.com", "canva.site", "carrd.co"}
+              "shorturl.at", "qrco.de", "s3.amazonaws.com", "translate.goog", "sharepoint.com", "canva.site", "carrd.co",
+              "shoutout.wix.com"}  # the platform's own newsletter links
 RESTRICTED = re.compile(r"(^|\.)((gov|govt|gouv|gob|go|mil|edu|ac|sch)\.[a-z]{2}|gov|mil|edu|int)$")
 
 
@@ -63,7 +64,7 @@ def keep(h, popular):
     if d in PATH_BASED or any(h == p or h.endswith("." + p) for p in PATH_BASED):
         return False
     if d in SHARED:
-        return h != d  # someone's own site on shared hosting, never the platform itself
+        return h != d and h not in popular  # someone's own site on shared hosting, never the platform itself
     return d not in popular
 
 
