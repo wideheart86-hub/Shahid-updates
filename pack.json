@@ -1,5 +1,5 @@
 {
-  "version": 88,
+  "version": 89,
   "updated": "2026-12-21",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -488,6 +488,24 @@
   ],
   "news": [
     {
+      "title": "Abu Dhabi Police warn Liwa International Festival visitors of online scams",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/21/abu-dhabi-police-warn-liwa-international-festival-visitors-of-online-scams/",
+      "image": "https://www.thenationalnews.com/resizer/v2/RHFHK7F4JVBZBKO2XAISHQ3WFQ.jpg?auth=d23479b6ab7588f5a356870bbc1622e39558d45eb0a9ae1fe83c7ab3175e42fd&smart=true&width=1200&height=630",
+      "source": "thenationalnews.com",
+      "ts": 1797805980,
+      "lang": "en",
+      "summary": "Authorities urge public to verify service providers and avoid clicking on suspicious links or sharing personal data ..."
+    },
+    {
+      "title": "Abu Dhabi Police warn against scams linked to Liwa Festival",
+      "url": "https://www.gulftoday.ae/news/2026/12/21/abu-dhabi-police-warn-against-scams-linked-to-liwa-festival",
+      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/21/1135781.webp",
+      "source": "gulftoday.ae",
+      "ts": 1797796500,
+      "lang": "en",
+      "summary": "The Abu Dhabi Police General Headquarters has warned the public about online scams exploiting the Liwa International Festival. Fraudsters are posting ..."
+    },
+    {
       "title": "Six suspected gang members arrested in Dubai over bank card fraud",
       "url": "https://www.khaleejtimes.com/uae/crime/six-suspected-gang-members-arrested-in-dubai-over-bank-card-fraud",
       "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-01/7tz60km5/gavel.avif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,600,400",
@@ -513,24 +531,6 @@
       "ts": 1797285600,
       "lang": "en",
       "summary": "Scammers now use believable prices to trap buyers. Dubai consumer protection chief explains the checks to make before paying for cars, holidays or tickets ..."
-    },
-    {
-      "title": "شرطة أبوظبي تسترد 19.7 مليون يورو في عملية احتيال دولية خلال 3 ساعات",
-      "url": "https://www.albayan.ae/news/uae/abu-dhabi/1571324",
-      "image": "https://www.albayan.ae/assets/images/2026/12/12/5454948.jpg",
-      "source": "albayan.ae",
-      "ts": 1797073620,
-      "lang": "ar",
-      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ..."
-    },
-    {
-      "title": "Abu Dhabi Police recover €19.7 million in international fraud case, freeze funds within three hours",
-      "url": "https://www.wam.ae/en/article/c3pqouw-abu-dhabi-police-recover-%E2%82%AC197-million",
-      "image": "https://www.wam.ae/assets/images/logo/logo.png",
-      "source": "wam.ae",
-      "ts": 1797071100,
-      "lang": "en",
-      "summary": "Abu Dhabi Police, in cooperation with the relevant authorities and partners, have recovered €19.7 million (approximately AED78.9 million) fraudulently obtained from a company in Paris, France, in an ..."
     }
   ],
   "bad_apps": [],
@@ -5541,13 +5541,13 @@
     }
   ],
   "app": {
-    "versionCode": 80,
-    "versionName": "3.9.1",
+    "versionCode": 82,
+    "versionName": "3.11.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "4805f28de21a7a6e9d5e81572e1f2c51940cbc4d147cf27dff542d7195bd06ab",
-    "notes_en": "SHAHID 3.9.1: On a child's phone, one payment told by SMS and email now counts once, at the time of the message. Card payments and app store purchases are shown apart, labelled, with a total for each. The money check goes straight to the person's phone.",
-    "notes_ar": "شاهد 3.9.1: على هاتف الطفل، العملية الواحدة التي تصل برسالة نصية وبريد إلكتروني تحسب الآن مرة واحدة، بوقت الرسالة. يظهر الدفع بالبطاقة ومشتريات متاجر التطبيقات منفصلين، مع مجموع لكل نوع. والتحقق المالي يصل مباشرة إلى هاتف الشخص.",
-    "notes_ur": "شاہد 3.9.1: بچے کے فون پر ایک ادائیگی جو SMS اور ای میل دونوں سے آئے، اب پیغام کے وقت کے ساتھ ایک بار گنی جاتی ہے۔ کارڈ کی ادائیگیاں اور ایپ اسٹور کی خریداریاں الگ، ہر ایک کے کل کے ساتھ دکھتی ہیں۔ رقم کی تصدیق سیدھی اس شخص کے فون پر جاتی ہے۔"
+    "sha256": "74605dd698967571d90c62e11a7dbda624f5e94078a86b301737877999de6b2b",
+    "notes_en": "SHAHID 3.11.0: Smarter checks read the whole story across a sender's messages and see through disguised words, with fewer false alarms. Doubtful websites are checked for age by name only. Dangerous websites found on one phone now warn other SHAHID users, by name only.",
+    "notes_ar": "شاهد 3.11.0: فحص أذكى يقرأ القصة كاملة عبر رسائل المرسل ويكشف الكلمات المموهة، مع تنبيهات خاطئة أقل. يفحص عمر المواقع المشكوك فيها بالاسم فقط. والمواقع الخطرة التي تكتشف على هاتف تنبه الآن مستخدمي شاهد الآخرين، بالاسم فقط.",
+    "notes_ur": "شاہد 3.11.0: زیادہ سمجھدار جانچ بھیجنے والے کے پیغامات میں پوری کہانی پڑھتی ہے اور چھپائے گئے الفاظ پہچانتی ہے، کم غلط الرٹس کے ساتھ۔ مشکوک ویب سائٹس کی عمر صرف نام سے جانچی جاتی ہے۔ ایک فون پر ملنے والی خطرناک ویب سائٹس اب دوسرے شاہد صارفین کو صرف نام سے خبردار کرتی ہیں۔"
   },
   "contacts": [
     {
