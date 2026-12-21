@@ -13,6 +13,7 @@ The release key lives only in this repository's GitHub secrets (never in a repos
 import base64
 import glob
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -63,10 +64,12 @@ def sign():
 
 def check():
     r = subprocess.run([apksigner(), "verify", "--print-certs", APP], capture_output=True, text=True)
-    certs = [l.split(":", 1)[1].strip() for l in r.stdout.splitlines() if "certificate SHA-256 digest" in l]
+    # apksigner versions word this line differently (some list a signer per Android version), so read just the
+    # digests: every one of them must be SHAHID's certificate.
+    certs = sorted(set(re.findall(r"certificate SHA-256 digest:\s*([0-9a-f]{64})", r.stdout)))
     if r.returncode != 0 or certs != [TRUSTED]:
         sys.exit("app/shahid.apk is not signed by SHAHID's release certificate (%s). Phones would refuse it; "
-                 "nothing was published.\n%s" % (", ".join(certs) or "unsigned", r.stderr.strip()))
+                 "nothing was published.\n%s\n%s" % (", ".join(certs) or "unsigned", r.stdout.strip(), r.stderr.strip()))
     print("App certificate OK:", TRUSTED)
 
 
