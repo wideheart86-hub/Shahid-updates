@@ -1,7 +1,7 @@
 {
-  "versionCode": 84,
-  "versionName": "3.13.0",
-  "notes_en": "SHAHID 3.13.0: A message from an unsaved number that says it's someone you know is checked against your saved contacts on your phone, and a money or code request gets a clear warning with a button to call their saved number. Codes, bank messages and screen-sharing apps soon after a call from an unknown number get a short warning. New: Learn how AI fakes of voices, faces and messages work.",
-  "notes_ar": "شاهد 3.13.0: الرسالة من رقم غير محفوظ تقول إنها من شخص تعرفه تفحص مقابل جهات اتصالك على هاتفك، وإذا طلبت مالا أو رمزا يظهر تحذير واضح وزر للاتصال برقمه المحفوظ. الرموز ورسائل البنك وتطبيقات مشاركة الشاشة بعد مكالمة من رقم غير معروف يظهر معها تحذير قصير. جديد: تعلم كيف يعمل تزييف الأصوات والوجوه والرسائل بالذكاء الاصطناعي.",
-  "notes_ur": "شاہد 3.13.0: غیر محفوظ نمبر کا پیغام جو کہے کہ وہ آپ کا جاننے والا ہے، آپ کے فون پر محفوظ کانٹیکٹس سے چیک ہوتا ہے، اور پیسے یا کوڈ مانگنے پر واضح وارننگ اور ان کے محفوظ نمبر پر کال کا بٹن ملتا ہے۔ نامعلوم نمبر کی کال کے فورا بعد کوڈ، بینک پیغام یا اسکرین شیئرنگ ایپ پر مختصر وارننگ ملتی ہے۔ نیا: سیکھیں کہ AI سے آواز، چہرے اور پیغامات کی نقل کیسے بنتی ہے۔"
+  "versionCode": 85,
+  "versionName": "3.14.0",
+  "notes_en": "SHAHID 3.14.0: SHAHID warns the moment an app is allowed to read your SMS or to install other apps, the way harmful apps bring in spy apps. Apps allowed to install other apps are now flagged in the app check. Arabic and Urdu screens now read cleanly right to left. New: a small AI that runs only on your phone, as a second opinion beside SHAHID's checks. It starts silent while it is tested.",
+  "notes_ar": "شاهد 3.14.0: ينبهك شاهد لحظة السماح لتطبيق بقراءة رسائلك النصية أو بتثبيت تطبيقات أخرى، وهي الطريقة التي تجلب بها التطبيقات الضارة تطبيقات التجسس. وأصبحت التطبيقات المسموح لها بتثبيت تطبيقات أخرى تظهر في فحص التطبيقات. أصبحت الشاشات العربية تقرأ من اليمين إلى اليسار بشكل مرتب. جديد: ذكاء اصطناعي صغير يعمل على هاتفك فقط، كرأي ثان بجانب فحوصات شاهد. يبدأ صامتا أثناء تجربته.",
+  "notes_ur": "شاہد 3.14.0: جیسے ہی کسی ایپ کو آپ کے ایس ایم ایس پڑھنے یا دوسری ایپس انسٹال کرنے کی اجازت ملے، شاہد خبردار کرتا ہے۔ نقصان دہ ایپس اسی طرح جاسوس ایپس لاتی ہیں۔ دوسری ایپس انسٹال کرنے کی اجازت والی ایپس اب ایپ چیک میں دکھائی جاتی ہیں۔ اردو اور عربی اسکرینیں اب دائیں سے بائیں صاف پڑھی جاتی ہیں۔ نیا: ایک چھوٹا AI جو صرف آپ کے فون پر چلتا ہے، شاہد کی جانچ کے ساتھ دوسری رائے کے طور پر۔ آزمائش کے دوران یہ خاموش رہتا ہے۔"
 }
