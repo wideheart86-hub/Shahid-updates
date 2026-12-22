@@ -1,6 +1,6 @@
 {
-  "version": 93,
-  "updated": "2026-12-21",
+  "version": 94,
+  "updated": "2026-12-22",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -12,95 +12,239 @@
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
     },
     {
-      "domain": "track-wg.com",
-      "source": "OpenPhish: may target GCC users"
+      "domain": "roblox.com.mw",
+      "source": "OpenPhish"
     },
     {
-      "domain": "track-wh.com",
-      "source": "OpenPhish: may target GCC users"
+      "domain": "certei.top",
+      "source": "OpenPhish"
     },
     {
-      "domain": "track-ws.com",
-      "source": "OpenPhish: may target GCC users"
+      "domain": "macadvocaciaimobiliaria.com.br",
+      "source": "OpenPhish"
     },
     {
-      "domain": "track-wd.com",
-      "source": "OpenPhish: may target GCC users"
+      "domain": "workshopcommunitydesignvoting.com",
+      "source": "OpenPhish"
     },
     {
-      "domain": "ae-emiratespost-login.live",
-      "source": "Phishing.Database: may target GCC users"
+      "domain": "core-listings.xyz",
+      "source": "OpenPhish"
     },
     {
-      "domain": "auth-netbahrain.com",
-      "source": "Phishing.Database: may target GCC users"
+      "domain": "novarisbusinesssolutions.co.th",
+      "source": "OpenPhish"
     },
     {
-      "domain": "puredirector.xyz",
-      "source": "Phishing.Database: may target GCC users"
+      "domain": "tlmco.org",
+      "source": "OpenPhish"
     },
     {
-      "domain": "crownmanconsulting.com",
-      "source": "Phishing.Database: may target GCC users"
+      "domain": "roblox.com.et",
+      "source": "OpenPhish"
     },
     {
-      "domain": "hajrin.com",
-      "source": "Phishing.Database: may target GCC users"
+      "domain": "pierremathues.be",
+      "source": "OpenPhish"
     },
     {
-      "domain": "emiratesnbdkyc.com",
-      "source": "Phishing.Database: may target GCC users"
+      "domain": "roblox.ly",
+      "source": "OpenPhish"
     },
     {
-      "domain": "emiratespass-online.com",
-      "source": "Phishing.Database: may target GCC users"
+      "domain": "auth.re",
+      "source": "OpenPhish"
     },
     {
-      "domain": "zoneoneme.com",
-      "source": "Phishing.Database: may target GCC users"
+      "domain": "fuzavel.sbs",
+      "source": "OpenPhish"
     },
     {
-      "domain": "etisalatebills.com",
-      "source": "Phishing.Database: may target GCC users"
+      "domain": "user-confirm8362937.com",
+      "source": "OpenPhish"
     },
     {
-      "domain": "giftabudhabionline.com",
-      "source": "Phishing.Database: may target GCC users"
-    },
-    {
-      "domain": "supercarhiredubai.com",
-      "source": "Phishing.Database: may target GCC users"
-    },
-    {
-      "domain": "softemirates.com",
-      "source": "Phishing.Database: may target GCC users"
-    },
-    {
-      "domain": "netflix-dubaireward.com",
-      "source": "Phishing.Database: may target GCC users"
-    },
-    {
-      "domain": "online-dib.me",
-      "source": "Phishing.Database: may target GCC users"
-    },
-    {
-      "domain": "bangerpickleball.com",
-      "source": "Phishing.Database: may target GCC users"
-    },
-    {
-      "domain": "6du5.ru",
-      "source": "Phishing.Database: may target GCC users"
-    },
-    {
-      "domain": "corpapelsac.com",
-      "source": "Phishing.Database: may target GCC users"
-    },
-    {
-      "domain": "stc33.online",
-      "source": "Phishing.Database: may target GCC users"
+      "domain": "u.gy",
+      "source": "OpenPhish"
     },
     {
       "domain": "roblox.com.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "web.id",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "metalix.pk",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "localfiberinternet.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rbcode.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "pp-login.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "xcellservices.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "dycwxw.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "craftum.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "supportsite.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "uspsstampsendicia.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.in",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "prsnrw.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "vygaming-id.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "currenccko.cyou",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lnc-live.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cprapid.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "typedream.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "swedbank-saugumopatikra.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "preadandactivenow.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "amplify.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "business-partner-center.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "meulimite.online",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "excelsoftcorp.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "chdelivero.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "accountablecapital.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "renewpremium.shop",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rialona.at",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "wsapp.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "i0k.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "365bet9.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ueya.mx",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "alert-account-esl.cfd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "alert-claims-online-esl-org.cfd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "claims-now-text-esl.cfd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "freehosting.dev",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hibfox.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "documentviewonline.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fidelitynexen.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fidelitynexeo.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "padlet.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tr.ee",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "xn--accediallatuaidentitspid-f8b.beer",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "yywrt.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cioeflaw.vip",
       "source": "OpenPhish"
     },
     {
@@ -141,222 +285,6 @@
     },
     {
       "domain": "wasmer.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "so866.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "application-coinbase.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "yjuyz.biz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rxffx.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "facebook-new.shop",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "inhote18.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "craftum.io",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ly",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "g5.lu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "accessnexa.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rehost.page",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "projecttristar.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "micrsoftalerts.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "altiosori.sbs",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "staemccmnunlty.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "espace-orange.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "teaqwf.homes",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "fakebookalerts.live",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "xaxassusssxs.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ssosecuresantaonline.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "app-hyperliquid.ch",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "com-login.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rsvproperileslecmuvailprp.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "recover-assistance.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "help-istore.info",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "serverluar.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "freepage.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "teaqwg.homes",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "trezorsecurityreport.live",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "keltwyn.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "business-partner-center.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "lhttps-www-roblox.co",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cpanel.site",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "team-ej.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "delacion.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "myvds.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bluewinggallery.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "endomedik.com.ar",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "koreasa.sbs",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.kz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "index-help.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "jamsonwin9.pro",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mmaedge.live",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "biz.id",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "lembagaonline.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "telmoravo-luckylavender.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roshift.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "tecptysv.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rbxtensions.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "sobet188.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "gamesrobloxstore.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ceorsber.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "systemsharbor.com",
       "source": "OpenPhish"
     }
   ],
@@ -488,6 +416,15 @@
   ],
   "news": [
     {
+      "title": "Abu Dhabi Police warn against scams linked to Liwa Festival",
+      "url": "https://www.gulftoday.ae/news/2026/12/21/abu-dhabi-police-warn-against-scams-linked-to-liwa-festival",
+      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/21/1135781.webp",
+      "source": "gulftoday.ae",
+      "ts": 1797846900,
+      "lang": "en",
+      "summary": "The Abu Dhabi Police General Headquarters has warned the public about online scams exploiting the Liwa International Festival. Fraudsters are posting ..."
+    },
+    {
       "title": "Abu Dhabi Police warn Liwa International Festival visitors of online scams",
       "url": "https://www.thenationalnews.com/news/uae/2026/12/21/abu-dhabi-police-warn-liwa-international-festival-visitors-of-online-scams/",
       "image": "https://www.thenationalnews.com/resizer/v2/RHFHK7F4JVBZBKO2XAISHQ3WFQ.jpg?auth=d23479b6ab7588f5a356870bbc1622e39558d45eb0a9ae1fe83c7ab3175e42fd&smart=true&width=1200&height=630",
@@ -495,15 +432,6 @@
       "ts": 1797805980,
       "lang": "en",
       "summary": "Authorities urge public to verify service providers and avoid clicking on suspicious links or sharing personal data ..."
-    },
-    {
-      "title": "Al Ain court orders 3 individuals to compensate a victim of real estate marketing job scam",
-      "url": "https://www.gulftoday.ae/news/2026/12/19/al-ain-court-orders-3-individuals-to-compensate-a-victim-of-real-estate-marketing-job-scam",
-      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/19/1135248.webp",
-      "source": "gulftoday.ae",
-      "ts": 1797672000,
-      "lang": "en",
-      "summary": "The Al Ain Court for Civil, Commercial, and Administrative Claims has ordered three individuals to repay Dhs30,121 to the victim of an online scam and ..."
     },
     {
       "title": "Six suspected gang members arrested in Dubai over bank card fraud",
@@ -5541,13 +5469,13 @@
     }
   ],
   "app": {
-    "versionCode": 84,
-    "versionName": "3.13.0",
+    "versionCode": 85,
+    "versionName": "3.14.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "2ed63fdf9e880e8ebad8e8fd8c375f4175b8269dd95ed77eeea1fa73dbd6319a",
-    "notes_en": "SHAHID 3.13.0: A message from an unsaved number that says it's someone you know is checked against your saved contacts on your phone, and a money or code request gets a clear warning with a button to call their saved number. Codes, bank messages and screen-sharing apps soon after a call from an unknown number get a short warning. New: Learn how AI fakes of voices, faces and messages work.",
-    "notes_ar": "شاهد 3.13.0: الرسالة من رقم غير محفوظ تقول إنها من شخص تعرفه تفحص مقابل جهات اتصالك على هاتفك، وإذا طلبت مالا أو رمزا يظهر تحذير واضح وزر للاتصال برقمه المحفوظ. الرموز ورسائل البنك وتطبيقات مشاركة الشاشة بعد مكالمة من رقم غير معروف يظهر معها تحذير قصير. جديد: تعلم كيف يعمل تزييف الأصوات والوجوه والرسائل بالذكاء الاصطناعي.",
-    "notes_ur": "شاہد 3.13.0: غیر محفوظ نمبر کا پیغام جو کہے کہ وہ آپ کا جاننے والا ہے، آپ کے فون پر محفوظ کانٹیکٹس سے چیک ہوتا ہے، اور پیسے یا کوڈ مانگنے پر واضح وارننگ اور ان کے محفوظ نمبر پر کال کا بٹن ملتا ہے۔ نامعلوم نمبر کی کال کے فورا بعد کوڈ، بینک پیغام یا اسکرین شیئرنگ ایپ پر مختصر وارننگ ملتی ہے۔ نیا: سیکھیں کہ AI سے آواز، چہرے اور پیغامات کی نقل کیسے بنتی ہے۔"
+    "sha256": "e786f50947ba0fd97820ce013adcd264374b833e1cc2908d49808b65a7cfa81c",
+    "notes_en": "SHAHID 3.14.0: SHAHID warns the moment an app is allowed to read your SMS or to install other apps, the way harmful apps bring in spy apps. Apps allowed to install other apps are now flagged in the app check. Arabic and Urdu screens now read cleanly right to left. New: a small AI that runs only on your phone, as a second opinion beside SHAHID's checks. It starts silent while it is tested.",
+    "notes_ar": "شاهد 3.14.0: ينبهك شاهد لحظة السماح لتطبيق بقراءة رسائلك النصية أو بتثبيت تطبيقات أخرى، وهي الطريقة التي تجلب بها التطبيقات الضارة تطبيقات التجسس. وأصبحت التطبيقات المسموح لها بتثبيت تطبيقات أخرى تظهر في فحص التطبيقات. أصبحت الشاشات العربية تقرأ من اليمين إلى اليسار بشكل مرتب. جديد: ذكاء اصطناعي صغير يعمل على هاتفك فقط، كرأي ثان بجانب فحوصات شاهد. يبدأ صامتا أثناء تجربته.",
+    "notes_ur": "شاہد 3.14.0: جیسے ہی کسی ایپ کو آپ کے ایس ایم ایس پڑھنے یا دوسری ایپس انسٹال کرنے کی اجازت ملے، شاہد خبردار کرتا ہے۔ نقصان دہ ایپس اسی طرح جاسوس ایپس لاتی ہیں۔ دوسری ایپس انسٹال کرنے کی اجازت والی ایپس اب ایپ چیک میں دکھائی جاتی ہیں۔ اردو اور عربی اسکرینیں اب دائیں سے بائیں صاف پڑھی جاتی ہیں۔ نیا: ایک چھوٹا AI جو صرف آپ کے فون پر چلتا ہے، شاہد کی جانچ کے ساتھ دوسری رائے کے طور پر۔ آزمائش کے دوران یہ خاموش رہتا ہے۔"
   },
   "contacts": [
     {
