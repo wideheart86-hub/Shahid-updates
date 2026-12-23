@@ -1,6 +1,6 @@
 {
-  "version": 96,
-  "updated": "2026-12-22",
+  "version": 97,
+  "updated": "2026-12-23",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -12,207 +12,55 @@
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
     },
     {
-      "domain": "novem-asset.com",
+      "domain": "andrewebsite.it",
       "source": "OpenPhish"
     },
     {
-      "domain": "instareel.fr",
+      "domain": "plat-forme.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "healthyemployee.me",
+      "domain": "coinbex.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "allaccess.xyz",
+      "domain": "www-uspstracking.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "santanderentingcitaprevia.es",
+      "domain": "zda.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "kimiey-horn.com",
+      "domain": "waplusapks.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "faccebook.com.vn",
+      "domain": "delacion.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "sharemyhtml.com",
+      "domain": "loginservice.cloud",
       "source": "OpenPhish"
     },
     {
-      "domain": "loveslife.biz",
+      "domain": "roblox.com.et",
       "source": "OpenPhish"
     },
     {
-      "domain": "location-devices.co",
+      "domain": "auth.re",
       "source": "OpenPhish"
     },
     {
-      "domain": "tokenaxm-cdn35-hk16.beauty",
+      "domain": "checkthatout.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "ae-id.com",
+      "domain": "steamcommnnunity.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "5mp.eu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.gr",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mfacebook.com.vn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rzbag.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ptdva.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "fileviewerc.cfd",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "teams-xa.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wasmer.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "comp-tech.co",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "dns.army",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "fafnj.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "net09b.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "www-rolblox.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "robloxx.com.im",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "reported-location-apple.center",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "digitalmaillane.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cpanel.site",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.pt",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "edgeone.dev",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "goo.su",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "framer.website",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "privatedocu.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "digitalrefreshnetworks.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "nepalpottery.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "u.gy",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "craftum.io",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "inforeserve139.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "itilibrary.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "criptoinfo32.info",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cvc-pageticket8763.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "robiox.com.gr",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ultraclinclinicamedica.com.br",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "pmpoint.tech",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "walmartbestmy.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ss",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "firstjob.me",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "harshilenterprise.in",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rbcode.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.mw",
+      "domain": "mentallevel.es",
       "source": "OpenPhish"
     },
     {
@@ -220,31 +68,247 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "calistatopup.com",
+      "domain": "att-mobility.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "vornelion-amberjasmine.click",
+      "domain": "xpjtep.top",
       "source": "OpenPhish"
     },
     {
-      "domain": "bluechargybag.com",
+      "domain": "ssmbox3.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "gpet.in",
+      "domain": "goo.su",
       "source": "OpenPhish"
     },
     {
-      "domain": "pawaled.online",
+      "domain": "builtwithrocket.new",
       "source": "OpenPhish"
     },
     {
-      "domain": "rasmes.at",
+      "domain": "citilognqqk.vip",
       "source": "OpenPhish"
     },
     {
-      "domain": "farmix1.org",
+      "domain": "wasmer.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "itdeskio.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "supportsite.help",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "africanarealestate.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "securetechnologies.ae",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "uayc.my",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "chase-verify.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "retw22.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.gr",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "g5.lu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bolt.host",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.pt",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fly-page-cvc8763.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bet9815.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ayasinintllc.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "craftum.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "freehosting.dev",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "auth-provider.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ffbsj.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "axitoxc65.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "officeyour.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cqiycl.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventzones.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "veiews-bookings.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "scan.page",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "documentviewonline.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "renewpremium.shop",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "my.id",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "uhfsolutions.com.pk",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "thevillagespantry.us",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bloxlink.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "sharemyhtml.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "silveroakhealth.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "servicioatt.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "weeblysite.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "zvbgt66.org",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "callofgem.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "renovacioncatalogoweb.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "jvchallmark.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cpanel.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "biz.id",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "provides-paymen.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ksvvz.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "wpdns.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "julieecksteinlaw.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "arubaitaliaspid.it",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cloud-supportt.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "business-partner-center.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rovialsa.com.ar",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "u.gy",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "utilityenergysysterns.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "novem-asset.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "instareel.fr",
       "source": "OpenPhish"
     }
   ],
@@ -376,13 +440,13 @@
   ],
   "news": [
     {
-      "title": "Abu Dhabi Police warn Liwa International Festival visitors of online scams",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/21/abu-dhabi-police-warn-liwa-international-festival-visitors-of-online-scams/",
-      "image": "https://www.thenationalnews.com/resizer/v2/RHFHK7F4JVBZBKO2XAISHQ3WFQ.jpg?auth=d23479b6ab7588f5a356870bbc1622e39558d45eb0a9ae1fe83c7ab3175e42fd&smart=true&width=1200&height=630",
+      "title": "UAE shoppers warned about festive scams targeting late rush to buy Christmas gifts",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/23/uae-shoppers-warned-about-festive-scams-targeting-late-rush-to-buy-christmas-gifts/",
+      "image": "https://www.thenationalnews.com/resizer/v2/HDKIUV6UNVHENFIZNRW267XWSE.jpg?auth=55df6c363fe348af5cc4e3d78b32494cf752ac3fa2428bac645e7927a7ccacf2&smart=true&width=1200&height=630",
       "source": "thenationalnews.com",
-      "ts": 1797805980,
+      "ts": 1797955260,
       "lang": "en",
-      "summary": "Authorities urge public to verify service providers and avoid clicking on suspicious links or sharing personal data ..."
+      "summary": "A request to pay Dh5 to have a Christmas present redelivered could lead to criminals gaining access to your bank details, cyber security experts have warned. The last-minute rush to buy gifts and have ..."
     },
     {
       "title": "Six suspected gang members arrested in Dubai over bank card fraud",
@@ -403,22 +467,22 @@
       "summary": "حذّرت سفارة دولة الإمارات العربية المتحدة في بيروت من «مراسلات أو اتصالات هاتفية مشبوهة تطلب تحويلات مالية، وتدّعي صدورها عن السفارة أو أحد موظفيها». ودعت السفارة، في تنبيه نشرته أمس، جميع المتعاملين ..."
     },
     {
-      "title": "Price looks normal? It could still be a scam, Dubai residents warned",
-      "url": "https://www.khaleejtimes.com/business/price-looks-normal-it-could-still-be-a-scam-dubai-residents-warned",
-      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-09-01/z1m6l1d3/Scam.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=35,0,813,542",
-      "source": "khaleejtimes.com",
-      "ts": 1797285600,
-      "lang": "en",
-      "summary": "Scammers now use believable prices to trap buyers. Dubai consumer protection chief explains the checks to make before paying for cars, holidays or tickets ..."
+      "title": "شرطة أبوظبي تسترد 19.7 مليون يورو في عملية احتيال دولية خلال 3 ساعات",
+      "url": "https://www.albayan.ae/news/uae/abu-dhabi/1571324",
+      "image": "https://www.albayan.ae/assets/images/2026/12/12/5454948.jpg",
+      "source": "albayan.ae",
+      "ts": 1797073620,
+      "lang": "ar",
+      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ..."
     },
     {
-      "title": "AI used in a third of all UAE online fraud, analysts find",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/15/ai-used-in-one-third-of-uae-online-fraud-analysts-find/",
-      "image": "https://www.thenationalnews.com/resizer/v2/U3KDYTZF45L3WJXQKKPN4TE2AA.jpg?auth=5262344c40751f7e69a316657cdc5bdac4ea4e9635fff0339c5d2d39ffa3d16e&smart=true&width=1200&height=630",
-      "source": "thenationalnews.com",
-      "ts": 1797274440,
+      "title": "Abu Dhabi Police recover €19.7 million in international fraud case, freeze funds within three hours",
+      "url": "https://www.wam.ae/en/article/c3pqouw-abu-dhabi-police-recover-%E2%82%AC197-million",
+      "image": "https://www.wam.ae/assets/images/logo/logo.png",
+      "source": "wam.ae",
+      "ts": 1797071100,
       "lang": "en",
-      "summary": "Almost one in three online frauds in the UAE uses artificial intelligence, with 59 per cent of all money lost through websites and mobile apps, a study has found."
+      "summary": "Abu Dhabi Police, in cooperation with the relevant authorities and partners, have recovered €19.7 million (approximately AED78.9 million) fraudulently obtained from a company in Paris, France, in an ..."
     }
   ],
   "bad_apps": [],
