@@ -1,5 +1,5 @@
 {
-  "version": 98,
+  "version": 99,
   "updated": "2026-12-24",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -12,6 +12,174 @@
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
     },
     {
+      "domain": "u.gy",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.et",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "costaegarciaadvogados.com.br",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ikonresmi.art",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lbserve.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "1xlite-25924.pro",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "biz.id",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mfacebook.com.vn",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "7points.pl",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "soporte-lv.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ilya-wordpress.ru",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tr.ee",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "voigt-immobilien.eu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "g5.lu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "accediallatuaidentitaspid.it",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "isupport-gps.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "business-partner-center.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "pancake.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "altimiembro.casa",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "freehosting.dev",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bolt.host",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "verificatuinformacion.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roadoneautomotive.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "customfeedback.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "supportdeskadmin.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kkwin.baby",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "authorised-support.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventzones.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "gdpeak.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cpanel.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "amplify.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "codigar.com.co",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ttkpayrewards.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "falmerion-velvetcomet.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.sy",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fund4.biz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "faccebook.com.vn",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "primehubcenter.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "teaqwo.homes",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.pt",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "shm.to",
+      "source": "OpenPhish"
+    },
+    {
       "domain": "u.to",
       "source": "OpenPhish"
     },
@@ -21,10 +189,6 @@
     },
     {
       "domain": "roblox.mw",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "freehosting.dev",
       "source": "OpenPhish"
     },
     {
@@ -40,10 +204,6 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "u.gy",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "buzia.app",
       "source": "OpenPhish"
     },
@@ -52,15 +212,7 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "cpanel.site",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "kolbase.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bolt.host",
       "source": "OpenPhish"
     },
     {
@@ -69,14 +221,6 @@
     },
     {
       "domain": "att-bonus.com.mx",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "business-partner-center.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "g5.lu",
       "source": "OpenPhish"
     },
     {
@@ -93,10 +237,6 @@
     },
     {
       "domain": "mangiaparole.it",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "teaqwo.homes",
       "source": "OpenPhish"
     },
     {
@@ -124,119 +264,7 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.et",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "roblox.com.gr",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "google-map.info",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mywire.org",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "track-icloud.info",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "eventzones.de",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "supertest.icu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "vulnerability-ledger.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "feitopravoce.online",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "auths-gateway.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "digitalmaillane.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "zerodev.tools",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "altibose.sbs",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hanafos.store",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "craftum.io",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "accesdesjardins-identification.info",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "872313-crypto.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "tr.ee",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ktrxmg.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "spoo.me",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.in",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "typedream.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "my.id",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.pt",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whateep.sbs",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "pcksirlse.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "my-wame.homes",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "sflclinic.org",
       "source": "OpenPhish"
     }
   ],
@@ -5421,13 +5449,13 @@
     }
   ],
   "app": {
-    "versionCode": 86,
-    "versionName": "3.14.1",
+    "versionCode": 87,
+    "versionName": "3.14.2",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "675e3c98f8d07c8d32c2523f077a39bddfa1f3c1c5db3b43bf1525bc6e3f1bd1",
-    "notes_en": "SHAHID 3.14.1: Bill reminders and payment requests (\"your bill is overdue\") are no longer counted as spending on a child's phone. Clearer result pages: the payment protection line no longer squeezes into an empty box, and a link that can't be followed says why in plain words.",
-    "notes_ar": "شاهد 3.14.1: لم تعد تذكيرات الفواتير وطلبات الدفع (\"فاتورتك متأخرة\") تحسب كإنفاق على هاتف الطفل. صفحات نتائج أوضح: لم يعد سطر حماية الدفع ينضغط في مربع فارغ، والرابط الذي يتعذر تتبعه يوضح السبب بكلمات بسيطة.",
-    "notes_ur": "شاہد 3.14.1: بل کی یاد دہانیاں اور ادائیگی کی درخواستیں (\"آپ کا بل واجب الادا ہے\") اب بچے کے فون پر خرچ میں شمار نہیں ہوتیں۔ واضح نتیجہ صفحات: ادائیگی تحفظ کی لائن اب خالی خانے میں نہیں سکڑتی، اور جو لنک آخر تک نہ دیکھا جا سکے وہ سادہ الفاظ میں وجہ بتاتا ہے۔"
+    "sha256": "bc7593420599f6f2588369ad5e48f50533e0c46badf2de97751f0e2bad6a98c6",
+    "notes_en": "SHAHID 3.14.2: Child spending counts a payment only when the message confirms money left: the bank or card, an app store, or a shop or company confirming a completed payment. Adverts, offers and bill reminders never count, and a shop advert counted by mistake is removed once.",
+    "notes_ar": "شاهد 3.14.2: يحسب إنفاق الطفل الدفعة فقط عندما تؤكد الرسالة خروج المال: من البنك أو البطاقة أو متجر التطبيقات، أو من متجر أو شركة تؤكد اكتمال الدفع. لا تحسب الإعلانات والعروض وتذكيرات الفواتير أبدا، ويزال مرة واحدة أي إعلان حسب بالخطأ.",
+    "notes_ur": "شاہد 3.14.2: بچے کے خرچ میں ادائیگی صرف تب شمار ہوتی ہے جب پیغام تصدیق کرے کہ رقم نکلی: بینک یا کارڈ، ایپ اسٹور، یا کوئی دکان یا کمپنی جو مکمل ادائیگی کی تصدیق کرے۔ اشتہارات، آفرز اور بل کی یاد دہانیاں کبھی شمار نہیں ہوتیں، اور غلطی سے شمار ہوا اشتہار ایک بار ہٹا دیا جاتا ہے۔"
   },
   "contacts": [
     {
