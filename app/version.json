@@ -1,7 +1,7 @@
 {
-  "versionCode": 86,
-  "versionName": "3.14.1",
-  "notes_en": "SHAHID 3.14.1: Bill reminders and payment requests (\"your bill is overdue\") are no longer counted as spending on a child's phone. Clearer result pages: the payment protection line no longer squeezes into an empty box, and a link that can't be followed says why in plain words.",
-  "notes_ar": "شاهد 3.14.1: لم تعد تذكيرات الفواتير وطلبات الدفع (\"فاتورتك متأخرة\") تحسب كإنفاق على هاتف الطفل. صفحات نتائج أوضح: لم يعد سطر حماية الدفع ينضغط في مربع فارغ، والرابط الذي يتعذر تتبعه يوضح السبب بكلمات بسيطة.",
-  "notes_ur": "شاہد 3.14.1: بل کی یاد دہانیاں اور ادائیگی کی درخواستیں (\"آپ کا بل واجب الادا ہے\") اب بچے کے فون پر خرچ میں شمار نہیں ہوتیں۔ واضح نتیجہ صفحات: ادائیگی تحفظ کی لائن اب خالی خانے میں نہیں سکڑتی، اور جو لنک آخر تک نہ دیکھا جا سکے وہ سادہ الفاظ میں وجہ بتاتا ہے۔"
+  "versionCode": 87,
+  "versionName": "3.14.2",
+  "notes_en": "SHAHID 3.14.2: Child spending counts a payment only when the message confirms money left: the bank or card, an app store, or a shop or company confirming a completed payment. Adverts, offers and bill reminders never count, and a shop advert counted by mistake is removed once.",
+  "notes_ar": "شاهد 3.14.2: يحسب إنفاق الطفل الدفعة فقط عندما تؤكد الرسالة خروج المال: من البنك أو البطاقة أو متجر التطبيقات، أو من متجر أو شركة تؤكد اكتمال الدفع. لا تحسب الإعلانات والعروض وتذكيرات الفواتير أبدا، ويزال مرة واحدة أي إعلان حسب بالخطأ.",
+  "notes_ur": "شاہد 3.14.2: بچے کے خرچ میں ادائیگی صرف تب شمار ہوتی ہے جب پیغام تصدیق کرے کہ رقم نکلی: بینک یا کارڈ، ایپ اسٹور، یا کوئی دکان یا کمپنی جو مکمل ادائیگی کی تصدیق کرے۔ اشتہارات، آفرز اور بل کی یاد دہانیاں کبھی شمار نہیں ہوتیں، اور غلطی سے شمار ہوا اشتہار ایک بار ہٹا دیا جاتا ہے۔"
 }
