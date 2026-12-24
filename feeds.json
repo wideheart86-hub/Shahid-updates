@@ -1,154 +1,14 @@
 [
 {
-"domain": "andrewebsite.it",
+"domain": "u.to",
 "source": "OpenPhish"
 },
 {
-"domain": "plat-forme.com",
+"domain": "hl.cn",
 "source": "OpenPhish"
 },
 {
-"domain": "coinbex.app",
-"source": "OpenPhish"
-},
-{
-"domain": "www-uspstracking.com",
-"source": "OpenPhish"
-},
-{
-"domain": "zda.com",
-"source": "OpenPhish"
-},
-{
-"domain": "waplusapks.net",
-"source": "OpenPhish"
-},
-{
-"domain": "delacion.com",
-"source": "OpenPhish"
-},
-{
-"domain": "loginservice.cloud",
-"source": "OpenPhish"
-},
-{
-"domain": "roblox.com.et",
-"source": "OpenPhish"
-},
-{
-"domain": "auth.re",
-"source": "OpenPhish"
-},
-{
-"domain": "checkthatout.com",
-"source": "OpenPhish"
-},
-{
-"domain": "steamcommnnunity.com",
-"source": "OpenPhish"
-},
-{
-"domain": "mentallevel.es",
-"source": "OpenPhish"
-},
-{
-"domain": "roblox.ly",
-"source": "OpenPhish"
-},
-{
-"domain": "att-mobility.com",
-"source": "OpenPhish"
-},
-{
-"domain": "xpjtep.top",
-"source": "OpenPhish"
-},
-{
-"domain": "ssmbox3.cc",
-"source": "OpenPhish"
-},
-{
-"domain": "goo.su",
-"source": "OpenPhish"
-},
-{
-"domain": "builtwithrocket.new",
-"source": "OpenPhish"
-},
-{
-"domain": "citilognqqk.vip",
-"source": "OpenPhish"
-},
-{
-"domain": "wasmer.app",
-"source": "OpenPhish"
-},
-{
-"domain": "itdeskio.com",
-"source": "OpenPhish"
-},
-{
-"domain": "supportsite.help",
-"source": "OpenPhish"
-},
-{
-"domain": "africanarealestate.com",
-"source": "OpenPhish"
-},
-{
-"domain": "securetechnologies.ae",
-"source": "OpenPhish"
-},
-{
-"domain": "uayc.my",
-"source": "OpenPhish"
-},
-{
-"domain": "chase-verify.sbs",
-"source": "OpenPhish"
-},
-{
-"domain": "retw22.com",
-"source": "OpenPhish"
-},
-{
-"domain": "roblox.com.gr",
-"source": "OpenPhish"
-},
-{
-"domain": "g5.lu",
-"source": "OpenPhish"
-},
-{
-"domain": "bolt.host",
-"source": "OpenPhish"
-},
-{
-"domain": "roblox.com.pt",
-"source": "OpenPhish"
-},
-{
-"domain": "roblox.com.ss",
-"source": "OpenPhish"
-},
-{
-"domain": "roblox.ss",
-"source": "OpenPhish"
-},
-{
-"domain": "fly-page-cvc8763.com",
-"source": "OpenPhish"
-},
-{
-"domain": "bet9815.com",
-"source": "OpenPhish"
-},
-{
-"domain": "ayasinintllc.com",
-"source": "OpenPhish"
-},
-{
-"domain": "craftum.io",
+"domain": "roblox.mw",
 "source": "OpenPhish"
 },
 {
@@ -156,131 +16,15 @@
 "source": "OpenPhish"
 },
 {
-"domain": "auth-provider.com",
+"domain": "frb.io",
 "source": "OpenPhish"
 },
 {
-"domain": "ffbsj.cc",
+"domain": "e.vg",
 "source": "OpenPhish"
 },
 {
-"domain": "axitoxc65.top",
-"source": "OpenPhish"
-},
-{
-"domain": "officeyour.com",
-"source": "OpenPhish"
-},
-{
-"domain": "cqiycl.cc",
-"source": "OpenPhish"
-},
-{
-"domain": "eventzones.de",
-"source": "OpenPhish"
-},
-{
-"domain": "veiews-bookings.com",
-"source": "OpenPhish"
-},
-{
-"domain": "scan.page",
-"source": "OpenPhish"
-},
-{
-"domain": "documentviewonline.com",
-"source": "OpenPhish"
-},
-{
-"domain": "renewpremium.shop",
-"source": "OpenPhish"
-},
-{
-"domain": "my.id",
-"source": "OpenPhish"
-},
-{
-"domain": "uhfsolutions.com.pk",
-"source": "OpenPhish"
-},
-{
-"domain": "thevillagespantry.us",
-"source": "OpenPhish"
-},
-{
-"domain": "bloxlink.ss",
-"source": "OpenPhish"
-},
-{
-"domain": "sharemyhtml.com",
-"source": "OpenPhish"
-},
-{
-"domain": "silveroakhealth.com",
-"source": "OpenPhish"
-},
-{
-"domain": "servicioatt.com",
-"source": "OpenPhish"
-},
-{
-"domain": "weeblysite.com",
-"source": "OpenPhish"
-},
-{
-"domain": "zvbgt66.org",
-"source": "OpenPhish"
-},
-{
-"domain": "callofgem.com",
-"source": "OpenPhish"
-},
-{
-"domain": "renovacioncatalogoweb.com",
-"source": "OpenPhish"
-},
-{
-"domain": "jvchallmark.com",
-"source": "OpenPhish"
-},
-{
-"domain": "cpanel.site",
-"source": "OpenPhish"
-},
-{
-"domain": "biz.id",
-"source": "OpenPhish"
-},
-{
-"domain": "provides-paymen.click",
-"source": "OpenPhish"
-},
-{
-"domain": "ksvvz.cc",
-"source": "OpenPhish"
-},
-{
-"domain": "wpdns.site",
-"source": "OpenPhish"
-},
-{
-"domain": "julieecksteinlaw.com",
-"source": "OpenPhish"
-},
-{
-"domain": "arubaitaliaspid.it",
-"source": "OpenPhish"
-},
-{
-"domain": "cloud-supportt.com",
-"source": "OpenPhish"
-},
-{
-"domain": "business-partner-center.com",
-"source": "OpenPhish"
-},
-{
-"domain": "rovialsa.com.ar",
+"domain": "roblox.com.ss",
 "source": "OpenPhish"
 },
 {
@@ -288,7 +32,75 @@
 "source": "OpenPhish"
 },
 {
-"domain": "utilityenergysysterns.com",
+"domain": "buzia.app",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.ly",
+"source": "OpenPhish"
+},
+{
+"domain": "cpanel.site",
+"source": "OpenPhish"
+},
+{
+"domain": "kolbase.click",
+"source": "OpenPhish"
+},
+{
+"domain": "bolt.host",
+"source": "OpenPhish"
+},
+{
+"domain": "wasmer.app",
+"source": "OpenPhish"
+},
+{
+"domain": "att-bonus.com.mx",
+"source": "OpenPhish"
+},
+{
+"domain": "business-partner-center.com",
+"source": "OpenPhish"
+},
+{
+"domain": "g5.lu",
+"source": "OpenPhish"
+},
+{
+"domain": "sysdesk.org",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.com.kz",
+"source": "OpenPhish"
+},
+{
+"domain": "nooma.org.uk",
+"source": "OpenPhish"
+},
+{
+"domain": "mangiaparole.it",
+"source": "OpenPhish"
+},
+{
+"domain": "teaqwo.homes",
+"source": "OpenPhish"
+},
+{
+"domain": "mface-book.com.vn",
+"source": "OpenPhish"
+},
+{
+"domain": "911241.cc",
+"source": "OpenPhish"
+},
+{
+"domain": "powr.io",
+"source": "OpenPhish"
+},
+{
+"domain": "deploybase.dev",
 "source": "OpenPhish"
 },
 {
@@ -296,7 +108,123 @@
 "source": "OpenPhish"
 },
 {
-"domain": "instareel.fr",
+"domain": "framer.wiki",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.com.et",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.com.gr",
+"source": "OpenPhish"
+},
+{
+"domain": "google-map.info",
+"source": "OpenPhish"
+},
+{
+"domain": "mywire.org",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.et",
+"source": "OpenPhish"
+},
+{
+"domain": "track-icloud.info",
+"source": "OpenPhish"
+},
+{
+"domain": "eventzones.de",
+"source": "OpenPhish"
+},
+{
+"domain": "supertest.icu",
+"source": "OpenPhish"
+},
+{
+"domain": "vulnerability-ledger.com",
+"source": "OpenPhish"
+},
+{
+"domain": "feitopravoce.online",
+"source": "OpenPhish"
+},
+{
+"domain": "auths-gateway.net",
+"source": "OpenPhish"
+},
+{
+"domain": "digitalmaillane.com",
+"source": "OpenPhish"
+},
+{
+"domain": "zerodev.tools",
+"source": "OpenPhish"
+},
+{
+"domain": "altibose.sbs",
+"source": "OpenPhish"
+},
+{
+"domain": "hanafos.store",
+"source": "OpenPhish"
+},
+{
+"domain": "craftum.io",
+"source": "OpenPhish"
+},
+{
+"domain": "accesdesjardins-identification.info",
+"source": "OpenPhish"
+},
+{
+"domain": "872313-crypto.com",
+"source": "OpenPhish"
+},
+{
+"domain": "tr.ee",
+"source": "OpenPhish"
+},
+{
+"domain": "ktrxmg.com",
+"source": "OpenPhish"
+},
+{
+"domain": "spoo.me",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.com.in",
+"source": "OpenPhish"
+},
+{
+"domain": "typedream.app",
+"source": "OpenPhish"
+},
+{
+"domain": "my.id",
+"source": "OpenPhish"
+},
+{
+"domain": "roblox.com.pt",
+"source": "OpenPhish"
+},
+{
+"domain": "whateep.sbs",
+"source": "OpenPhish"
+},
+{
+"domain": "pcksirlse.top",
+"source": "OpenPhish"
+},
+{
+"domain": "my-wame.homes",
+"source": "OpenPhish"
+},
+{
+"domain": "sflclinic.org",
 "source": "OpenPhish"
 }
 ]

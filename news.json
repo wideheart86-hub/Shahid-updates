@@ -1,12 +1,21 @@
 [
   {
+    "title": "Dubai resident targeted by deepfake voice scam after friend's WhatsApp hacked",
+    "url": "https://www.thenationalnews.com/news/uae/2026/12/24/dubai-resident-targeted-by-deepfake-voice-scam-after-friends-whatsapp-hacked/",
+    "image": "https://www.thenationalnews.com/resizer/v2/WEFJBRESWBDYFFQ5FMR6275VTE.jpg?auth=e694d9ea7c1b271a94aad92b585b1191a3c14e8ba3197e9bf1668f94fd7eca19&smart=true&width=1200&height=630",
+    "lang": "en",
+    "summary": "Maher Yamout, lead security researcher at Kaspersky, advised users who suspect their WhatsApp accounts have been hacked to immediately log back in using their phone number and the six-digit ...",
+    "source": "thenationalnews.com",
+    "ts": 1798041600
+  },
+  {
     "title": "UAE shoppers warned about festive scams targeting late rush to buy Christmas gifts",
     "url": "https://www.thenationalnews.com/news/uae/2026/12/23/uae-shoppers-warned-about-festive-scams-targeting-late-rush-to-buy-christmas-gifts/",
     "image": "https://www.thenationalnews.com/resizer/v2/HDKIUV6UNVHENFIZNRW267XWSE.jpg?auth=55df6c363fe348af5cc4e3d78b32494cf752ac3fa2428bac645e7927a7ccacf2&smart=true&width=1200&height=630",
     "lang": "en",
     "summary": "A request to pay Dh5 to have a Christmas present redelivered could lead to criminals gaining access to your bank details, cyber security experts have warned. The last-minute rush to buy gifts and have ...",
     "source": "thenationalnews.com",
-    "ts": 1797955260
+    "ts": 1797962400
   },
   {
     "title": "Six suspected gang members arrested in Dubai over bank card fraud",
@@ -34,14 +43,5 @@
     "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ...",
     "source": "albayan.ae",
     "ts": 1797073620
-  },
-  {
-    "title": "Abu Dhabi Police recover €19.7 million in international fraud case, freeze funds within three hours",
-    "url": "https://www.wam.ae/en/article/c3pqouw-abu-dhabi-police-recover-%E2%82%AC197-million",
-    "image": "https://www.wam.ae/assets/images/logo/logo.png",
-    "lang": "en",
-    "summary": "Abu Dhabi Police, in cooperation with the relevant authorities and partners, have recovered €19.7 million (approximately AED78.9 million) fraudulently obtained from a company in Paris, France, in an ...",
-    "source": "wam.ae",
-    "ts": 1797071100
   }
 ]
