@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "3.15.1",
-  "notes_en": "SHAHID 3.15.1: The Check for updates button answers right away and shows the result on the screen. What's new lists the new features again, and a short guide shows how to use each 3.15 feature. Arabic and Urdu titles no longer touch the logo.",
-  "notes_ar": "شاهد 3.15.1: زر البحث عن تحديثات يستجيب فورا ويعرض النتيجة على الشاشة. شاشة ما الجديد تعرض الميزات الجديدة من جديد، ودليل قصير يشرح طريقة استخدام كل ميزة في 3.15. العناوين بالعربية والأردية لم تعد تلامس الشعار.",
-  "notes_ur": "شاہد 3.15.1: اپ ڈیٹس دیکھنے کا بٹن فورا جواب دیتا ہے اور نتیجہ اسکرین پر دکھاتا ہے۔ نیا کیا ہے اسکرین نئی خصوصیات دوبارہ دکھاتی ہے، اور ایک مختصر گائیڈ 3.15 کی ہر خصوصیت کا استعمال بتاتی ہے۔ عربی اور اردو عنوانات اب لوگو سے نہیں ملتے۔"
+  "versionCode": 90,
+  "versionName": "3.16.0",
+  "notes_en": "SHAHID 3.16.0: \"Check with the person first\" when a relative asks for money or a message asks for a payment to an account, without the red warning unless there is a scam sign. Fewer wrong warnings on bank messages, safety notices and forwarded warnings. More scams caught, in Arabic and Urdu too. Arabic and Urdu screens read right to left, and warnings use the language you chose in SHAHID.",
+  "notes_ar": "شاهد 3.16.0: \"تحقق من الشخص أولا\" عندما يطلب قريب مالا أو تطلب رسالة دفعة إلى حساب، بدون التحذير الأحمر إلا إذا ظهرت علامة احتيال. تحذيرات خاطئة أقل على رسائل البنك وتنبيهات الأمان والتحذيرات المعاد إرسالها. كشف المزيد من الاحتيال، بالعربية والأردية أيضا. الشاشات العربية والأردية تقرأ من اليمين إلى اليسار، والتحذيرات تظهر باللغة التي اخترتها في شاهد.",
+  "notes_ur": "شاہد 3.16.0: جب کوئی رشتہ دار پیسے مانگے یا کوئی پیغام کسی اکاؤنٹ میں ادائیگی کو کہے تو \"پہلے اس شخص سے تصدیق کریں\"، سرخ وارننگ کے بغیر، جب تک فراڈ کی کوئی علامت نہ ہو۔ بینک پیغامات، حفاظتی نوٹس اور آگے بھیجے گئے انتباہ پر کم غلط وارننگز۔ مزید فراڈ پکڑے جاتے ہیں، عربی اور اردو میں بھی۔ عربی اور اردو اسکرینیں دائیں سے بائیں پڑھی جاتی ہیں، اور وارننگز اسی زبان میں آتی ہیں جو آپ نے شاہد میں چنی ہے۔"
 }
