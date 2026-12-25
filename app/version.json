@@ -1,7 +1,7 @@
 {
-  "versionCode": 88,
-  "versionName": "3.15.0",
-  "notes_en": "SHAHID 3.15.0: Known scam messages are recognised even when reworded. A green tick shows a bank's or authority's own number. Account numbers (IBANs) in messages are checked. Reporting copies the evidence in one tap. Learn has a security checklist and the newest tricks.",
-  "notes_ar": "شاهد 3.15.0: يتعرف شاهد على رسائل الاحتيال المعروفة حتى لو تغيرت كلماتها. علامة خضراء تظهر على رقم البنك أو الجهة الرسمية. يتم فحص أرقام الحسابات (الآيبان) في الرسائل. البلاغ ينسخ الأدلة بلمسة واحدة. في قسم تعلم: قائمة أمان وأحدث الحيل.",
-  "notes_ur": "شاہد 3.15.0: جانے پہچانے فراڈ پیغامات الفاظ بدلنے پر بھی پہچانے جاتے ہیں۔ بینک یا سرکاری ادارے کے اپنے نمبر پر سبز نشان۔ پیغامات میں اکاؤنٹ نمبر (آئی بین) چیک ہوتے ہیں۔ رپورٹ ایک ٹیپ میں ثبوت کاپی کرتی ہے۔ سیکھیں میں سیکیورٹی چیک لسٹ اور تازہ ترین چالیں۔"
+  "versionCode": 89,
+  "versionName": "3.15.1",
+  "notes_en": "SHAHID 3.15.1: The Check for updates button answers right away and shows the result on the screen. What's new lists the new features again, and a short guide shows how to use each 3.15 feature. Arabic and Urdu titles no longer touch the logo.",
+  "notes_ar": "شاهد 3.15.1: زر البحث عن تحديثات يستجيب فورا ويعرض النتيجة على الشاشة. شاشة ما الجديد تعرض الميزات الجديدة من جديد، ودليل قصير يشرح طريقة استخدام كل ميزة في 3.15. العناوين بالعربية والأردية لم تعد تلامس الشعار.",
+  "notes_ur": "شاہد 3.15.1: اپ ڈیٹس دیکھنے کا بٹن فورا جواب دیتا ہے اور نتیجہ اسکرین پر دکھاتا ہے۔ نیا کیا ہے اسکرین نئی خصوصیات دوبارہ دکھاتی ہے، اور ایک مختصر گائیڈ 3.15 کی ہر خصوصیت کا استعمال بتاتی ہے۔ عربی اور اردو عنوانات اب لوگو سے نہیں ملتے۔"
 }
