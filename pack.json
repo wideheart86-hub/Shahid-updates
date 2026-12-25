@@ -1,6 +1,6 @@
 {
-  "version": 99,
-  "updated": "2026-12-24",
+  "version": 100,
+  "updated": "2026-12-25",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -12,11 +12,179 @@
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
     },
     {
-      "domain": "u.gy",
+      "domain": "syshub.com.au",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "signin.broker",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "xin365nn.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.et",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ip-148-113-213.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "team-ys.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "auth-gstage-identify.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mr2dr.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "wa-verinest.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "borderclick.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "zapier.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "voluntariosesperanza.org",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rbcode.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "pancake.xyz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "craftum.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.mw",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hr-rewards.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kbjoinery.com.au",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ly",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "yuuk.my",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "oresgamescorner.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "pugliavilla.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "auths-gateway.net",
       "source": "OpenPhish"
     },
     {
       "domain": "roblox.com.et",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "altimiembro.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "buzia.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "23509035.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "brimo.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "alternativadirecta.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "urlto.me",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "whcore.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "restore-ledgerlive-web.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "compuweb.cl",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "falabellamex.com.mx",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "weeblysite.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "digitalmaillane.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "loveslife.biz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "staemccmnunlty.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "wasmer.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "pinme.dev",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "radioscristiana.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "u.gy",
       "source": "OpenPhish"
     },
     {
@@ -33,10 +201,6 @@
     },
     {
       "domain": "1xlite-25924.pro",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ss",
       "source": "OpenPhish"
     },
     {
@@ -81,10 +245,6 @@
     },
     {
       "domain": "business-partner-center.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "pancake.xyz",
       "source": "OpenPhish"
     },
     {
@@ -153,118 +313,6 @@
     },
     {
       "domain": "roblox.com.sy",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "fund4.biz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "faccebook.com.vn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "primehubcenter.sbs",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "teaqwo.homes",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.pt",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "shm.to",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "u.to",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hl.cn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.mw",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "frb.io",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "e.vg",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.ss",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "buzia.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ly",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kolbase.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wasmer.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "att-bonus.com.mx",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "sysdesk.org",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.kz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "nooma.org.uk",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mangiaparole.it",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mface-book.com.vn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "911241.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "powr.io",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "deploybase.dev",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "novem-asset.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "framer.wiki",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.gr",
       "source": "OpenPhish"
     }
   ],
@@ -396,22 +444,13 @@
   ],
   "news": [
     {
-      "title": "Dubai resident targeted by deepfake voice scam after friend's WhatsApp hacked",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/24/dubai-resident-targeted-by-deepfake-voice-scam-after-friends-whatsapp-hacked/",
-      "image": "https://www.thenationalnews.com/resizer/v2/WEFJBRESWBDYFFQ5FMR6275VTE.jpg?auth=e694d9ea7c1b271a94aad92b585b1191a3c14e8ba3197e9bf1668f94fd7eca19&smart=true&width=1200&height=630",
+      "title": "UAE Friday sermon warns charity donations could reach extremists and drug traffickers",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/25/uae-friday-sermon-warns-charity-donations-could-reach-extremists-and-drug-traffickers/",
+      "image": "https://www.thenationalnews.com/resizer/v2/FQEZVAUPDFER3CQNEAZFC7KJ3Y.jpg?auth=02c32c3e2425126548c26e66c7f3e5ef0e50174e76f87fb827b307c9a8c9b43a&smart=true&width=1200&height=630",
       "source": "thenationalnews.com",
-      "ts": 1798041600,
+      "ts": 1798128000,
       "lang": "en",
-      "summary": "Maher Yamout, lead security researcher at Kaspersky, advised users who suspect their WhatsApp accounts have been hacked to immediately log back in using their phone number and the six-digit ..."
-    },
-    {
-      "title": "UAE shoppers warned about festive scams targeting late rush to buy Christmas gifts",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/23/uae-shoppers-warned-about-festive-scams-targeting-late-rush-to-buy-christmas-gifts/",
-      "image": "https://www.thenationalnews.com/resizer/v2/HDKIUV6UNVHENFIZNRW267XWSE.jpg?auth=55df6c363fe348af5cc4e3d78b32494cf752ac3fa2428bac645e7927a7ccacf2&smart=true&width=1200&height=630",
-      "source": "thenationalnews.com",
-      "ts": 1797962400,
-      "lang": "en",
-      "summary": "A request to pay Dh5 to have a Christmas present redelivered could lead to criminals gaining access to your bank details, cyber security experts have warned. The last-minute rush to buy gifts and have ..."
+      "summary": "Mosques across the UAE on Friday are to deliver sermons warning that money donated through fraudulent charity appeals could end up financing extremist groups and drug traffickers."
     },
     {
       "title": "Six suspected gang members arrested in Dubai over bank card fraud",
@@ -439,6 +478,15 @@
       "ts": 1797073620,
       "lang": "ar",
       "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ..."
+    },
+    {
+      "title": "Abu Dhabi Police recover €19.7 million in international fraud case, freeze funds within three hours",
+      "url": "https://www.wam.ae/en/article/c3pqouw-abu-dhabi-police-recover-%E2%82%AC197-million",
+      "image": "https://www.wam.ae/assets/images/logo/logo.png",
+      "source": "wam.ae",
+      "ts": 1797071100,
+      "lang": "en",
+      "summary": "Abu Dhabi Police, in cooperation with the relevant authorities and partners, have recovered €19.7 million (approximately AED78.9 million) fraudulently obtained from a company in Paris, France, in an ..."
     }
   ],
   "bad_apps": [],
