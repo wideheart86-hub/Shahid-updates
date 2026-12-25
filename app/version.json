@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "3.14.2",
-  "notes_en": "SHAHID 3.14.2: Child spending counts a payment only when the message confirms money left: the bank or card, an app store, or a shop or company confirming a completed payment. Adverts, offers and bill reminders never count, and a shop advert counted by mistake is removed once.",
-  "notes_ar": "شاهد 3.14.2: يحسب إنفاق الطفل الدفعة فقط عندما تؤكد الرسالة خروج المال: من البنك أو البطاقة أو متجر التطبيقات، أو من متجر أو شركة تؤكد اكتمال الدفع. لا تحسب الإعلانات والعروض وتذكيرات الفواتير أبدا، ويزال مرة واحدة أي إعلان حسب بالخطأ.",
-  "notes_ur": "شاہد 3.14.2: بچے کے خرچ میں ادائیگی صرف تب شمار ہوتی ہے جب پیغام تصدیق کرے کہ رقم نکلی: بینک یا کارڈ، ایپ اسٹور، یا کوئی دکان یا کمپنی جو مکمل ادائیگی کی تصدیق کرے۔ اشتہارات، آفرز اور بل کی یاد دہانیاں کبھی شمار نہیں ہوتیں، اور غلطی سے شمار ہوا اشتہار ایک بار ہٹا دیا جاتا ہے۔"
+  "versionCode": 88,
+  "versionName": "3.15.0",
+  "notes_en": "SHAHID 3.15.0: Known scam messages are recognised even when reworded. A green tick shows a bank's or authority's own number. Account numbers (IBANs) in messages are checked. Reporting copies the evidence in one tap. Learn has a security checklist and the newest tricks.",
+  "notes_ar": "شاهد 3.15.0: يتعرف شاهد على رسائل الاحتيال المعروفة حتى لو تغيرت كلماتها. علامة خضراء تظهر على رقم البنك أو الجهة الرسمية. يتم فحص أرقام الحسابات (الآيبان) في الرسائل. البلاغ ينسخ الأدلة بلمسة واحدة. في قسم تعلم: قائمة أمان وأحدث الحيل.",
+  "notes_ur": "شاہد 3.15.0: جانے پہچانے فراڈ پیغامات الفاظ بدلنے پر بھی پہچانے جاتے ہیں۔ بینک یا سرکاری ادارے کے اپنے نمبر پر سبز نشان۔ پیغامات میں اکاؤنٹ نمبر (آئی بین) چیک ہوتے ہیں۔ رپورٹ ایک ٹیپ میں ثبوت کاپی کرتی ہے۔ سیکھیں میں سیکیورٹی چیک لسٹ اور تازہ ترین چالیں۔"
 }
