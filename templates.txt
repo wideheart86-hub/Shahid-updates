@@ -1,0 +1,5 @@
+# SHAHID near-match scam templates (3.15.0+). One per line, TAB separated:
+# kind<TAB>language<TAB>core wording
+# kind: DELIVERY FINES BILLS BANK CODES FAMILY JOBS PRIZES INVEST OTHER   language: en ar ur
+# "a|b" accepts either word. Leave out links, numbers and amounts. At least 5 content words.
+# Each new template is reviewed before it is added: it must not match everyday or warning messages.

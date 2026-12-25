@@ -43,6 +43,23 @@ def main():
     for i, v, s in phrases:
         if len(v) < 4: errors.append(f"phrases.txt:{i}: phrase too short"); continue
         phrase_list.append({"text": v, "source": s})
+    # 3.15.0: near-match scam templates, one per line:  kind<TAB>lang<TAB>core wording   (a|b = either word)
+    # Apps before 3.15.0 ignore this key. The app refuses templates with fewer than 5 content words.
+    templates = []
+    tpath = os.path.join(ROOT, "templates.txt")
+    if os.path.exists(tpath):
+        kinds = {"DELIVERY", "FINES", "BILLS", "BANK", "CODES", "FAMILY", "JOBS", "PRIZES", "INVEST", "OTHER"}
+        for i, raw in enumerate(open(tpath, encoding="utf-8"), 1):
+            line = raw.rstrip("\n")
+            if not line.strip() or line.startswith("#"): continue
+            p = line.split("\t")
+            if len(p) != 3: errors.append(f"templates.txt:{i}: needs kind, language and wording separated by tabs"); continue
+            kind, lang, text = p[0].strip().upper(), p[1].strip(), p[2].strip()
+            if kind not in kinds: errors.append(f"templates.txt:{i}: unknown kind {kind}"); continue
+            if lang not in ("en", "ar", "ur"): errors.append(f"templates.txt:{i}: language must be en, ar or ur"); continue
+            if len(text.split()) < 5 or len(text) > 300: errors.append(f"templates.txt:{i}: wording needs 5 to 300 characters of words"); continue
+            if re.search(r"https?://|www\.|\d", text): errors.append(f"templates.txt:{i}: leave links and numbers out (they are ignored when matching)"); continue
+            templates.append({"id": f"t{i}", "kind": kind, "lang": lang, "text": text})
     VAULT_IDS = {"fines", "delivery", "bank", "gov", "job", "invest", "family", "prize", "rent", "games", "drugs",
                  "links", "otp", "spoof", "remote", "qr", "social", "voiceclone", "complaint", "visa", "taskjob"}
     top_rows, e = read("top.txt"); errors += e
@@ -150,7 +167,7 @@ def main():
 
     pack_path = os.path.join(ROOT, "pack.json")
     old = json.load(open(pack_path, encoding="utf-8")) if os.path.exists(pack_path) else {"version": 0}
-    body = {"blocked_domains": blocked_domains, "phrases": phrase_list, "blocked_numbers": blocked_numbers, "top": top, "news": news, "bad_apps": bad_apps, "bank_apps": bank_apps, "licensed": licensed, "firm_warnings": firm_warnings, "firm_impersonated": firm_impersonated, "vault": vault, "app": app, "contacts": contacts, "sites": site_list}
+    body = {"blocked_domains": blocked_domains, "phrases": phrase_list, "blocked_numbers": blocked_numbers, "top": top, "news": news, "bad_apps": bad_apps, "bank_apps": bank_apps, "licensed": licensed, "firm_warnings": firm_warnings, "firm_impersonated": firm_impersonated, "vault": vault, "app": app, "contacts": contacts, "sites": site_list, "templates": templates}
     same = all(old.get(k) == v for k, v in body.items())
     if same and os.path.exists(pack_path + ".sig"):
         print("No changes; version stays", old.get("version")); return
@@ -166,7 +183,7 @@ def main():
     sig = key.sign(data, ec.ECDSA(hashes.SHA256()))
     open(pack_path, "wb").write(data)
     open(pack_path + ".sig", "w").write(base64.b64encode(sig).decode() + "\n")
-    print(f"Published version {pack['version']}: {len(blocked_numbers)} numbers, {len(blocked_domains)} websites, {len(phrase_list)} phrases, {len(top)} top scams, {len(news)} news, {len(bad_apps)} harmful apps, {len(vault)} vault items, app {app and app['versionName']}, scam-site list {site_list and site_list['count']}")
+    print(f"Published version {pack['version']}: {len(blocked_numbers)} numbers, {len(blocked_domains)} websites, {len(phrase_list)} phrases, {len(templates)} templates, {len(top)} top scams, {len(news)} news, {len(bad_apps)} harmful apps, {len(vault)} vault items, app {app and app['versionName']}, scam-site list {site_list and site_list['count']}")
 
 if __name__ == "__main__":
     main()
