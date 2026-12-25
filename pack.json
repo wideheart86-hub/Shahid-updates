@@ -1,5 +1,5 @@
 {
-  "version": 102,
+  "version": 103,
   "updated": "2026-12-25",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -516,15 +516,6 @@
   ],
   "news": [
     {
-      "title": "UAE Friday sermon warns charity donations could reach extremists and drug traffickers",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/25/uae-friday-sermon-warns-charity-donations-could-reach-extremists-and-drug-traffickers/",
-      "image": "https://www.thenationalnews.com/resizer/v2/FQEZVAUPDFER3CQNEAZFC7KJ3Y.jpg?auth=02c32c3e2425126548c26e66c7f3e5ef0e50174e76f87fb827b307c9a8c9b43a&smart=true&width=1200&height=630",
-      "source": "thenationalnews.com",
-      "ts": 1798128000,
-      "lang": "en",
-      "summary": "Mosques across the UAE on Friday are to deliver sermons warning that money donated through fraudulent charity appeals could end up financing extremist groups and drug traffickers."
-    },
-    {
       "title": "Six suspected gang members arrested in Dubai over bank card fraud",
       "url": "https://www.khaleejtimes.com/uae/crime/six-suspected-gang-members-arrested-in-dubai-over-bank-card-fraud",
       "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-01/7tz60km5/gavel.avif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,600,400",
@@ -559,6 +550,15 @@
       "ts": 1797071100,
       "lang": "en",
       "summary": "Abu Dhabi Police, in cooperation with the relevant authorities and partners, have recovered €19.7 million (approximately AED78.9 million) fraudulently obtained from a company in Paris, France, in an ..."
+    },
+    {
+      "title": "خلال 3 ساعات.. شرطة أبوظبي تسترد 78.9 مليون درهم في عملية احتيال دولية",
+      "url": "https://24.ae/article/973007/%D8%AE%D9%84%D8%A7%D9%84-3-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B3%D8%AA%D8%B1%D8%AF-789-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D8%B1%D9%87%D9%85-%D9%81%D9%8A-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
+      "image": "https://24.ae/images/2026/12/20261212162740698UL.jpg",
+      "source": "24.ae",
+      "ts": 1797064020,
+      "lang": "ar",
+      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد 19.7 مليون يورو (نحو 78.9 مليون درهم)، استولى عليها محتالون من إحدى الشركات في العاصمة الفرنسية باريس، بعدما ..."
     }
   ],
   "bad_apps": [],
@@ -5569,13 +5569,13 @@
     }
   ],
   "app": {
-    "versionCode": 89,
-    "versionName": "3.15.1",
+    "versionCode": 90,
+    "versionName": "3.16.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "69d54e27e214a7b48c0355ac2c09af0132c90f1396609e63b2bfefccfd6dedd5",
-    "notes_en": "SHAHID 3.15.1: The Check for updates button answers right away and shows the result on the screen. What's new lists the new features again, and a short guide shows how to use each 3.15 feature. Arabic and Urdu titles no longer touch the logo.",
-    "notes_ar": "شاهد 3.15.1: زر البحث عن تحديثات يستجيب فورا ويعرض النتيجة على الشاشة. شاشة ما الجديد تعرض الميزات الجديدة من جديد، ودليل قصير يشرح طريقة استخدام كل ميزة في 3.15. العناوين بالعربية والأردية لم تعد تلامس الشعار.",
-    "notes_ur": "شاہد 3.15.1: اپ ڈیٹس دیکھنے کا بٹن فورا جواب دیتا ہے اور نتیجہ اسکرین پر دکھاتا ہے۔ نیا کیا ہے اسکرین نئی خصوصیات دوبارہ دکھاتی ہے، اور ایک مختصر گائیڈ 3.15 کی ہر خصوصیت کا استعمال بتاتی ہے۔ عربی اور اردو عنوانات اب لوگو سے نہیں ملتے۔"
+    "sha256": "0c377eaba2d2f952f6b9625130705a568b24f7918d639bc522bb7296352bc749",
+    "notes_en": "SHAHID 3.16.0: \"Check with the person first\" when a relative asks for money or a message asks for a payment to an account, without the red warning unless there is a scam sign. Fewer wrong warnings on bank messages, safety notices and forwarded warnings. More scams caught, in Arabic and Urdu too. Arabic and Urdu screens read right to left, and warnings use the language you chose in SHAHID.",
+    "notes_ar": "شاهد 3.16.0: \"تحقق من الشخص أولا\" عندما يطلب قريب مالا أو تطلب رسالة دفعة إلى حساب، بدون التحذير الأحمر إلا إذا ظهرت علامة احتيال. تحذيرات خاطئة أقل على رسائل البنك وتنبيهات الأمان والتحذيرات المعاد إرسالها. كشف المزيد من الاحتيال، بالعربية والأردية أيضا. الشاشات العربية والأردية تقرأ من اليمين إلى اليسار، والتحذيرات تظهر باللغة التي اخترتها في شاهد.",
+    "notes_ur": "شاہد 3.16.0: جب کوئی رشتہ دار پیسے مانگے یا کوئی پیغام کسی اکاؤنٹ میں ادائیگی کو کہے تو \"پہلے اس شخص سے تصدیق کریں\"، سرخ وارننگ کے بغیر، جب تک فراڈ کی کوئی علامت نہ ہو۔ بینک پیغامات، حفاظتی نوٹس اور آگے بھیجے گئے انتباہ پر کم غلط وارننگز۔ مزید فراڈ پکڑے جاتے ہیں، عربی اور اردو میں بھی۔ عربی اور اردو اسکرینیں دائیں سے بائیں پڑھی جاتی ہیں، اور وارننگز اسی زبان میں آتی ہیں جو آپ نے شاہد میں چنی ہے۔"
   },
   "contacts": [
     {
