@@ -1,6 +1,6 @@
 {
-  "version": 103,
-  "updated": "2026-12-25",
+  "version": 104,
+  "updated": "2026-12-26",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -20,11 +20,279 @@
       "source": "OpenPhish: may target GCC users"
     },
     {
+      "domain": "cpanel.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "amplify.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ativapp.us",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hedoesnotcareaboutyou.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "verify-netflix.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "esl-org-msg-claim-verify.cfd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "systeme.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.pt",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "seventure.fr",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "africanarealestate.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ly",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "wpdns.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "support-portal.vu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.et",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "g5.lu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "dmpett-dgtall.ink",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "i-whsatsapp.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ggwp.skin",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventzones.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "davidwyldephotography.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "flbuildingcontractors.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "my.id",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "to.lk",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "xarqelzuvino.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "dc-locksmithservice.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bargainelctronics.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ziraabk.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "moreofalison.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.kz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "itfixhub.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "missingpackagefinder.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "opsupportmatrix.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "amorevip.vip",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "case-verify.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "073202.com",
+      "source": "OpenPhish"
+    },
+    {
       "domain": "inboxadmin.org",
       "source": "OpenPhish"
     },
     {
+      "domain": "secureinvestingonline.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bezpiecznyserwerpocztyelektronicznej.pl",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.in",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "biz.id",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.mw",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "antenorreis.com.br",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "littlepepe-claim-com.live",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "b35-62.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "socialnetworkingcentral.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "onlinefax.work",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "safar24.fr",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "zipzoomcasharoo.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "vh.net.pl",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "phishmeinfo.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "surveytime.com.sg",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "netaccess-management.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "linkedover.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "workplacesanitation.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "claim-alert-verify-esl-org.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "esl-org-txt-claim-verify.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "claim-alert-verify-esl.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "wawhats.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "trustwalletkart.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "e25365.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "huobi820.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roadstars.in",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mhnbfsdfgs.sbs",
+      "source": "OpenPhish"
+    },
+    {
       "domain": "app-alrts.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "supportforums.solutions",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "psgemilang.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "securefilestorage.net",
       "source": "OpenPhish"
     },
     {
@@ -44,19 +312,11 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "eventzones.de",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "craftum.io",
       "source": "OpenPhish"
     },
     {
       "domain": "soporte-lclouds.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.ss",
       "source": "OpenPhish"
     },
     {
@@ -120,15 +380,7 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.ss",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "estudioballester.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cpanel.site",
       "source": "OpenPhish"
     },
     {
@@ -172,10 +424,6 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.et",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "faecbook.vn",
       "source": "OpenPhish"
     },
@@ -192,10 +440,6 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.pt",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "acherontamovebo.com",
       "source": "OpenPhish"
     },
@@ -205,10 +449,6 @@
     },
     {
       "domain": "whstsapp.bond",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.kz",
       "source": "OpenPhish"
     },
     {
@@ -237,154 +477,6 @@
     },
     {
       "domain": "recipeideas99.space",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "teamiv.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "syshub.com.au",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "signin.broker",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "xin365nn.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ip-148-113-213.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "team-ys.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "auth-gstage-identify.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mr2dr.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wa-verinest.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "borderclick.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "zapier.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "voluntariosesperanza.org",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rbcode.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "pancake.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "hr-rewards.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kbjoinery.com.au",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.ly",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "yuuk.my",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "oresgamescorner.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "pugliavilla.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "auths-gateway.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "altimiembro.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "buzia.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "23509035.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "brimo.info",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "alternativadirecta.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "urlto.me",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whcore.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "restore-ledgerlive-web.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "compuweb.cl",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "falabellamex.com.mx",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "digitalmaillane.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "loveslife.biz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "staemccmnunlty.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "pinme.dev",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "radioscristiana.com",
       "source": "OpenPhish"
     }
   ],
@@ -516,6 +608,24 @@
   ],
   "news": [
     {
+      "title": "How Big Ticket team supports those who win millions, helps protect them from scams",
+      "url": "https://www.khaleejtimes.com/uae/big-ticket-abu-dhabi-team-supports-winners-millions",
+      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-02/wlyzwbv2/big-ticket.avif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=1,0,800,533",
+      "source": "khaleejtimes.com",
+      "ts": 1798206900,
+      "lang": "en",
+      "summary": "Martyn Baxter, lottery director at Big Ticket Abu Dhabi, said the organisers' relationship with winners does not end after the winning ticket is announced ..."
+    },
+    {
+      "title": "UAE Friday sermon warns charity donations could reach extremists and drug traffickers",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/25/uae-friday-sermon-warns-charity-donations-could-reach-extremists-and-drug-traffickers/",
+      "image": "https://www.thenationalnews.com/resizer/v2/FQEZVAUPDFER3CQNEAZFC7KJ3Y.jpg?auth=02c32c3e2425126548c26e66c7f3e5ef0e50174e76f87fb827b307c9a8c9b43a&smart=true&width=1200&height=630",
+      "source": "thenationalnews.com",
+      "ts": 1798128000,
+      "lang": "en",
+      "summary": "Mosques across the UAE on Friday are to deliver sermons warning that money donated through fraudulent charity appeals could end up financing extremist groups and drug traffickers."
+    },
+    {
       "title": "Six suspected gang members arrested in Dubai over bank card fraud",
       "url": "https://www.khaleejtimes.com/uae/crime/six-suspected-gang-members-arrested-in-dubai-over-bank-card-fraud",
       "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-01/7tz60km5/gavel.avif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,600,400",
@@ -541,24 +651,6 @@
       "ts": 1797073620,
       "lang": "ar",
       "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ..."
-    },
-    {
-      "title": "Abu Dhabi Police recover €19.7 million in international fraud case, freeze funds within three hours",
-      "url": "https://www.wam.ae/en/article/c3pqouw-abu-dhabi-police-recover-%E2%82%AC197-million",
-      "image": "https://www.wam.ae/assets/images/logo/logo.png",
-      "source": "wam.ae",
-      "ts": 1797071100,
-      "lang": "en",
-      "summary": "Abu Dhabi Police, in cooperation with the relevant authorities and partners, have recovered €19.7 million (approximately AED78.9 million) fraudulently obtained from a company in Paris, France, in an ..."
-    },
-    {
-      "title": "خلال 3 ساعات.. شرطة أبوظبي تسترد 78.9 مليون درهم في عملية احتيال دولية",
-      "url": "https://24.ae/article/973007/%D8%AE%D9%84%D8%A7%D9%84-3-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B3%D8%AA%D8%B1%D8%AF-789-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D8%B1%D9%87%D9%85-%D9%81%D9%8A-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
-      "image": "https://24.ae/images/2026/12/20261212162740698UL.jpg",
-      "source": "24.ae",
-      "ts": 1797064020,
-      "lang": "ar",
-      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد 19.7 مليون يورو (نحو 78.9 مليون درهم)، استولى عليها محتالون من إحدى الشركات في العاصمة الفرنسية باريس، بعدما ..."
     }
   ],
   "bad_apps": [],
