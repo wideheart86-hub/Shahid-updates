@@ -1,5 +1,5 @@
 {
-  "version": 104,
+  "version": 105,
   "updated": "2026-12-26",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -12,12 +12,252 @@
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
     },
     {
-      "domain": "track-wm.com",
+      "domain": "track-ef.com",
       "source": "OpenPhish: may target GCC users"
     },
     {
-      "domain": "track-ea.com",
+      "domain": "track-eo.com",
       "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-es.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-ep.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "rewardsttkbrl.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.pt",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ly",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "asasbafsddsfa.pro",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mfacebook.vn",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "atarimworker.dev",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "wasmer.app",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rialona.at",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "bloxlink.gr",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fidelity-points.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "myswiss.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "craftum.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "web.id",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tokemien-cdn21-hk63.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.kz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.in",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "abrilzasso.store",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "akariu.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "goo.su",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "robiox.com.gr",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "u.gy",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "eventzones.de",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "g5.lu",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "lannoams.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "edgeone.dev",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.et",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "accounts-google.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "biz-in-box.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "fjdfloor.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "conseiller-service-aide.online",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "teaqew.homes",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "linodeusercontent.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "metrosalt.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "spryt.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "md5dev.online",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "kbowei.cfd",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "psce.pw",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "flbuildingcontractors.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "gillywoo.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "my-staff.net",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "halfoffflooring.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "flygugz.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "enhancedispatch.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "hartneurospine.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "gothic-circus.co.uk",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "elite-disinfection.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "go-getters.co.uk",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "englishredneckerybbq.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "jjdksladjk213213asldjk.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "ceoerap.click",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "rbxawards.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "suporte-br.live",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.gr",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "vstn.lat",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.ag",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "future-web.it",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "86202024g.com",
+      "source": "OpenPhish"
     },
     {
       "domain": "cpanel.site",
@@ -29,10 +269,6 @@
     },
     {
       "domain": "ativapp.us",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.ss",
       "source": "OpenPhish"
     },
     {
@@ -52,10 +288,6 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.pt",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "roblox.ss",
       "source": "OpenPhish"
     },
@@ -68,23 +300,11 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.ly",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "wpdns.site",
       "source": "OpenPhish"
     },
     {
       "domain": "support-portal.vu",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.et",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "g5.lu",
       "source": "OpenPhish"
     },
     {
@@ -100,15 +320,7 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "eventzones.de",
-      "source": "OpenPhish"
-    },
-    {
       "domain": "davidwyldephotography.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "flbuildingcontractors.com",
       "source": "OpenPhish"
     },
     {
@@ -137,10 +349,6 @@
     },
     {
       "domain": "moreofalison.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.kz",
       "source": "OpenPhish"
     },
     {
@@ -177,10 +385,6 @@
     },
     {
       "domain": "bezpiecznyserwerpocztyelektronicznej.pl",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.in",
       "source": "OpenPhish"
     },
     {
@@ -293,190 +497,6 @@
     },
     {
       "domain": "securefilestorage.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "eventshouse.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "careerpostings.org",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "securefiledrives.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "luxbase.shop",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "craftum.io",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "soporte-lclouds.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wasmer.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "claim-alert-verify-esl.cfd",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "sharefiles.email",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "itineraryupdate.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "anime-voice.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "epicgtx.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mfacebooks.com.vn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "nexttestdrive.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cprapid.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "myswiss.io",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "teamupdates.net",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "jobaid.shop",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cebeom.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "serverluar.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "framer.website",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "estudioballester.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "weeblysite.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whtsapp.bond",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "lqjinhu.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "acessoseuemail.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kkht53.org",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "fattoamano1.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bybiikkl.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "swoflew.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.mw",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "u.gy",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "faecbook.vn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "mfacebocks.com.vn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ceteise.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "webcrysettle.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "acherontamovebo.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whastapp-help.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whstsapp.bond",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "365fvg003x.cc",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "visa66.org",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "029365amyl.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cerrsse.help",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "ceroppse.cfd",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "cerrsse.click",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "recipeideas99.space",
       "source": "OpenPhish"
     }
   ],
@@ -612,9 +632,18 @@
       "url": "https://www.khaleejtimes.com/uae/big-ticket-abu-dhabi-team-supports-winners-millions",
       "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-02/wlyzwbv2/big-ticket.avif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=1,0,800,533",
       "source": "khaleejtimes.com",
-      "ts": 1798206900,
+      "ts": 1798257300,
       "lang": "en",
       "summary": "Martyn Baxter, lottery director at Big Ticket Abu Dhabi, said the organisers' relationship with winners does not end after the winning ticket is announced ..."
+    },
+    {
+      "title": "UAE warns AI-enabled fraud can lead to Dhs 1 million fine and jail",
+      "url": "https://www.gulftoday.ae/news/2026/12/26/uae-warns-ai-enabled-fraud-can-lead-to-dhs-1-million-fine-and-jail",
+      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/26/1136962.webp",
+      "source": "gulftoday.ae",
+      "ts": 1798230060,
+      "lang": "en",
+      "summary": "Colonel Saeed Mohammed Al Shibli, Deputy Director of the Digital Security Department at the Ministry of Interior’s General Directorate of ..."
     },
     {
       "title": "UAE Friday sermon warns charity donations could reach extremists and drug traffickers",
@@ -642,15 +671,6 @@
       "ts": 1797413160,
       "lang": "ar",
       "summary": "حذّرت سفارة دولة الإمارات العربية المتحدة في بيروت من «مراسلات أو اتصالات هاتفية مشبوهة تطلب تحويلات مالية، وتدّعي صدورها عن السفارة أو أحد موظفيها». ودعت السفارة، في تنبيه نشرته أمس، جميع المتعاملين ..."
-    },
-    {
-      "title": "شرطة أبوظبي تسترد 19.7 مليون يورو في عملية احتيال دولية خلال 3 ساعات",
-      "url": "https://www.albayan.ae/news/uae/abu-dhabi/1571324",
-      "image": "https://www.albayan.ae/assets/images/2026/12/12/5454948.jpg",
-      "source": "albayan.ae",
-      "ts": 1797073620,
-      "lang": "ar",
-      "summary": "نجحت القيادة العامة لشرطة أبوظبي، بالتعاون مع الجهات المختصة والشركاء المعنيين، في استرداد مبلغ 19.7 مليون يورو (نحو 78 ..."
     }
   ],
   "bad_apps": [],
@@ -5661,13 +5681,13 @@
     }
   ],
   "app": {
-    "versionCode": 90,
-    "versionName": "3.16.0",
+    "versionCode": 91,
+    "versionName": "3.17.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "0c377eaba2d2f952f6b9625130705a568b24f7918d639bc522bb7296352bc749",
-    "notes_en": "SHAHID 3.16.0: \"Check with the person first\" when a relative asks for money or a message asks for a payment to an account, without the red warning unless there is a scam sign. Fewer wrong warnings on bank messages, safety notices and forwarded warnings. More scams caught, in Arabic and Urdu too. Arabic and Urdu screens read right to left, and warnings use the language you chose in SHAHID.",
-    "notes_ar": "شاهد 3.16.0: \"تحقق من الشخص أولا\" عندما يطلب قريب مالا أو تطلب رسالة دفعة إلى حساب، بدون التحذير الأحمر إلا إذا ظهرت علامة احتيال. تحذيرات خاطئة أقل على رسائل البنك وتنبيهات الأمان والتحذيرات المعاد إرسالها. كشف المزيد من الاحتيال، بالعربية والأردية أيضا. الشاشات العربية والأردية تقرأ من اليمين إلى اليسار، والتحذيرات تظهر باللغة التي اخترتها في شاهد.",
-    "notes_ur": "شاہد 3.16.0: جب کوئی رشتہ دار پیسے مانگے یا کوئی پیغام کسی اکاؤنٹ میں ادائیگی کو کہے تو \"پہلے اس شخص سے تصدیق کریں\"، سرخ وارننگ کے بغیر، جب تک فراڈ کی کوئی علامت نہ ہو۔ بینک پیغامات، حفاظتی نوٹس اور آگے بھیجے گئے انتباہ پر کم غلط وارننگز۔ مزید فراڈ پکڑے جاتے ہیں، عربی اور اردو میں بھی۔ عربی اور اردو اسکرینیں دائیں سے بائیں پڑھی جاتی ہیں، اور وارننگز اسی زبان میں آتی ہیں جو آپ نے شاہد میں چنی ہے۔"
+    "sha256": "603736722b4eb34c703f337f4adc8265efbe7eaf83517fac32a8c736e59eb64e",
+    "notes_en": "SHAHID 3.17.0: A red warning, always on, when your phone is set up to be spied on: an added certificate, a proxy or an unknown VPN. The home screen widget and Spy watch now show in red what needs attention. Quiet Wi-Fi notices you can turn on, for Wi-Fi login pages, Wi-Fi with no password and banking on such a Wi-Fi. More scams caught in Arabic, English and Urdu. A new Learn part on public Wi-Fi.",
+    "notes_ar": "شاهد 3.17.0: تحذير أحمر يعمل دائما عندما يكون هاتفك مهيأ للتجسس: شهادة مضافة أو بروكسي أو VPN غير معروف. أداة الشاشة الرئيسية وكاشف التجسس يعرضان الآن باللون الأحمر ما يحتاج انتباهك. تنبيهات واي فاي هادئة يمكنك تشغيلها، لصفحات تسجيل الدخول إلى الواي فاي، والواي فاي بدون كلمة مرور، واستخدام البنك على مثل هذا الواي فاي. كشف المزيد من الاحتيال بالعربية والإنجليزية والأردية. قسم جديد في صفحة تعلم عن الواي فاي العام.",
+    "notes_ur": "شاہد 3.17.0: جب آپ کا فون جاسوسی کے لیے تیار کیا گیا ہو تو ہمیشہ آن سرخ انتباہ: شامل کیا گیا سرٹیفکیٹ، پراکسی یا نامعلوم VPN۔ ہوم اسکرین ویجٹ اور جاسوسی کی نگرانی اب سرخ رنگ میں دکھاتے ہیں کہ کس چیز پر توجہ درکار ہے۔ خاموش وائی فائی نوٹس جو آپ آن کر سکتے ہیں، وائی فائی لاگ ان صفحات، بغیر پاس ورڈ والے وائی فائی اور ایسے وائی فائی پر بینکنگ کے لیے۔ عربی، انگریزی اور اردو میں مزید فراڈ پکڑے جاتے ہیں۔ سیکھیں میں عوامی وائی فائی پر نیا حصہ۔"
   },
   "contacts": [
     {
