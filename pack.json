@@ -1,5 +1,5 @@
 {
-  "version": 105,
+  "version": 106,
   "updated": "2026-12-26",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -628,6 +628,15 @@
   ],
   "news": [
     {
+      "title": "UAE warns AI-enabled fraud can lead to Dhs 1 million fine and jail",
+      "url": "https://www.gulftoday.ae/news/2026/12/26/uae-warns-ai-enabled-fraud-can-lead-to-dhs-1-million-fine-and-jail",
+      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/26/1136962.webp",
+      "source": "gulftoday.ae",
+      "ts": 1798280400,
+      "lang": "en",
+      "summary": "Colonel Saeed Mohammed Al Shibli, Deputy Director of the Digital Security Department at the Ministry of Interior’s General Directorate of ..."
+    },
+    {
       "title": "How Big Ticket team supports those who win millions, helps protect them from scams",
       "url": "https://www.khaleejtimes.com/uae/big-ticket-abu-dhabi-team-supports-winners-millions",
       "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-02/wlyzwbv2/big-ticket.avif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=1,0,800,533",
@@ -635,15 +644,6 @@
       "ts": 1798257300,
       "lang": "en",
       "summary": "Martyn Baxter, lottery director at Big Ticket Abu Dhabi, said the organisers' relationship with winners does not end after the winning ticket is announced ..."
-    },
-    {
-      "title": "UAE warns AI-enabled fraud can lead to Dhs 1 million fine and jail",
-      "url": "https://www.gulftoday.ae/news/2026/12/26/uae-warns-ai-enabled-fraud-can-lead-to-dhs-1-million-fine-and-jail",
-      "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/26/1136962.webp",
-      "source": "gulftoday.ae",
-      "ts": 1798230060,
-      "lang": "en",
-      "summary": "Colonel Saeed Mohammed Al Shibli, Deputy Director of the Digital Security Department at the Ministry of Interior’s General Directorate of ..."
     },
     {
       "title": "UAE Friday sermon warns charity donations could reach extremists and drug traffickers",
@@ -5681,13 +5681,13 @@
     }
   ],
   "app": {
-    "versionCode": 91,
-    "versionName": "3.17.0",
+    "versionCode": 92,
+    "versionName": "3.18.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "603736722b4eb34c703f337f4adc8265efbe7eaf83517fac32a8c736e59eb64e",
-    "notes_en": "SHAHID 3.17.0: A red warning, always on, when your phone is set up to be spied on: an added certificate, a proxy or an unknown VPN. The home screen widget and Spy watch now show in red what needs attention. Quiet Wi-Fi notices you can turn on, for Wi-Fi login pages, Wi-Fi with no password and banking on such a Wi-Fi. More scams caught in Arabic, English and Urdu. A new Learn part on public Wi-Fi.",
-    "notes_ar": "شاهد 3.17.0: تحذير أحمر يعمل دائما عندما يكون هاتفك مهيأ للتجسس: شهادة مضافة أو بروكسي أو VPN غير معروف. أداة الشاشة الرئيسية وكاشف التجسس يعرضان الآن باللون الأحمر ما يحتاج انتباهك. تنبيهات واي فاي هادئة يمكنك تشغيلها، لصفحات تسجيل الدخول إلى الواي فاي، والواي فاي بدون كلمة مرور، واستخدام البنك على مثل هذا الواي فاي. كشف المزيد من الاحتيال بالعربية والإنجليزية والأردية. قسم جديد في صفحة تعلم عن الواي فاي العام.",
-    "notes_ur": "شاہد 3.17.0: جب آپ کا فون جاسوسی کے لیے تیار کیا گیا ہو تو ہمیشہ آن سرخ انتباہ: شامل کیا گیا سرٹیفکیٹ، پراکسی یا نامعلوم VPN۔ ہوم اسکرین ویجٹ اور جاسوسی کی نگرانی اب سرخ رنگ میں دکھاتے ہیں کہ کس چیز پر توجہ درکار ہے۔ خاموش وائی فائی نوٹس جو آپ آن کر سکتے ہیں، وائی فائی لاگ ان صفحات، بغیر پاس ورڈ والے وائی فائی اور ایسے وائی فائی پر بینکنگ کے لیے۔ عربی، انگریزی اور اردو میں مزید فراڈ پکڑے جاتے ہیں۔ سیکھیں میں عوامی وائی فائی پر نیا حصہ۔"
+    "sha256": "e822bde417c59a29ca919c20d4b2b00bb8df0da4e0d4f6c2614d81be3c2d4d74",
+    "notes_en": "SHAHID 3.18.0: A red warning, always on, when another app can manage your phone: an app that can lock or wipe it and install apps, or a work profile added to it. It names the app and shows how to remove it. During a call it tells you plainly that this is a scam. On a work phone, press \"This is my work phone\"; a new managing app still warns. Shown on Wi-Fi protection, Spy watch and both widgets.",
+    "notes_ar": "شاهد 3.18.0: تحذير أحمر يعمل دائما عندما يستطيع تطبيق آخر إدارة هاتفك: تطبيق يستطيع قفله أو مسحه وتثبيت التطبيقات، أو ملف عمل أضيف إليه. يذكر اسم التطبيق ويوضح كيفية إزالته. أثناء المكالمة يخبرك بوضوح أن هذا احتيال. على هاتف العمل اضغط \"هذا هاتف عملي\"، وسينبهك عن أي تطبيق إدارة جديد. يظهر في حماية الواي فاي وكاشف التجسس والأداتين.",
+    "notes_ur": "شاہد 3.18.0: جب کوئی اور ایپ آپ کا فون چلا سکے تو ہمیشہ آن سرخ انتباہ: ایسی ایپ جو اسے لاک یا صاف کر سکے اور ایپس انسٹال کر سکے، یا اس میں شامل کیا گیا ورک پروفائل۔ یہ ایپ کا نام بتاتا ہے اور ہٹانے کا طریقہ دکھاتا ہے۔ کال کے دوران صاف بتاتا ہے کہ یہ فراڈ ہے۔ کام کے فون پر \"یہ میرا دفتر کا فون ہے\" دبائیں، کسی نئی فون چلانے والی ایپ پر پھر بھی خبردار کیا جائے گا۔ وائی فائی تحفظ، جاسوسی کی نگرانی اور دونوں ویجٹس پر دکھائی دیتا ہے۔"
   },
   "contacts": [
     {
