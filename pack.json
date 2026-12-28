@@ -1,5 +1,5 @@
 {
-  "version": 108,
+  "version": 109,
   "updated": "2026-12-28",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
@@ -469,6 +469,15 @@
       "summary": "Cybersecurity experts warn that artificial intelligence is creating a new generation of threats, from criminals impersonating job applicants to hackers manipulating AI assistants and driving up corpor ..."
     },
     {
+      "title": "اختراق إلكتروني يطال بيانات 2.45 مليون مريض في أميركا",
+      "url": "https://www.emaratalyoum.com/politics/news/KOSFRNFZUBFPZGOPYOEI6OS37E/",
+      "image": "https://www.emaratalyoum.com/resizer/v2/6SMNBCAVI5F6XNGV2E67SQRWFE.webp?auth=66395a0445603f6b146ffd1f215aa81d6077dcb097ccda08622bc0dd4e7fea21&width=800&height=450&smart=true",
+      "source": "emaratalyoum.com",
+      "ts": 1798382160,
+      "lang": "ar",
+      "summary": "أعلنت شركة «كويست دياجنوستيكس»، إحدى كبرى شركات المختبرات الطبية في الولايات المتحدة، تعرضها لاختراق إلكتروني طال بيانات نحو 2.45 مليون مريض."
+    },
+    {
       "title": "تسرق أموالك في 60 ثانية فقط..أبرز 8 طرائق احتيال باستخدام الذكاء الاصطناعي",
       "url": "https://www.alkhaleej.ae/2026-12-27/منوعات/محطات/تسرق-أموالك-في-60-ثانية-فقطأبرز-8-طرائق-احتيال-باستخدام-الذكاء-الاصطناعي",
       "image": "",
@@ -476,15 +485,6 @@
       "ts": 1798369500,
       "lang": "ar",
       "summary": "الذكاء الاصطناعي يسرّع الاحتيال: تصيد، استنساخ صوت، ديب فيك، BEC، رومانسية واستثمار، وظائف وهمية، سرقة OTP، وحقن أوامر مع نصائح حماية لم يعد الاحتيال الإلكتروني يعتمد على رسائل مزيفة يسهل اكتشافها، حي ..."
-    },
-    {
-      "title": "Dubai court awards Dh1.7m after two men jailed in tyre import scam",
-      "url": "https://gulfnews.com/uae/dubai/dubai-court-awards-dh17m-after-two-men-jailed-in-tyre-import-scam-1.500797054",
-      "image": "https://media.assettype.com/gulfnews%2F2026-10-06%2Fu7d51jzh%2Fscam.PNG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "source": "gulfnews.com",
-      "ts": 1798324500,
-      "lang": "en",
-      "summary": "Dubai court awards Dh1.7m to businessman defrauded in tyre import scam; defendants also face jail and deportation."
     },
     {
       "title": "UAE warns AI-enabled fraud can lead to Dhs 1 million fine and jail",
@@ -5513,13 +5513,13 @@
     }
   ],
   "app": {
-    "versionCode": 92,
-    "versionName": "3.18.0",
+    "versionCode": 94,
+    "versionName": "3.20.0",
     "url": "https://raw.githubusercontent.com/wideheart86-hub/Shahid-updates/main/app/shahid.apk",
-    "sha256": "e822bde417c59a29ca919c20d4b2b00bb8df0da4e0d4f6c2614d81be3c2d4d74",
-    "notes_en": "SHAHID 3.18.0: A red warning, always on, when another app can manage your phone: an app that can lock or wipe it and install apps, or a work profile added to it. It names the app and shows how to remove it. During a call it tells you plainly that this is a scam. On a work phone, press \"This is my work phone\"; a new managing app still warns. Shown on Wi-Fi protection, Spy watch and both widgets.",
-    "notes_ar": "شاهد 3.18.0: تحذير أحمر يعمل دائما عندما يستطيع تطبيق آخر إدارة هاتفك: تطبيق يستطيع قفله أو مسحه وتثبيت التطبيقات، أو ملف عمل أضيف إليه. يذكر اسم التطبيق ويوضح كيفية إزالته. أثناء المكالمة يخبرك بوضوح أن هذا احتيال. على هاتف العمل اضغط \"هذا هاتف عملي\"، وسينبهك عن أي تطبيق إدارة جديد. يظهر في حماية الواي فاي وكاشف التجسس والأداتين.",
-    "notes_ur": "شاہد 3.18.0: جب کوئی اور ایپ آپ کا فون چلا سکے تو ہمیشہ آن سرخ انتباہ: ایسی ایپ جو اسے لاک یا صاف کر سکے اور ایپس انسٹال کر سکے، یا اس میں شامل کیا گیا ورک پروفائل۔ یہ ایپ کا نام بتاتا ہے اور ہٹانے کا طریقہ دکھاتا ہے۔ کال کے دوران صاف بتاتا ہے کہ یہ فراڈ ہے۔ کام کے فون پر \"یہ میرا دفتر کا فون ہے\" دبائیں، کسی نئی فون چلانے والی ایپ پر پھر بھی خبردار کیا جائے گا۔ وائی فائی تحفظ، جاسوسی کی نگرانی اور دونوں ویجٹس پر دکھائی دیتا ہے۔"
+    "sha256": "c7f7a8e39f2f41bfe12a6819db28b2bc21f38cb428427863716592f0ed274ef0",
+    "notes_en": "SHAHID 2.0 (3.20.0): New in Settings: \"Pause or stop SHAHID\", for 1 hour, until tomorrow or completely; it holds even after a restart. \"False alarm\" now takes back your own \"This is a scam\", and a mark covers only that link or website, so your own marks are no longer called a \"known scam\". The AI's opinion is shown for everyone, in words, with \"I agree\" and \"I don't agree\". Normal money messages get a calm page. More scams caught, and less data used.",
+    "notes_ar": "شاهد 2.0 (3.20.0): جديد في الإعدادات: \"إيقاف شاهد\" لمدة ساعة أو حتى الغد أو بالكامل، ويبقى حتى بعد إعادة التشغيل. زر \"إنذار خاطئ\" يلغي الآن تحديدك السابق \"هذا احتيال\"، والتحديد يشمل ذلك الرابط أو الموقع فقط، فلم يعد تحديدك يسمى \"احتيالا معروفا\". رأي الذكاء الاصطناعي يظهر للجميع بكلمات واضحة، مع زري \"أوافق\" و\"لا أوافق\". رسائل المال العادية تظهر بصفحة هادئة. كشف احتيال أكثر واستخدام بيانات أقل.",
+    "notes_ur": "شاہد 2.0 (3.20.0): ترتیبات میں نیا: \"شاہد کو روکیں\"، 1 گھنٹے، کل تک یا مکمل طور پر، اور یہ ری اسٹارٹ کے بعد بھی برقرار رہتا ہے۔ \"غلط انتباہ\" اب آپ کا پہلے والا \"یہ دھوکہ ہے\" واپس لے لیتا ہے، اور نشان صرف اسی لنک یا ویب سائٹ پر لاگو ہوتا ہے، اس لیے آپ کے اپنے نشان کو اب \"معلوم دھوکہ\" نہیں کہا جاتا۔ AI کی رائے اب سب کے لیے الفاظ میں دکھتی ہے، \"متفق ہوں\" اور \"متفق نہیں\" کے ساتھ۔ عام رقم کے پیغامات پرسکون صفحے پر دکھتے ہیں۔ مزید دھوکے پکڑے جاتے ہیں اور کم ڈیٹا استعمال ہوتا ہے۔"
   },
   "contacts": [
     {
