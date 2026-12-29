@@ -1,6 +1,6 @@
 {
-  "version": 109,
-  "updated": "2026-12-28",
+  "version": 110,
+  "updated": "2026-12-29",
   "note": "SHAHID threat pack (MH Team). Entries can only ADD warnings. Built automatically from numbers.txt, websites.txt and phrases.txt.",
   "blocked_domains": [
     {
@@ -12,143 +12,67 @@
       "source": "Resecurity report: fake Emirates Post site emiratespost.ae.tcsz.top (2024)"
     },
     {
-      "domain": "track-el.com",
+      "domain": "deliverystatus-qy.com",
       "source": "OpenPhish: may target GCC users"
     },
     {
-      "domain": "deliverystatus-au.com",
+      "domain": "deliverystatus-qi.com",
       "source": "OpenPhish: may target GCC users"
     },
     {
-      "domain": "consignment-track.com",
+      "domain": "deliverystatus-qu.com",
       "source": "OpenPhish: may target GCC users"
     },
     {
-      "domain": "framer.website",
+      "domain": "deliverystatus-qt.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "track-ej.com",
+      "source": "OpenPhish: may target GCC users"
+    },
+    {
+      "domain": "asatcoltesend.best",
       "source": "OpenPhish"
     },
     {
-      "domain": "u.gy",
+      "domain": "docuworkspace.nz",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.ss",
+      "domain": "chtme.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "connectw.com.au",
+      "domain": "itcarehub.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "tlmco.org",
+      "domain": "onixone.com.co",
       "source": "OpenPhish"
     },
     {
-      "domain": "wangyebandevvvv.vip",
+      "domain": "serv00.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "ciagenesis.com.br",
+      "domain": "ancientblox.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "help-istore.info",
+      "domain": "nav-upo-hu.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "proflle-jutsu.com",
+      "domain": "goodwilljasone.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "wasmer.app",
+      "domain": "hiusngu.download",
       "source": "OpenPhish"
     },
     {
-      "domain": "khmerchambers.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "atarimworker.dev",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "tajweed4all.org",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.kz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "whataswrturwgfhepp.vip",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "skype-planet.xyz",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "isa-hockeynut.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "rehost.page",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "soporte-ln.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "kedigital.es",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "www-redirection-utilisateur.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "exodusonline.app",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "soporte-jr.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "soporte-jc.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "wadsfsfwegellll.shop",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "digitalmaillane.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "coinbase-support-center.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "online-verify-msg-esl.cfd",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "alert-claim-verify-esl-org.sbs",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "view.page",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "emilianopardo.com.ar",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "roblox.com.pt",
+      "domain": "the365notify.com",
       "source": "OpenPhish"
     },
     {
@@ -156,47 +80,23 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "myacc-dhl.com",
+      "domain": "help-istore.info",
       "source": "OpenPhish"
     },
     {
-      "domain": "uspsvt.com",
+      "domain": "rehost.page",
       "source": "OpenPhish"
     },
     {
-      "domain": "teaqey.homes",
+      "domain": "roblox.com.pt",
       "source": "OpenPhish"
     },
     {
-      "domain": "piyabungalov.com",
+      "domain": "roblox.com.ss",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.in",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "dijiiitaallkanal2331.top",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "face-book.com.vn",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "bolt.host",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "france1.site",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "weeblysite.com",
-      "source": "OpenPhish"
-    },
-    {
-      "domain": "eavizer.com",
+      "domain": "crsorgm.buzz",
       "source": "OpenPhish"
     },
     {
@@ -204,131 +104,247 @@
       "source": "OpenPhish"
     },
     {
-      "domain": "76977.com",
+      "domain": "mercuryway.space",
       "source": "OpenPhish"
     },
     {
-      "domain": "md5dev.online",
+      "domain": "discoveryholidayparks.com.au",
       "source": "OpenPhish"
     },
     {
-      "domain": "cc.cd",
+      "domain": "rocketbackups.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "whatsapp-safe.com",
+      "domain": "garam168.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "robiox.com.gr",
+      "domain": "pelvar-goldenball.click",
       "source": "OpenPhish"
     },
     {
-      "domain": "instantswap.com",
+      "domain": "draw-whatsapp-8.com.cn",
       "source": "OpenPhish"
     },
     {
-      "domain": "robloxsend.app",
+      "domain": "roblox.com.in",
       "source": "OpenPhish"
     },
     {
-      "domain": "spidermonmonad.com",
+      "domain": "craftum.io",
       "source": "OpenPhish"
     },
     {
-      "domain": "bloxlink.ly",
+      "domain": "bolt.host",
       "source": "OpenPhish"
     },
     {
-      "domain": "bloxshade.me",
+      "domain": "399202.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "aridolandscapings.com",
+      "domain": "teaqey.homes",
       "source": "OpenPhish"
     },
     {
-      "domain": "track-icloud.info",
+      "domain": "rialona.at",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.ly",
+      "domain": "login-sh1pm0ney.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "bestellung-per-post.online",
+      "domain": "log1n-shipmoney.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "typedream.app",
+      "domain": "secapspa-it.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "eventzones.de",
+      "domain": "nenadic.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "htt1p.com",
+      "domain": "amplify.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "itannouncements.co.uk",
+      "domain": "dichvunhantien24s.online",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.gr",
+      "domain": "invitenest.vu",
       "source": "OpenPhish"
     },
     {
-      "domain": "goexpress.sbs",
+      "domain": "systemova.vu",
       "source": "OpenPhish"
     },
     {
-      "domain": "robiox.es",
+      "domain": "privatemeetingsinvitation.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "mall-v.me",
+      "domain": "gullydun.pw",
       "source": "OpenPhish"
     },
     {
-      "domain": "cebcero.cfd",
+      "domain": "expertapp.vu",
       "source": "OpenPhish"
     },
     {
-      "domain": "tailoper.at",
+      "domain": "insightuserportal.digital",
       "source": "OpenPhish"
     },
     {
-      "domain": "projecttristar.net",
+      "domain": "acctable.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "spoo.me",
+      "domain": "claims-verify-esl-org.cfd",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.com.tl",
+      "domain": "team-ys.cc",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.mw",
+      "domain": "appstryketransition.live",
       "source": "OpenPhish"
     },
     {
-      "domain": "3682941.shop",
+      "domain": "fakinthefunk.net",
       "source": "OpenPhish"
     },
     {
-      "domain": "aukcja-71457432.cfd",
+      "domain": "rotools.app",
       "source": "OpenPhish"
     },
     {
-      "domain": "thirdpartypolitics.org",
+      "domain": "abrdns.com",
       "source": "OpenPhish"
     },
     {
-      "domain": "roblox.et",
+      "domain": "collablad.online",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "womenadventurenetwork.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.ss",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "robx.top",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "robiox.com.bz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "event-en.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "google-map.info",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "citi0662.cc",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "backname.io",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "mavisancak.co",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "urlto.me",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "obases.com.br",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "coinbase-support-center.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "cwpurschasing.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "info-vdtp.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "promocja-vitay.pl",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "roblox.com.kz",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "primetvstreaming.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "italyspidarubasparefreash.courses",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "tlmco.org",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "online-verify-msg-esl.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "msg-charge-claimnow-esl.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "online-msg-verify-esl.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "online-verify-txt-esl.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "alerts-claims-verify-esl-org.sbs",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "firmdigital.site",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "auth.properties",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "oresgamescorner.com",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "webinarlive.us",
+      "source": "OpenPhish"
+    },
+    {
+      "domain": "gvt3-mail.com",
       "source": "OpenPhish"
     }
   ],
@@ -460,13 +476,13 @@
   ],
   "news": [
     {
-      "title": "Fake employees, stolen AI credits and deepfake scams: How cybercrime could change in 2027",
-      "url": "https://www.arabianbusiness.com/business/technology/cybercrime-trends-2027",
+      "title": "UAE money transfers: 27% of surveyed remittance users report encountering scams as digital payments surge",
+      "url": "https://www.arabianbusiness.com/finance/uae-money-transfers-27-of-surveyed-remittance-users-report-encountering-scams-as-digital-payments-surge",
       "image": "",
       "source": "arabianbusiness.com",
-      "ts": 1798426740,
+      "ts": 1798458840,
       "lang": "en",
-      "summary": "Cybersecurity experts warn that artificial intelligence is creating a new generation of threats, from criminals impersonating job applicants to hackers manipulating AI assistants and driving up corpor ..."
+      "summary": "Visa research reveals 27% of surveyed UAE remittance users have encountered scams, while 63% send money abroad at least once a month ..."
     },
     {
       "title": "اختراق إلكتروني يطال بيانات 2.45 مليون مريض في أميركا",
@@ -487,6 +503,15 @@
       "summary": "الذكاء الاصطناعي يسرّع الاحتيال: تصيد، استنساخ صوت، ديب فيك، BEC، رومانسية واستثمار، وظائف وهمية، سرقة OTP، وحقن أوامر مع نصائح حماية لم يعد الاحتيال الإلكتروني يعتمد على رسائل مزيفة يسهل اكتشافها، حي ..."
     },
     {
+      "title": "Dubai court awards Dh1.7m after two men jailed in tyre import scam",
+      "url": "https://gulfnews.com/uae/dubai/dubai-court-awards-dh17m-after-two-men-jailed-in-tyre-import-scam-1.500797054",
+      "image": "https://media.assettype.com/gulfnews%2F2026-10-06%2Fu7d51jzh%2Fscam.PNG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "source": "gulfnews.com",
+      "ts": 1798324500,
+      "lang": "en",
+      "summary": "Dubai court awards Dh1.7m to businessman defrauded in tyre import scam; defendants also face jail and deportation."
+    },
+    {
       "title": "UAE warns AI-enabled fraud can lead to Dhs 1 million fine and jail",
       "url": "https://www.gulftoday.ae/news/2026/12/26/uae-warns-ai-enabled-fraud-can-lead-to-dhs-1-million-fine-and-jail",
       "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/26/1136962.webp",
@@ -494,15 +519,6 @@
       "ts": 1798280400,
       "lang": "en",
       "summary": "Colonel Saeed Mohammed Al Shibli, Deputy Director of the Digital Security Department at the Ministry of Interior’s General Directorate of ..."
-    },
-    {
-      "title": "How Big Ticket team supports those who win millions, helps protect them from scams",
-      "url": "https://www.khaleejtimes.com/uae/big-ticket-abu-dhabi-team-supports-winners-millions",
-      "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-02/wlyzwbv2/big-ticket.avif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=1,0,800,533",
-      "source": "khaleejtimes.com",
-      "ts": 1798257300,
-      "lang": "en",
-      "summary": "Martyn Baxter, lottery director at Big Ticket Abu Dhabi, said the organisers' relationship with winners does not end after the winning ticket is announced ..."
     }
   ],
   "bad_apps": [],
@@ -519,6 +535,15 @@
     }
   ],
   "licensed": [
+    {
+      "name": "First Answer Custody FZE (Chainberg)",
+      "reg": "VARA",
+      "type": "VASP Licence",
+      "status": "Active",
+      "ref": "VL/26/11/002",
+      "site": "chainberg.com",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/first-answer-custody-fze-chainberg/"
+    },
     {
       "name": "BTGT MENA FZE (Bitget)",
       "reg": "VARA",
