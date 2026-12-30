@@ -280,15 +280,6 @@
    "url": "https://www.vara.ae/en/licenses-and-register/public-register/atlas-ai-labs-fze/"
   },
   {
-   "name": "First Answer Custody FZE",
-   "reg": "VARA",
-   "type": "In-Principle Approval (“IPA”)",
-   "status": "Issued",
-   "ref": "IPA/26/05/004",
-   "site": "",
-   "url": "https://www.vara.ae/en/licenses-and-register/public-register/first-answer-custody-fze/"
-  },
-  {
    "name": "CoinCorner Virtual Assets Broker & Dealer Services L.L.C.",
    "reg": "VARA",
    "type": "VASP Licence",
@@ -1108,5 +1099,5 @@
    "url": "https://www.adgm.com/media/announcements/fsra-alerts-the-public-to-false-and-misleading-claims-made-by-nour-partners"
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
