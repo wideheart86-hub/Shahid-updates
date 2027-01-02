@@ -18,15 +18,6 @@
     "ts": 1798458840
   },
   {
-    "title": "Dubai court awards Dh1.7m after two men jailed in tyre import scam",
-    "url": "https://gulfnews.com/uae/dubai/dubai-court-awards-dh17m-after-two-men-jailed-in-tyre-import-scam-1.500797054",
-    "image": "https://media.assettype.com/gulfnews%2F2026-10-06%2Fu7d51jzh%2Fscam.PNG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-    "lang": "en",
-    "summary": "Dubai court awards Dh1.7m to businessman defrauded in tyre import scam; defendants also face jail and deportation.",
-    "source": "gulfnews.com",
-    "ts": 1798324500
-  },
-  {
     "title": "UAE warns AI-enabled fraud can lead to Dhs 1 million fine and jail",
     "url": "https://www.gulftoday.ae/news/2026/12/26/uae-warns-ai-enabled-fraud-can-lead-to-dhs-1-million-fine-and-jail",
     "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/26/1136962.webp",
@@ -43,5 +34,14 @@
     "summary": "Martyn Baxter, lottery director at Big Ticket Abu Dhabi, said the organisers' relationship with winners does not end after the winning ticket is announced ...",
     "source": "khaleejtimes.com",
     "ts": 1798257300
+  },
+  {
+    "title": "شرطة دبي تضبط محتالين استغلا حسابات بنكية",
+    "url": "https://24.ae/article/910225/شرطة-دبي-تضبط-محتالين-استغلا-حسابات-بنكية",
+    "image": "",
+    "lang": "ar",
+    "summary": "تمكن فريق مركز مكافحة الاحتيال بالإدارة العامة للتحريات والمباحث الجنائية في شرطة دبي من القبض على محتالين تورطا في شراء، واستئجار حسابات بنكية، ومحافظ إلكترونية بأسماء آخرين، لاستخدامها في تنفيذ وتحو ...",
+    "source": "24.ae",
+    "ts": 1754188500
   }
 ]
